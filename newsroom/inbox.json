@@ -146,6 +146,15 @@
     },
     {
       "topic": 4,
+      "date": "2026-11-29",
+      "title": "최태원 SK그룹 회장, AI혁신과 글로벌 협력으로 가치창출",
+      "publisher": "위클리피플 인물지식가이드저널",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81cFd5eEdONVVzOGNKTUtQaXR1T2tvV1hXRFlHbW1CcWxVN3ZwSUdZM3h5NzJkSkNzZjBRclllTWcxQkw2VFI5OE8yLVpvY1FTM0tGX1NJeFAxZw?oc=5",
+      "published_at": "2026-11-29T03:20:40+09:00",
+      "publisher_host": "www.weeklypeople.net"
+    },
+    {
+      "topic": 4,
       "date": "2026-11-27",
       "title": "최태원이 9440억 다 준다는데... 노소영, 왜 화해안하나",
       "publisher": "조선일보",
@@ -208,21 +217,12 @@
       "publisher_host": "www.newskr.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-11-26",
-      "title": "[배터리 ESS 빌드업] [SK온] SK그룹 배터리 살리기 총력전, 홀로서기 분수령",
-      "publisher": "딜사이트",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWGY5WUNkbTNVRHJVamQzbkFrc3pIdHRjMmhBeXZFbHQtNmdGa21oOTFOd2F3QmxVRVkxR2JQam9Id1hoaWtYN0hTT3U0aGs?oc=5",
-      "published_at": "2026-11-26T07:07:33+09:00",
-      "publisher_host": "dealsite.co.kr"
-    },
-    {
       "topic": 5,
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "title": "노조 밖 청년들의 노동조합 실험···대구 달곰이지부 2년 평가 토론회",
       "publisher": "뉴스민",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWXpxLVFPQWY5WW1UX196X1BndTh2M0NpRFJiSVhvbDY0em02Q2otaUVLUTd1d0dkVm03MHFwNV9PWnVQZmM5UnAzaTI4ZG8?oc=5",
-      "published_at": "2026-11-28T17:55:31+09:00",
+      "published_at": "2026-11-29T02:53:25+09:00",
       "publisher_host": "www.newsmin.co.kr"
     },
     {
@@ -336,6 +336,15 @@
     {
       "topic": 6,
       "date": "2026-11-26",
+      "title": "노조 파업 외부서 지원했다고 처벌…헌재, 36년 만에 \"위헌\"(종합)",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51NTEzMEFYd1VPQVJmUEF0OVRlQUpGOVFJcUxyeU8yYkJZQU5LeS1tV2kzMnpseFY1d3lybkg4cTI0cnhEOXRmWWt6LWR6NVFnNlVOcVRab0dRRzE5Q1d6MdIBYEFVX3lxTE51NTEzMEFYd1VPQVJmUEF0OVRlQUpGOVFJcUxyeU8yYkJZQU5LeS1tV2kzMnpseFY1d3lybkg4cTI0cnhEOXRmWWt6LWR6NVFnNlVOcVRab0dRRzE5Q1d6MQ?oc=5",
+      "published_at": "2026-11-26T17:30:01+09:00",
+      "publisher_host": "www.yna.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-11-26",
       "title": "헌재 “다른 노조 파업 지원했다고 처벌한 옛 노동법은 위헌”",
       "publisher": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZRVFreG01OXJxRGdFb19nREU1QjlfZ0ZDZEgweU43T21NMkRvTzZtb0dwQ3hwNGlfQ1lBTDMtUFR4SGdxM1Z4SlZHTnZ0TkVUb3pobV9ETTVDRUE?oc=5",
@@ -350,15 +359,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RQzNNSTdydng3OGxSR05Ub2JPTDkzY3BlRHY0T3d4Z3hVeG9kMnh4ZFMxVkZtbmh4bjdyVzZpRTU3ZC1BZTA4NUM0WjFqRTVaZGUtUWtDbWw2NndCa0c5aUpFUTB4U1FncU9MSDZQeEtjZw?oc=5",
       "published_at": "2026-11-26T10:41:41+09:00",
       "publisher_host": "www.outsourcing.co.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-11-26",
-      "title": "전국 염전 23곳 노동법 위반…임금체불·근로계약 미작성 여전",
-      "publisher": "보건환경신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTmc2VU0wMEFSLUk4LVhCcmY2Y2dFMHdLVmNfVEZnQ0k1LXdCelByTlB0SUJqdDMzTUxiVG12aVVTYlFjVjhiVGhNSmhvU0xlMEMyZWhmV1E3VGZfR3pBRHlMdjZOU2JhbFEw0gFuQVVfeXFMTW02WTFiWTNBQTkzQ21Ka2ZBVmJ5cHVaaDc0YjMzTGdodzhIOVdWYlpadlpnbHVhMmRoVHNmR1hGS045NDFNRWw1c3J3UDRHb2NjOXM2Y1NIVjliclc2blJmbFhVVkFuN1lVNlJvQXc?oc=5",
-      "published_at": "2026-11-26T05:50:53+09:00",
-      "publisher_host": "www.kimin071.kr"
     },
     {
       "topic": 7,
@@ -377,6 +377,15 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeE8zUlAxeVVkX0RHOWlTUkNkZXQ2alVYODhjMDlOX0lBVE9lMzd3WkdqRC10bFRERVZzRmJjRnJ5cW5Dcy0yUFBDel9kS1FCODBJX25SVDFmZXVJek5VNVR4RHV1MWlBcGdZdllxY3JBMHUtbXQyUU1QODFEcnQ1U1ZKMkVPSFZnMTFKdV9MZXMzdWloMURnRHMzbng0TDJhU1E?oc=5",
       "published_at": "2026-11-28T04:08:01+09:00",
       "publisher_host": "www.ilo.org"
+    },
+    {
+      "topic": 7,
+      "date": "2026-11-27",
+      "title": "ILO, UN Global Compact, CONTAR, Suzano launch new initiative",
+      "publisher": "Comunicaffe International",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQblVsTkdTNFE3YUhRZnc0TGRFM3VHajRJaW5jSDJnYjhSV1JTQk5jV0l4Y0MzaEZhYUdCN09McHkySVlmVU5SaEN4RDVTOU10X2tiTlpvNFE0MkpSY1VwNUc2ak9OQi16eUxBMVpRRWNHdUM4Q1kxM0l2LVo0a1Z2SVhPTVpYdkkxSGF5UDRZMF9CM1RhVkZKTjRnRWcwbW5hRUpSV21sZE5yZkttUlgzQl93T09fOWFhalp6YWtDS25tUU12WnhUck1heHB1UjRIamtteWNYcXZXMGViVGVLbXcxNmZWR1hRaVdlRUxOU0pKQ1JUdnplMTBHZ0tuaWJYNG9OOEZhZDkzay1LczQ4aDZIclpkQQ?oc=5",
+      "published_at": "2026-11-27T08:25:24+09:00",
+      "publisher_host": "www.comunicaffe.com"
     },
     {
       "topic": 7,
@@ -422,15 +431,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSmxWZlROT2pCTm9IcHRIQjRSNkcxeWZyOFRHaVFxeHZYV3pWYkpXQUlQWUF1NmYzdDc5cXlUbzdCeUE1ZDJZX3ZSNkdKbm5NSzV4ZkY5cmNxaDFCdFA0RE5iczhMOTh4LXc0T184d1BYdkhnZG1CT2NKOExlc1k2S3ZuelotUWVjZnlDazR3?oc=5",
       "published_at": "2026-11-26T15:49:25+09:00",
       "publisher_host": "www.vietnam.vn"
-    },
-    {
-      "topic": 7,
-      "date": "2026-11-26",
-      "title": "DOLE congratulates re-elected ILO Director-General",
-      "publisher": "Department of Labor and Employment (DOLE)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0dZU2gyVlBBNDE4cmxPUEl1dWRGMjJfNGxxRVJEVmlHTDBhdWpZb0dXV19nN0dqTUtPeHpZV3pndmY0aDJoakJOYkJDX2wyQmcwZ0QzR0s3NG0tQTdxekNHSjM0cEI4QUhDMG9Xcnkta18yaHdpOEEzTDJUeXpfYURR?oc=5",
-      "published_at": "2026-11-26T15:22:10+09:00",
-      "publisher_host": "dole.gov.ph"
     }
   ]
 }
