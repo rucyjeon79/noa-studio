@@ -237,6 +237,15 @@
     {
       "topic": 5,
       "date": "2026-12-04",
+      "title": "만평 - 한국노동조합총연맹",
+      "publisher": "inochong.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQck51b182T2hqWjJTX2VBMDhJWnJCclVlMUsxNThkX2ZHaENGdkllVmoyUGsxcEVkWlZmVDVSWmpaY1I0QnNUNWVGMldpVHlRcnBJX0JKeTJKVWNKM1c3SFFvWXRLVVl2N3lZX0dyZlI5UkpwYy12ZHdDOHo2UE10OUJXVkxxQV9E?oc=5",
+      "published_at": "2026-12-04T18:35:37+09:00",
+      "publisher_host": "inochong.org"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-04",
       "title": "포스코 노사, 2026년 단체교섭 ‘조인식’",
       "publisher": "광양뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DRDdfQlg0MlN3RUhCN0ZJbnUxaVVRR2JJX013VnBaV3pyX2VNekJCbWhDV19ySGo2dTNXVG81ZG5qTldLcGM4b0MwWDU3a3BFMXBGNm9ZcHgxRnlqaDRiRllsZ2cxb2s?oc=5",
@@ -280,13 +289,13 @@
       "publisher_host": "www.greened.kr"
     },
     {
-      "topic": 5,
-      "date": "2026-12-04",
-      "title": "남구, 기업·노동조합과 손잡고 ‘골목경제’ 살린다.",
-      "publisher": "타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41R1RlcFFiaWRwLTI2eHpsQldtclROdE15VzFJbGFiN2ZOX3BES0xqTTMwaExCaVhoaVZqZDVmYjVXRmh5eHFWZ2pmTlMtNlNWSERRRQ?oc=5",
-      "published_at": "2026-12-04T14:02:01+09:00",
-      "publisher_host": "www.timenews.co.kr"
+      "topic": 6,
+      "date": "2026-12-05",
+      "title": "반차 쓰고 4시간 근무하면 바로 퇴근…근로기준법 12월 10일 시행",
+      "publisher": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZE56dUJ2TFNvcGUzNmxfRXlWeGJldmtQekRscFBPeFVubWQyeDE3cTFWS1FFaEFQNVBjMHZvTkRXNWlhVVhCdWhPQUMtZ2poclRoQ1ZtUzZ6N3V2di00bm04N2hPZw?oc=5",
+      "published_at": "2026-12-05T23:11:45+09:00",
+      "publisher_host": "www.jemin.com"
     },
     {
       "topic": 6,
@@ -318,6 +327,24 @@
     {
       "topic": 6,
       "date": "2026-12-03",
+      "title": "앙제 노동법 변호사",
+      "publisher": "Hassan KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmMybVNzUlpyR2RjVTlwSWgzT1dqb2ZqWVhaV3YyaGVPNVlDVm1ZUEw3YWF0OElxMzhkbUhrMWZnZkdVS3pUaHhJaUFJRklGenN4THpwRVhaeVJlN2cwR1VsZTItamlNSUZmQVdHWF82ZnFXZWFiZ2UtaTNORC1fTQ?oc=5",
+      "published_at": "2026-12-03T23:56:57+09:00",
+      "publisher_host": "kohenavocats.com"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-03",
+      "title": "[김형동 기후노동위 노동법안심사소위원장] “근로기준법 5명 미만 적용, 선순위로 입법해야”",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41ZTNDMnpuTFJaVi11OHcwVkJCdEdfQTlQbXFQRVF5VGVRYnMwcE9tRmJUa0VfTVl1UlBVU1NQbEZwc1dWbDJoMXcyRmdudDU4Uzc2VTBIT1dSNjRFcFRNb2JRWHJBNXUxU2pjM2NXSjY?oc=5",
+      "published_at": "2026-12-03T17:00:00+09:00",
+      "publisher_host": "www.labortoday.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-03",
       "title": "5명 미만 사업장 노동자에게 근로기준법을",
       "publisher": "매일노동뉴스",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xdDRkZE5XSnZxdjQ0eGxKU1MtTEMxaGVyUlgxNEk1S3JNRmM3TC0weXZXVGtHZk5FZ1VodFl2dE9Tc291WE9ndG85LVMyUXltM0FfX1h2cmhXTHhXTGRXZi1wUWFNSjc5ZGVUM3BpLVE?oc=5",
@@ -332,33 +359,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTY0V0RwYVY2a0ZMQjhyR0ZqelpfaUJHZXk5R2tMb0dYRFZVMnN3al9yQUFtcGg4dDRmTzVqam1mVmk4RWlUb2ZjNUVmaks4WDZfU2h0THlJU05Ic3I5QWl3LWFqak05TWlpdzBVZmZvTkRvamU1b1F5ZFhPZThtbmowelZaUjRkNXhodkREUFhlQQ?oc=5",
       "published_at": "2026-12-03T12:51:31+09:00",
       "publisher_host": "www.vietnam.vn"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-03",
-      "title": "베트남, 2027년 신정 사흘간 연휴…연간 공휴일 11→13일",
-      "publisher": "인사이드비나",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nV2h1V2VfNFV6NFFjUEVpZTR1VFdxYWVLWUFYa3ZhbHpJeHpUazZtZmM2Zl8zTGJObGpqQlRBYTNRdlk3MENvRWN3SzhJUTdjZ21BdDcxVjhic0VFOXlxSTQyaFhmRmdNWWVqSw?oc=5",
-      "published_at": "2026-12-03T10:00:00+09:00",
-      "publisher_host": "www.insidevina.com"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-02",
-      "title": "[현장] '무늬만 프리랜서' 32명 집단진정 '근로기준법 적용하라'",
-      "publisher": "세이프타임즈",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QSXZlUnpmcGhmSl9yaFJwTjZIZm9KdGU5Q1JPVWwyN2QteUlXb1BVcFE2WVByT3hhN0VyM0dVSFFNZTVFSEdSNzRCaFV4NUhiMkt2d290R0RTUWliU2t1NjBxaFNyOTIyNURWeW5Rck5tSXPSAXNBVV95cUxPUEl2ZVJ6ZnBoZkpfcmhScE42SGZvSnRlOUNST1VsMjdkLXlJV29QVXBRNllQck94YTdFcjNHVUhRTWU1RUhHUjc0QmhVeDVIYjJLdndvdEdEU1FpYlNrdTYwcWhTcjkyMjVEVnluUXJObUlz?oc=5",
-      "published_at": "2026-12-02T14:54:56+09:00",
-      "publisher_host": "www.safetimes.co.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-02",
-      "title": "퇴사 날짜 하루 차이로 주휴수당이 달라진다?",
-      "publisher": "매일노동뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pV0hUNEZtM3BFeVlGNU5EZk54ejlnNk1yMGtDQ3VCTUllTW4yZ3VEMUFoZXVIa3poYnM3U0NqMmpERXd1N285MFczR2dPUDc4a3E2aGNybVF5ZXBha3d4MlY0MmtkZXZ4djNOd1Vqcko?oc=5",
-      "published_at": "2026-12-02T14:04:28+09:00",
-      "publisher_host": "www.labortoday.co.kr"
     },
     {
       "topic": 7,
@@ -402,7 +402,7 @@
       "title": "756 million jobs in Asia-Pacific face potential El Niño risks, warns ILO",
       "publisher": "People Matters - HR News",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNDJtZERncFZBYUZaVkpoRU1nT05BaW9SbmczM0hZbE41RUlfTmRDTjBPRFJWM25nTVJpbUM1RGFram5vZUY2Y1d5MTlEQVJISm9RdnRlWUktWXNyLUhsN1ExbVdqcDFycmtjNWFvWHNDU0UzSXBCMDZMbWU3VHdaOHREUmIwVXpsX2YxbTk3aGgtRDVpTVRzZ0VSdlVwWkVid0g1Vy15d2xTWFZHcEpyMUVFU3FMcUkyQUNUVEw0NUdTNF94R1JVZXdWMTZaZDA?oc=5",
-      "published_at": "2026-12-04T13:18:45+09:00",
+      "published_at": "2026-12-04T13:20:25+09:00",
       "publisher_host": "www.peoplematters.in"
     },
     {
