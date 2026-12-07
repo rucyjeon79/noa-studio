@@ -2,6 +2,22 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-07",
+      "title": "AI & Service [인터뷰] AX혁신을 이끄는 구성원을 만나다.",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5006",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-07",
+      "title": "AI & Service NEW NEW [인터뷰] AX혁신을 이끄는 구성원을 만나다.",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5006",
+      "published_at": "2026-12-07T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-04",
       "title": "[WIKI 현장] SK브로드밴드, AI·양자 기술로 네트워크 안정성 높인다",
       "publisher": "위키리크스한국",
@@ -55,22 +71,12 @@
       "publisher_host": "www.sisacast.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-03",
-      "title": "SK브로드밴드, 2027년 조직개편... AX추진실·사업개발실 신설",
-      "publisher": "시장경제신문",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xQTVBZlRzajZRTThmRmRlQ1dXYUZCVGV3SlhxREdwYlRmOXNmZmtaVnJlNHZUM2VXOW94OXk1TkNYOXU1Vjc2TjRpOVM4TXhkTUV3MmpYamtSVmNyMnItMkJUYUJXM3BIWm5fQk92UVo?oc=5",
-      "published_at": "2026-12-03T16:50:11+09:00",
-      "publisher_host": "www.meconomynews.com"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-03",
-      "title": "SK브로드밴드 조직개편…AX추진실·사업개발실 신설로 AI 전환 속도",
-      "publisher": "뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMTJLeVlPVFVDUWpKVXZNNkMydWNwVHpibnZKelpvbFh4aGdQQlJKRlcyTEJJMHpydEJESXd4LW93TUFNbmVIb1JXaWdiVXJrd0JmeFB4NnpYX1BkOW5kRVlUZ3pZVDJKdlpIaG5Rd9IBc0FVX3lxTFBsQk9aT0VWOXZaTXFsMjBrQXdFdGp1UHh4ci1hblJJS1F1ZktkRWJ2c0FweGNYSTBwSkM5VzJPQVRTejFDWkFickRWVFNKYzlyc01nRU9rV1dwMlNnUW1zcEp1MkJNblQwZDJxbmVkczRVem8?oc=5",
-      "published_at": "2026-12-03T16:44:08+09:00",
-      "publisher_host": "www.newsworks.co.kr"
+      "topic": 3,
+      "date": "2026-12-07",
+      "title": "SKT, 연말연시 해외여행객 대상 T 로밍 이벤트 진행",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.sktelecom.com/233612",
+      "published_at": "2026-12-07T08:53:44+09:00"
     },
     {
       "topic": 3,
@@ -134,15 +140,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lMHFCX0NGYlVROVVsNHJzelAyVXkzUkFGSk1OVUI2QS1iWEdETEdka3g3NGd1d21wUVdYOWdyOVEteDdxRjYwcFJyMFE0U2NyUzRYREd6VmRwNzJ3X1kyRHB1V2g4UjVnVVRn?oc=5",
       "published_at": "2026-12-03T21:25:45+09:00",
       "publisher_host": "www.lcnews.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-03",
-      "title": "SK텔레콤, 한명진 MNO CIC장 사업총괄",
-      "publisher": "글로벌뉴스통신GNA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Tc09jay1SRVdpT3l1ZV9sSE5iLXlpV1pTX2hzQW5Iakl0NmtubGhmUllLYXZHdkt1SVhqXzVEb0ExOG5hWjZSQXBETVJkaktoUUxndVZKajR6Zlc4QUVpVFZpb25HR3Z1cU9aVG5TSXg3UExi?oc=5",
-      "published_at": "2026-12-03T19:51:16+09:00",
-      "publisher_host": "www.globalnewsagency.kr"
     },
     {
       "topic": 4,
