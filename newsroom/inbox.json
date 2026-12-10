@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-10",
+      "title": "[단독] KT·SK브로드밴드, 북극 해저케이블 사업 참여 추진",
+      "publisher": "이코노미트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBeVlMWUV4OVNjMFhsSUp2dHoydHk4Q3hfS3Q5SGNvZklvbVhUaWs2OVZqOGt2TGdlWEwwX2U0bDVqMWlabVV0SHB1Y3QxOHBEWmJXekNGRnR4NGFJSTZRWnFEdndpbExhRnZXelV2V3ZKNjNmMV9r?oc=5",
+      "published_at": "2026-12-10T09:00:00+09:00",
+      "publisher_host": "www.economytribune.co.kr"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-07",
       "title": "AI & Service [인터뷰] AX혁신을 이끄는 구성원을 만나다.",
       "publisher": "SK브로드밴드 뉴스룸",
@@ -62,85 +71,84 @@
       "publisher_host": "www.goodkyung.com"
     },
     {
-      "topic": 2,
-      "date": "2026-12-03",
-      "title": "SK브로드밴드, 'B world' 전면 개편... \"AI 검색창으로 고객 편의 증진\"",
-      "publisher": "시사캐스트",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoOHh1akh6Rm9OUHNuUGgzUHB0Z0duUm1qbm1FZFIzcmhPV0t0bm9nS3F0Vk9RVkd4V195ZE1sb29ITlhtdENmem9rVURwY0QtelpkZHZ6MlhKNG9BTTFDMFlqZ1YwTkxT?oc=5",
-      "published_at": "2026-12-03T17:39:35+09:00",
-      "publisher_host": "www.sisacast.kr"
+      "topic": 3,
+      "date": "2026-12-10",
+      "title": "SK텔레콤 노타와 AI 모델 'A.X K2' 경량화, 응답 속도·처리 효율 높여",
+      "publisher": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUlh1MENtaUwxcFdQblBGNUVjRThOV3FBNllDWkxhZS1lMEE1dTAyd2FUSHJDSGhaTGJ4andjeGd5SlFqVm1qeDdBQXBadldZR0dWdlg3bTRvNmlDeHk0Y0lWenBCNG5FTlBGQXQ4aWcxV1U?oc=5",
+      "published_at": "2026-12-10T09:22:39+09:00",
+      "publisher_host": "www.businesspost.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-10",
+      "title": "SKT, 노타와 ‘A.X K2’ 경량화… AI 응답 속도·처리 효율 높인다",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.sktelecom.com/233826",
+      "published_at": "2026-12-10T08:35:46+09:00"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-09",
+      "title": "SK텔레콤, ‘6G 비전 페스트 2026’서 AI 네트워크 공개",
+      "publisher": "글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heHBZMEZSZS1hNV8yX0lhenM1TnRqNnJ0QmxncGlJYTJla1RjYzQ4em1xaUZtSTBuYzlTQm1rVktzLTg2Nk1IZGRueGNWY2pVSjZQaXFYcnB2WDU5c3RHWkI0bmNWa2hmMDJaVWQ4UGpodXBB?oc=5",
+      "published_at": "2026-12-09T16:28:33+09:00",
+      "publisher_host": "www.globalnewsagency.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-09",
+      "title": "SK텔레콤, ‘2026 대한민국 디지털 광고 대상’ 디지털PR부문 우수상 수상",
+      "publisher": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RU24wMGE1d0JhQTd4enZ5cW9ZVkNmejFYSW9lVUdkUmFuNE9CRmM0bWVkVkljVHBCM1JpTzRCaDFxSkcyV19ESUdLaXJUNFRBTEZVTkZJU1YzbDJ0RHJjMTMwUmhsZw?oc=5",
+      "published_at": "2026-12-09T14:53:05+09:00",
+      "publisher_host": "www.jemin.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-09",
+      "title": "SK텔레콤, 공장 순찰로봇 영상 ‘AI 기지국’서 분석",
+      "publisher": "더글로벌기빙뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sRlByRUd0b2NxSTQzNkQ1T1QwdmpENnkxOTRVOUZDVFFMX29HZDlHTV9ETlVUa0dzc29vbHVtc0ZvanJqZDNSNzR1Vy1xQWQ4bHkyRA?oc=5",
+      "published_at": "2026-12-09T14:43:00+09:00",
+      "publisher_host": "theggnews.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-09",
+      "title": "[기업 생생소식] SK텔레콤, '6G 비전 페스트 2026'에서 피지컬 AI 네트워크 선봬 外",
+      "publisher": "데일리인베스트",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLaldPQU40a0JrNWZCU1dHaXBiVS15bmk3ZDloS3ctbVhVamhzX2Jud2szSElMdmZwXzE2SFZGZnV5d3NvX0ZITHI5QUp0UmF5NExvMWFHYW9GWHZPX3pUOERIb2tjTWk3VTY00gFvQVVfeXFMUGM0NWlvTWVXX3VPR0hiUkxaMU11NmJDYTZQbWx4NUN5S0JUbFNSbkExU2FPaVYtLU1oUjNzZzZpWmlMRUxqdkpaRUxjZXNyVUFoNXpTLXNMZjNYQm5nUlNzeXIydHFiaEF5VUJ3SjVz?oc=5",
+      "published_at": "2026-12-09T14:31:31+09:00",
+      "publisher_host": "www.dailyinvest.kr"
     },
     {
       "topic": 3,
       "date": "2026-12-09",
       "title": "SK텔레콤, 로봇의 두뇌 역할 하는 '하이퍼 AI 네트워크' 공개",
       "publisher": "팍스경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jem9kQlJ5WXpEZ25KbGNyRG5GTGIxVHMwX2FxQ0p2MmEyTF9HaDROeU9FRXRqdE9KZkR0TllhTnA1emVmYlhDZTZiMWRPNjU1YnQxOHNtMmUyUWgxQkdMY2NJMjVidmc?oc=5",
-      "published_at": "2026-12-09T14:24:45+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IanNIS1R4emR0bDExYU5lc09sdFBTUVQyUWE3LTctNHlodU9qUGR3N240bllWMTRnbnlBU0xZNDhPY0lCWGhKT1h1bFYzd2JSbHJBNHpQdjBfMjdOTzR0TVJ1TnRsNllR?oc=5",
+      "published_at": "2026-12-09T14:24:52+09:00",
       "publisher_host": "www.paxetv.com"
     },
     {
       "topic": 3,
       "date": "2026-12-09",
-      "title": "SK텔레콤, AI 입은 6G 기술 공개…로봇이 움직이고 네트워크가 스스로 판단한다",
-      "publisher": "나눔경제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNFJsY3pMV2NPQTQ2REliWTMzVTFRbHZSTDBPcURtT0FLd3FwN0ZLMGQzellIWWNIdXprUGRKeVBTNFd1ODlmb1lwUDE2NTJwQTFBVEVaSERRODVFaXhQRGxyc2VwRWZNUGlDag?oc=5",
-      "published_at": "2026-12-09T14:13:19+09:00",
-      "publisher_host": "www.nanumy.co.kr"
+      "title": "삼성전자, SK텔레콤·KT와 산업 현장서 피지컬 AI 실증",
+      "publisher": "NSP통신",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SeGhqRGtXTHFGM2ZLbE0wM3JjN1VacUFGMmt3SGNBZlFJSVlSazZTa3N6SnRfek92cE5BNURYaVFtc2tQUkRBWVhlQWItenJEajRJaWcxeURBUEZ0T1FOZg?oc=5",
+      "published_at": "2026-12-09T14:13:47+09:00",
+      "publisher_host": "www.nspna.com"
     },
     {
-      "topic": 3,
+      "topic": 4,
       "date": "2026-12-09",
-      "title": "SK텔레콤, '2026 한국의경영대상' CX 부문 대상",
-      "publisher": "스트레이트뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16bHRGeUFuTzdtVzBzOVF4Q3hQS2MtNFViTVR5MG5pa0I4YUQxOE80bTNjeFhPaW1EbFRaYnBjZ3NPeDVDOHFMNDhrWWpuS2lTZThKVzZIQjlIYUxKMmQ3VlFzOWNWUnc4WThDYnY0c0FmX3M?oc=5",
-      "published_at": "2026-12-09T11:32:44+09:00",
-      "publisher_host": "www.straightnews.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-09",
-      "title": "정재헌 SK텔레콤 CEO, 리벨리온 NPU 서버 40대 도입",
-      "publisher": "CEO저널",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kZTJydDlMbWtlcnd0UVFBamVHVUJGc2gzZWw4elVrYVNaWXMycjdOLVNIRFMzZHVFbURTUHZaaDlKQUdoS1h4RTJFUmdQSFA3Z0hYbF94aTRiWldPOFBkdjd4ZzRteHfSAWtBVV95cUxNT055aExTV3JITWdsYTNQRmdSTjFVb3l4bXZEaEtvcmxfbWhjWjd1aThWaUg3LWs4am0xX210bUh1X1V4MW53YUh6R09zSXJZYi1sX1BBOE1aUWV0SWFkYWNhUWRGQjkybDFuSQ?oc=5",
-      "published_at": "2026-12-09T11:30:10+09:00",
-      "publisher_host": "www.ceojhn.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-09",
-      "title": "라우프-SK텔레콤, ‘2026 대한민국 디지털 광고 대상’ 디지털PR부문 우수상 수상",
-      "publisher": "중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NYkM2UFNydVY0YlFYMWFPUWFhWWJmTDlRbm1VU1d0OGhoT2lvcm9CS3dUYnNnTjVyS1ZIZExRTVotVVFCbnUyWmxsNzhuMFFnUUJEd0lB?oc=5",
-      "published_at": "2026-12-09T11:12:37+09:00",
-      "publisher_host": "www.joongang.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-09",
-      "title": "SK텔레콤, ‘6G 비전 페스트’ 참가…피지컬 AI 네트워크 기술 공개",
-      "publisher": "서울경제TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EYjcxNjJLbFpqdTM0R3NRUXJOc1h1MkNxY281VDh6TTVTTzBGOHdkdFIyc1dfaGNXVXFiNmtVcnhzNUlaajZad2pFSEwtbnN6YTV0VURBRnZnWW5QYkhHNDVQc1I?oc=5",
-      "published_at": "2026-12-09T10:59:42+09:00",
-      "publisher_host": "www.sentv.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-09",
-      "title": "SK텔레콤 희망퇴직으로 15% 감원···마케팅·네트워크 일부는 통합 추진",
-      "publisher": "시사저널e",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zWnJLX1RMZDNlcXN0VjVGSjNVd0lpdkFvX3JwZEJXTXVXc29xbW1wbjB4eTg5dVo5MmtaakZlWmdPTWFkY1NZZ24wOTl4WnQ3QjBKaVZmcjRqeVd0aFd4NzBzYXZHVGZvQUREM1RWNTl4clZkY0HSAXZBVV95cUxPM1pyS19UTGQzZXFzdFY1RkozVXdJaXZBb19ycGRCV011V3NvcW1tcG4weHk4OXVaOTJrWmpGZVpnT01hZGNTWWduMDk5eFp0N0IwSmlWZnI0anlXdGhXeDcwc2F2R1Rmb0FERDNUVjU5eHJWZGNB?oc=5",
-      "published_at": "2026-12-09T10:51:11+09:00",
-      "publisher_host": "www.sisajournal-e.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-09",
-      "title": "SK텔레콤, 로봇 두뇌로 진화하는 통신망…6G 핵심 기술 공개",
-      "publisher": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4LVFBeklDYkxTRm5Rekg3Q2tEWThUZHlTTURfd3JabnZWUmlTR1hzNmNSMzhOY1dkYXlERHNhXzlSRWV0dmwxQm04SzhiTDE5dGRMN2ZUSGhNYzdu?oc=5",
-      "published_at": "2026-12-09T09:27:00+09:00",
-      "publisher_host": "www.newspim.com"
+      "title": "언론인 출신 권로미 부사장, SK그룹 홍보 총괄",
+      "publisher": "코리아리포트",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OTkNsWVp4RlJPRHl2YWlQdXpST0ZkWnNfdDBRUHlyOG5jOXhqZUY5LUpTN1NreHc0LW1Rc25IdGd6VXhFRXRmbmM0eXZNUnVvdHMxS0NsdmU1TXhwOFdpLV93c2JNMFRiX281VkdrTG4?oc=5",
+      "published_at": "2026-12-09T13:36:31+09:00",
+      "publisher_host": "www.koreareport.co.kr"
     },
     {
       "topic": 4,
@@ -206,85 +214,112 @@
       "publisher_host": "news.kbs.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-07",
-      "title": "“석유화학 넘어 AI·친환경으로”… 울산시·SK그룹, 미래 산업 지형 바꾼다",
-      "publisher": "뉴스21 통신",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJLWVwUTNpb1pBSmNDWkZfVWNjVW9WT2dKdEY4dUdGSmVVM2dKc3FnbnlaN1BrTzhINFV0X3dmTGFSQXFpVW1GczNKamx1bFRSQTF0MTVR?oc=5",
-      "published_at": "2026-12-07T20:51:52+09:00",
-      "publisher_host": "www.news21tongsin.co.kr"
+      "topic": 5,
+      "date": "2026-12-10",
+      "title": "포스코 광양제철소 노사 상생의 결실, 43억여원 지역상권으로",
+      "publisher": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oNU9iVUNPbHJUT0ZNMGhmczhJVjFLbmV3M1ZjNEdCZ09HRm9RNElySGY2MEVXSUczc3I2ZW1Oa1gyUWU1SVlHYUQydUNuLU14TkVwMkhBa0RVNXBpNE5ZNUdXcFQ?oc=5",
+      "published_at": "2026-12-10T09:40:46+09:00",
+      "publisher_host": "www.m-i.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-10",
+      "title": "부평구 방관 속 해고 위기 환경미화원, ‘고용승계’ 대책마련 최후통첩",
+      "publisher": "인천투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2U09vN1dsa1dTMTJNU3ZTQ2RTYk4yTVF4LWFRbE5CZzhOSWtLY3g3SWY5V2g5RWROU0xMNzRoOGM4YmlWLXo3dXJ4TG0wUjZZZU1lN3BFVUR3dkF5MkFsT2NBXzZZM1E3LXZEc2JnUHc?oc=5",
+      "published_at": "2026-12-10T09:25:26+09:00",
+      "publisher_host": "www.incheontoday.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-10",
+      "title": "공노총, 한국ESG대상 비영리단체 대상…노동조합 최초",
+      "publisher": "서울일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVmhtbl9uZUJJak54aUNUTEVLdXZHRzJ5aWtKY3hQTXJqdTNwVGE2eGVQaGRveW84RzB3d0xyT2JMWjNSSUxLakJ4STRES01fV05UejE5QzhPZm10U0hPTmJ1aW55NmwyeWktYVBDZ9IBb0FVX3lxTE5WVmhtbl9uZUJJak54aUNUTEVLdXZHRzJ5aWtKY3hQTXJqdTNwVGE2eGVQaGRveW84RzB3d0xyT2JMWjNSSUxLakJ4STRES01fV05UejE5QzhPZm10U0hPTmJ1aW55NmwyeWktYVBDZw?oc=5",
+      "published_at": "2026-12-10T02:02:26+09:00",
+      "publisher_host": "www.seoulilbo.com"
     },
     {
       "topic": 5,
       "date": "2026-12-09",
-      "title": "삼성카드, 성과급 불만에…창사 38년 만에 노조 출범",
-      "publisher": "KB Think",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5abkdDQjNRbHFFOWRtQ3lFYzhCb0VWWmNleEhLd3hEX19xUWlEUnl0ZzFjdnltYUU5c3VjSmpEOERvT0Vndkg3aF82b1lfTFhUb29fRHBYZGZXSzRTb3JabWliX2wzY2VveF9xU0lway1DZw?oc=5",
-      "published_at": "2026-12-09T15:35:41+09:00",
-      "publisher_host": "kbthink.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-09",
-      "title": "삼성카드, 창사 38년 만에 첫 노조 출범",
-      "publisher": "전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1dm9GTDQ1MlBLVGs3aHQxdnp3UFRwOHNoLWhQaHNvcnFNNk1NZXNGbFNpTFhaOE9GY2hYRTVvY3hjSHhSbDU4OTI5ODExdw?oc=5",
-      "published_at": "2026-12-09T14:58:29+09:00",
-      "publisher_host": "www.etnews.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-09",
-      "title": "삼성카드 38년 만에 첫 노조…\"깜깜이 성과급 바로잡겠다\"(종합)",
+      "title": "[2보] 철도 노사, 교섭 타결…10일 총파업 유보",
       "publisher": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTXppWl9Sd1o5eW5lX3FLSDV3UnRGWmhCdEsybVRPUVk2RTY4dWZwRzlkWDM1Z1pXZkNHTkRQVVUwSk9SdmJ4aUl0QmRhZ3hpUkFuLUxQdy1wQjjSAWBBVV95cUxOMF9CMHVrSjVvM2FzdzJrQmNnSU9YbkxrR2l1YlJLUUNaQlJCaGtJcm9US2VFTWlqWWtUTjFlTE5sckVOb3RDUHhCcHl1ZHl0V0k4a2NmVXhEZmo2ZmNpSHc?oc=5",
-      "published_at": "2026-12-09T14:34:34+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05bFFzb25LVWRvWGVEakZROWlTSURGT0JXOWd5ZE1HY0xhWE1oblBPb3RXRVpJNG1zTkdhVW5EcFhGakctRm5UcTVPRjlmRkhmRzlubF9pdWQzekXSAWBBVV95cUxQcmhVMnpMQUNIV3ctVmNDT1Z2R0ZsQklFR2hCMkNVd1U1UVhRMktMZWVFSHNiOFF6d21wQlBmX2V3UjRoYzFuU0dNREt2M2FOUzBRWEVmTjZSajM3UnFyLUo?oc=5",
+      "published_at": "2026-12-09T23:58:37+09:00",
       "publisher_host": "www.yna.co.kr"
     },
     {
       "topic": 5,
       "date": "2026-12-09",
-      "title": "삼성카드, 창사 38년 만에 첫 노동조합 출범···성과평가·임금체계 개선 추진",
-      "publisher": "폴리뉴스 Polinews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydy1fS0VCVTJpSWo3bjdTRWVULWNGNm5mVUV0MHdzeU1IVG5oaTd2VmpXaWplU1NHREN0bEd5Q3pPejNqNmxfRVkzdGJXN21oY2JmT25XUllSMFY3ZUUtclg4STBUQlZZYS1OUm13?oc=5",
-      "published_at": "2026-12-09T13:19:23+09:00",
-      "publisher_host": "www.polinews.co.kr"
+      "title": "삼성카드, 창사 38년 만 노조 출범",
+      "publisher": "참여와혁신",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FQVg1Q0RmN2pBcjFuZ2FGMW95UjVMbzBRX2VQZ0VPQ3dqU1YzOXlfTEFfUUhlRVktRHZWSzJWR2o5dzdfRzU2cGczY0tLS1pVWUJpZzZSNVBwOTAwT2JQYWJhajBscG45ckQxS1lR?oc=5",
+      "published_at": "2026-12-09T22:48:08+09:00",
+      "publisher_host": "www.laborplus.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-09",
+      "title": "전국공무원노동조합 법원본부, 조희대 대법원장에게 사퇴 촉구",
+      "publisher": "정경시사 FOCUS",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wMGt3NTNzNWtKUWJEYjRPVW9wOEw0WWk1cXk4MElOMTRyVFBHbFVkM3FfVHV1RnBhY0hlMzZaSzI3d1VtTzl1bHJJZ1BaOWJTTTFvVG9qcXhIeDBnVDVnSEo4NVpqN1Rh?oc=5",
+      "published_at": "2026-12-09T21:48:58+09:00",
+      "publisher_host": "www.yjb0802.com"
     },
     {
       "topic": 5,
       "date": "2026-12-09",
       "title": "여주시청 공무직 노동조합, 2년 연속 이웃돕기 성금 기탁",
-      "publisher": "경기탑뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54M0Rta1JCZXRucEE5VXM0djVfMkRQODNPRkNNanE4SmpqSk1RYkw0WEtsbnpEZEQ2WE83ZnJwcWF5c1JVVUhFZWRTVlZxY0pkdnEtck5Ha3JHeVRqdWEwUENTcFBLUQ?oc=5",
-      "published_at": "2026-12-09T12:30:16+09:00",
-      "publisher_host": "www.ggtopnews.com"
+      "publisher": "뉴스파노라마",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43QjRYSUl2STZGNTFiZl8yNjMyXzJlSDhxMmI4UWJMLVljYV9ZNEhiLWJjWUgwR1owXzRlcnM2aUx3YjdobG83el9IVWZsb09jZTV1b1pGVURMeG1EWVdjd29KX29LbGRCeG44ZFRDYw?oc=5",
+      "published_at": "2026-12-09T21:02:54+09:00",
+      "publisher_host": "www.newspanorama.kr"
     },
     {
       "topic": 5,
       "date": "2026-12-09",
-      "title": "인천공항공사, 노사 상생협약·2026년 임금협약 체결",
-      "publisher": "전기신문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SLWg0eGNPam9RMGd6c0NER0FCSDM3a2tVbTlQSmVGaGtYZXhZajh2NXZLVC1LWTJ4ZXd0clpjRDZpS1RKZldzeGJza1lncG1rX3g4bUhZU2lHSF8wd25hSjdUT01YMWlwY2tXTtIBcEFVX3lxTFBKQ1I2ZXhxOUNpRlZRcUxwOHBwbG1EemQxLTZtblZxSWV6QXpDSDZQLURlemg5aVV1NzhIREswZFY4T2dfd1M3UnlDclQtcXlLcmt1VDRuM3dfOEwtcXJEZDh0d25mOVFqaU9sdG43a2Y?oc=5",
-      "published_at": "2026-12-09T10:32:15+09:00",
-      "publisher_host": "www.electimes.com"
+      "title": "철도 노사, 4차 본교섭 재개…총파업 하루 앞두고 합의도출 시도",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93R0xrb2FUVFBvaklBakwzd1ctNXZQTDZ2WEdvOERnRVZxWEtSU19JLVAyb2hFTW5WRG9Db1NJRTMxSFN0QUxqNkJoNUFhSGVDVUdZVVRmOFd1dEnSAWBBVV95cUxNdndkdGNQNHpWWGM1bERMa3hBbFZNTmNBXzJqMXpyUjJZaFdjcDZPMk1RNE9NVjd5eDZuN3hNN3lZdng1MFFDZTV5NzNnTUVqVm5DYmx5MjAxX2xhOGpfQk4?oc=5",
+      "published_at": "2026-12-09T20:48:01+09:00",
+      "publisher_host": "www.yna.co.kr"
     },
     {
-      "topic": 5,
-      "date": "2026-12-09",
-      "title": "전남광주교사노동조합 제5대 위원장 이민관·수석부위원장 이성은 당선",
-      "publisher": "순천독립신문",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQcFJITTNoQ1g4Z2NROFFqcWdtU18tbVpQRWhqZ0Q2UmJlUEhqcmtrdU5VX1dMUUhFWkh2QnVNcnBsRHdKMlF5Tmh5RUdMekdXUWw5QmQxUkZickt2eDkxcGhocURWUDFoeGV1OE1memVLZjNhNkgtOE52YU1kOTBMc0dlejVJcnhxVjhUSWdfY2w4NXZZOWgxQ1M1Zlh1aEVqeHZQM01LbDYxa0NERG1NNWIxLWd4ZWM3aURUSGpQNnZaaFhGbkR1TDlVTGNpMDlvem9TR1BKaXlBOFJoVDlRNVZRNG1PTXdPWjdKTlVfazI3MTJPb0hBT3lzYnMtNmFBem9xekUwXy05eTdmaC1zQlk3ZFdkTTY5R3pER3JXd0VjSFBHdG9UMkh0dVZuVGJXLTNGZURPT3VLUXc5MWZTVGpTZnljaTZmXzZyVlJLeUFYa3JGTFAweFFhU3JVVkVtWVhBTGRYZlJ5bV9rVDJ3Q2F2RGxqVVZCN0JtcjQ0MEFIRUNxMEdLaWhaNnRrUGlaVkxQYlNfbG5vaGhaSXpBMlo5SnJzUFVNeTIzUV9qM251NjBJdVk1aTJVMGNSaGc?oc=5",
-      "published_at": "2026-12-09T10:23:19+09:00",
-      "publisher_host": "www.sunchon123.com"
+      "topic": 6,
+      "date": "2026-12-10",
+      "title": "오늘부터 개정 근로기준법 시행… 4시간 근무 시 휴게시간 없이 즉시 퇴근 허용",
+      "publisher": "nbn 시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TZ0Z5VVpDc1RHaERzSW4xblJGWHdQSmdrb2JVSEotSGFTR3pqazk4Yml3THdpUjdfcGdpbGQydV9aNlFoUFRrWjMxMXUwMzJScDVqa1VyWGc3dmdDMGRwdkVkQ0VHcFRtSEE?oc=5",
+      "published_at": "2026-12-10T09:49:21+09:00",
+      "publisher_host": "www.nbnbiz.co.kr"
     },
     {
-      "topic": 5,
+      "topic": 6,
+      "date": "2026-12-10",
+      "title": "노동법 밖의 노동자들-일하는 사람 기본법 발의에 부쳐",
+      "publisher": "인천in 시민의 손으로 만드는 인터넷신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlZ1pjek05NEJ2SzZDd0xGT01TcC1iUy1MN29RcVE5WTVhcXJiamotcVdmcE0wVm9CM3hCUGt6YzdjUDVja0p4N3pXVkNFeFNtMVA1eWwydXR3SXQ4NVc5dVoyRjJnVG5hMFhZ?oc=5",
+      "published_at": "2026-12-10T08:30:00+09:00",
+      "publisher_host": "www.incheonin.com"
+    },
+    {
+      "topic": 6,
       "date": "2026-12-09",
-      "title": "삼성카드, 창사 38년 만에 첫 노동조합 결성",
-      "publisher": "민주신문",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMDFwd1F5dG5vUGwwaTE5Zng2TktqWUZhY1FtbEFfZ1lZbEVFS1AyQ3BUa1luVVljQkpsMTdBYjJxQm8yTkF2dXUzVjJCWllDa0p2emRvSFByRm5HdVYyenhQQzE3S3E0Nkln0gFrQVVfeXFMTkowMXB3UXl0bm9QbDBpMTlmeDZOS2pZRmFjUW1sQV9nWVlsRUVLUDJDcFRrWW5VWWNCSmwxN0FiMnFCbzJOQXZ1dTNWMkJaWUNrSnZ6ZG9IUHJGbkd1VjJ6eFBDMTdLcTQ2SWc?oc=5",
-      "published_at": "2026-12-09T09:55:17+09:00",
-      "publisher_host": "www.iminju.net"
+      "title": "4시간 근무시 바로 퇴근 가능...근로기준법 시행",
+      "publisher": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wOGRteUhjVGdzb2FZTzdna0RKNVJNTjF5QUhRRkhBQXNhWEZxVGF5X1M2SkF4TE9YRjc5SjJJUE13dXZrWjZ0VFpqbW5ZbndrR0hLbQ?oc=5",
+      "published_at": "2026-12-09T18:43:52+09:00",
+      "publisher_host": "www.mk.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-09",
+      "title": "반차 쓴 날, 4시간 일하고 바로 퇴근한다…개정 근로기준법 10일 시행",
+      "publisher": "뉴스후플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXSFJrRFBrWXEtYzZQR0RwcXMxdVdrZXNvbXh0SThUdVFTeUJQTExIV29hRDN4UzNwRXVfeUg4ZEpTdEUzREp1akVVQUN0eXkwWGdvSUYtZDhtVzROMkY2R2FlRXFtUVRBUzRzUUJR?oc=5",
+      "published_at": "2026-12-09T17:02:00+09:00",
+      "publisher_host": "www.newswhoplus.com"
     },
     {
       "topic": 6,
@@ -294,6 +329,15 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZSUo1bzUwak41ZXpmWlJfSk1kdmt2ak8xbHRpNjY3dlF2WFJibHNuNE54cm5Oajljcm9tRTB2RU9meGtzOG1NaEg4SmpWSWRPOENzbVY2OUp0eUwxWk1taFlPc0NEcUtzN0RV0gFwQVVfeXFMUDVoN2NzTGhhLWtlUU53TG9RQnhiYmpXaENSaWFFYi0xVFg5TG9JRU1VSDc1N3lYSjlicE1oejlZTWlmb3lwUEo3MGNjXzBhMG0zNHF6ZG9JTXQ4WTFCMjh6YUpPVEdudndPQzAxQlJEbA?oc=5",
       "published_at": "2026-12-09T15:15:26+09:00",
       "publisher_host": "www.mt.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-09",
+      "title": "4시간 근무 시 휴게시간 선택권 확대",
+      "publisher": "환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNWNFVnkyTXRSc1lRRDhIbzdrV0hZbkhtVlM4dXNpZlJ1TnBfem8yMU4yLVNUMHJ1V2pqM1E2WlBDQlU4dGFUaEZ5ZE4yaUxNYUFEZ01NT21iY3lRcWxENTVKbDJTTW13?oc=5",
+      "published_at": "2026-12-09T15:03:04+09:00",
+      "publisher_host": "www.hkbs.co.kr"
     },
     {
       "topic": 6,
@@ -314,49 +358,49 @@
       "publisher_host": "www.labortoday.co.kr"
     },
     {
-      "topic": 6,
-      "date": "2026-12-08",
-      "title": "개정 노동조합법 시행 원년 … 제주노동위 접수 사건 늘어",
-      "publisher": "제주투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jWHJHclJIUVFVWDJIYkY0TzVHNzFsNG53bWRfbjlMSEtVa0JVZzA0V1BKenhOdDNsR0c0UTlLd2ctdGM0ejdYdTZSdElCV1lBaHZWS1ZFcFJfaEtlNXJ5TGF5Tl9IVVNiMEJDdXJR?oc=5",
-      "published_at": "2026-12-08T18:39:45+09:00",
-      "publisher_host": "www.ijejutoday.com"
+      "topic": 7,
+      "date": "2026-12-10",
+      "title": "ILO SCORE Programme comes to Moldova to enhance productivity and working conditions at enterprises",
+      "publisher": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUpvUURfVVpUVi1YeDVDOVJKMXV5UXVhTkhtZ1VUZVB6TnNxdVJmajdyejhqTUdWNGx6cGRla3hoNUNpZGtydlhDeHZCbGQ3TmlJYXFBZ25MMTZKMU1oVUoxWEFBUkZVYVRNVmNITGd6ZmZMdmNDa3V0OTlMYW05SUJBM3JVcWRzZ3I4eUpmUl9BTU1vWmxXMzFFWFZncVpvUHc?oc=5",
+      "published_at": "2026-12-10T04:16:20+09:00",
+      "publisher_host": "www.ilo.org"
     },
     {
-      "topic": 6,
-      "date": "2026-12-08",
-      "title": "제주노동위, 개정 노동조합법 '복잡해진 분쟁' 효율적 해결방안 모색",
-      "publisher": "헤드라인제주",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IZHo3TUltX3dKaWxVcFMtUW03TGotY05DVWFkVExOWnJuQ0psZVNxcndCT2RWcTZGczc5UFpPMmhfMG0tUXZ2b1psZW9FTzVTQVVuaXFtbF9wODlmb3RNdXdEY01wUUYxOEFjX0g1Mkw0MW8?oc=5",
-      "published_at": "2026-12-08T17:10:23+09:00",
-      "publisher_host": "www.headlinejeju.co.kr"
+      "topic": 7,
+      "date": "2026-12-10",
+      "title": "Trade union leader urges labour movement to step up in battle against antisemitism",
+      "publisher": "The Jewish Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQl9wZ2pub0hVM1Q3NU1vZi1VYS1GQXpZWkl4WmV1am56SHBOanR0ZGJ2bnVxdWg1MTU1WlY2ajdfeHZHOWwtTVI1Mjd2S2FfUGRMeS1Xa21kZTAzbTRuWksyakFweS1YOTVrZXB0ZHZwVjA2UUl4ZnBwSFpjcGtScm5JMXdDX2M3TFFBeWlMZ19IeXlsUnZ5SHdiVWp0SWYwQ1NyUzBRcnE5VDJ3azdpX044M25DMlgtZXozSmFRMDhjX0t0V1E?oc=5",
+      "published_at": "2026-12-10T03:06:22+09:00",
+      "publisher_host": "www.thejc.com"
     },
     {
-      "topic": 6,
-      "date": "2026-12-08",
-      "title": "[LAW투데이] 회사 징계받을 때 변호사 동석?... 달라지는 노동법",
-      "publisher": "법률방송뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EOTI2M0VVUW1SMUFscXMwUVVWajNPMzB6UW1zTkxaVklqWFZuN3JfeFVfSF8zbFNGWXlGc0EwaFJhMDZDeXJVcGxOeFY4aDBrRTBrZjVOUlI3MXUyUDZYMEVmaTg?oc=5",
-      "published_at": "2026-12-08T16:34:17+09:00",
-      "publisher_host": "www.lawtv.kr"
+      "topic": 7,
+      "date": "2026-12-10",
+      "title": "Trade union leaders seek to control opposition to Burnham government’s public sector pay cuts",
+      "publisher": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xS3RKaElRWlFoSk5yZ3g0dzhhMGkya0kteWJuX1V0OWY0RFlUOU5yS1h2U3JHeE1nbDBXVmVQa00yZk54cWNSTjhLMkdtVnEyRnRLZDVkZVQxRHJzcFNUQTVrTlJhQlNF?oc=5",
+      "published_at": "2026-12-10T03:00:58+09:00",
+      "publisher_host": "www.wsws.org"
     },
     {
-      "topic": 6,
-      "date": "2026-12-08",
-      "title": "국회 기후에너지환노위 고용노동법 심사 소위원회",
-      "publisher": "뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tdlEtTWxZa1V1cUU4ZEFWczNmQ0hMM1JEUUpaZVVocE9QdjlaX1dMbmRJUVpJYWFoZjExV2VLdEpRYUdURjFmN0R5SWc5RnpoMS1GTVVaQmlYTUpMdkYwQw?oc=5",
-      "published_at": "2026-12-08T14:55:57+09:00",
-      "publisher_host": "www.newsis.com"
+      "topic": 7,
+      "date": "2026-12-10",
+      "title": "Employment gains lose momentum in Latin America and the Caribbean, ILO warns",
+      "publisher": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2hIOS1FT0gzZE4yVzdQaXlpSzNpczJMQ3VYaGtoRjFKN3EwQWh1Vi0tTjljZmNWdEZHQzZNb2RhVmpxWnJPRjdPMXp3WVN3UG1qRmxMbFBXMkhTeWtSRGI4dTNheDFQV3RUWjZYajRPSUZTanJScjJZUWh6a09sY3M2ZWI3WTdtYWE0QzlMWEVzTlNlRjdxQXNPcm5BdTNwZmVoNg?oc=5",
+      "published_at": "2026-12-10T02:28:28+09:00",
+      "publisher_host": "www.ilo.org"
     },
     {
-      "topic": 6,
-      "date": "2026-12-08",
-      "title": "강제력 없는 '일하는 사람 기본법', 왜 만드는가",
-      "publisher": "OhmyNews",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94aXNiQ216bGdKcGh1WldwTDRZSjNFMGMxRUhXSXBTUHdPamJaa2RkaUVHa2R5LWV5Y1FQUHBaT1U3dUVpTWNjcENMem1TYUxxTzVOeVh5cGRoamo4QTBqUEcybXVONko0Y3FrbERkSjhIdk14UDFJ0gF0QVVfeXFMUDRlbzRPV0s2UXdZOHppY0VWV0JhX0JLN3FNQ1Z3RGZZVXRhOUtrUnc2YmJtT0pWNzRRU3JXazlxdnZ4M1dFd2dhVlZNekZaU09TTGxsOU84bjVLLWVROWsyS2JtS2p4VnRNZ0V0MGY5V0tmZEU?oc=5",
-      "published_at": "2026-12-08T09:54:00+09:00",
-      "publisher_host": "www.ohmynews.com"
+      "topic": 7,
+      "date": "2026-12-10",
+      "title": "ILO Warns Latin American Job Growth Is Slowing",
+      "publisher": "Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkwxVTVhUHFfcUx6V1lmVEhEYzhBZUYwY0E0NTJuQUpGUnpUaFZxVnhmX3B5MWhIdXdMdVBVMEpaSXZZOENlcFd2eFRqQnlPX3ByRzZwNFdHZmhqQnhVV09BcWZNaFNwS1hjcDhjVkdOQVAyZXhrWl82M2otN1FHcHBsaHhKWjlBUFE?oc=5",
+      "published_at": "2026-12-10T00:32:00+09:00",
+      "publisher_host": "www.miragenews.com"
     },
     {
       "topic": 7,
@@ -379,56 +423,11 @@
     {
       "topic": 7,
       "date": "2026-12-08",
-      "title": "국제노동기구(ILO)는 엘니뇨 현상으로 인해 아시아 태평양 지역 일자리의 3분의 1 이상이 위험에 처해 있다고 경고했습니다.",
-      "publisher": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXRySWxKTXNsSXMwUkg3R2FxOHVsUExycUVVUDNqbE9iMFF4VFJFLWdUUEJzZ1NCREs1M1RsQVZsVDQ0bUFsaFBOSjN6LTQzeV90TlhHZXhJeFk4VVhGSkhfSnZxODFwQ0phLUt0c3FNMjVudHc3Q0NEZXpNUkxMb0g2VThsbG5BeU9leVFBM3ktekxDM3NvcUFGZTE2elh1S0w3REI2U3dDUERUVmpN?oc=5",
-      "published_at": "2026-12-08T14:26:23+09:00",
-      "publisher_host": "www.vietnam.vn"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-08",
-      "title": "Examining the updated trade union information duty",
-      "publisher": "People Management",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW9QREFJNnd2aFJsOHlpbTg5U2t4c3pIUVB6YzF2d3ZRR0NPSHdRUmkxcnp1RGF4YnV6QXZVR2hVY0hQNEFzYXBSY3EwRThRYVhQYjd4MVJNNEwxbzFqd1RscjBMS1ZqQ2N0Y0wxZF8xTHhMSEg3ZUh0VUFpX2t1TmozSkRkeldrMUxlWno0OVRtSC1USXFzWmNwbDlnZw?oc=5",
-      "published_at": "2026-12-08T04:09:38+09:00",
-      "publisher_host": "www.peoplemanagement.co.uk"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-07",
-      "title": "ILO, EU에 \"일자리의 질을 경쟁력의 핵심으로\" 촉구 - 뉴스 및 통계",
-      "publisher": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORlp5STI0eWhlVk9KQ3RtZ1ZXSWpsSXR3MXBQR3VvdU1vY3FKSVdyMlR3ZkRiZUVpZ1AtZm15elVOTXhEbDY2dXZVX3U4VXRyczVpSWFXWWd5aXhfY0VXOHhrLUtXeTdIMHl2SEZtRmhkNmVRX0k4a1o5VVB3UFV0Q1BFM0RiTU5oa2h2dlJLUGFMb1luNVE?oc=5",
-      "published_at": "2026-12-07T21:40:31+09:00",
-      "publisher_host": "www.indexbox.io"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-07",
-      "title": "Skills Advisory Committee, EU and ILO deliver new skills roadmaps for jobs and growth in Zambia",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNVUtQkpaUHhvOWh6SjJWdDZVT1Jfdks0MTNQRXJNRG16aGM1bUVvWTlsa0VGVFVRMWYtZWo3Z0p0dlJGb3pXUU9kRXlaT3I1b3g2Rnp2dm9qdEVMRXFuZ2xpWHdTMzNVU0ZJc0l1OUdqS0RmZnRsSGFDRUhlMmZ4UXpHbF9zTFFHODlZdmVhZmhCeUF4bW44QUxJV2JWZl9qNXlqcUNfXzhTWkU?oc=5",
-      "published_at": "2026-12-07T21:20:08+09:00",
-      "publisher_host": "www.ilo.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-07",
-      "title": "ILO: Quality Jobs Key to Europe's Competitiveness",
-      "publisher": "Mirage News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcmI1OTlsRnVXSUhadkdGLURFb1ZMeGROOXNrTUxEdk1nblFUa0Vsd2hIQkxZLVZDanBLNnl1UURuZGt0bkVSRncyZGtybEhaUllFV3FORkh6U0t4VXR6YmpWQnBnbGhqYzJuN3BJMnJYSmZoRG1VLTR2c1RaX2drWnFXZV81TU5xQ09v?oc=5",
-      "published_at": "2026-12-07T21:07:00+09:00",
-      "publisher_host": "www.miragenews.com"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-07",
-      "title": "EU, ILO Unveil Zambia Skills Roadmaps for Jobs, Growth",
-      "publisher": "Mirage News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHU3U2NHNkRCeXBBd3VRSFNtX183cHF3RDd0OWpiUnY2SGdYSUx5azZKTlY5b1llbk5CVWFOUUFiQmo4enRfcFZrYVZhMlpadmtEYTdEN0NrODJHZVhpMnpaSVpDeTkzX1BqTko5ZG83RGJDN2hKM0dJbnVub3NFRHRhUEh6YVB1?oc=5",
-      "published_at": "2026-12-07T21:07:00+09:00",
-      "publisher_host": "www.miragenews.com"
+      "title": "Egypt discusses wages, labor with ILO",
+      "publisher": "mof.gov.eg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTlJNjdFVzE0cmxUZXh2YXdEeUJ3ODctcjh4d0tEX3NlUF8tbGtrSE5EWF9qMzNKN240UlJkNW1FZXhoUEp0Z1l4VWtGN200Um1kUjQzN091UmpTNDM2b3R4cXBUQ2Q3X04zQVJvZXpBOTROZ3cyX2ZlTHVmZHlMQ3ZPdENsQQ?oc=5",
+      "published_at": "2026-12-08T22:31:52+09:00",
+      "publisher_host": "mof.gov.eg"
     }
   ]
 }
