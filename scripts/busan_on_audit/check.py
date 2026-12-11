@@ -9,8 +9,18 @@ from busan_on_recovery import (ROOT, PRIVATE, REQUIRED, inspect, read_json,
                                validate_keys, api_call, Blocked)
 
 def audit(s):
-    inspect(s, ROOT, stat.S_ISDIR)
-    owner = inspect(s, PRIVATE, stat.S_ISDIR)
+    # Report only known account paths. An SFTP jail may expose a different root.
+    print('home mapping', {ROOT:'web',PRIVATE.rsplit('/',1)[0]:'account','/':'jail'}.get(s.normalize('.'),'other'))
+    for label,path in [('configured_web',ROOT),('configured_private',PRIVATE),
+                       ('relative_web','html'),('relative_private','busan-assistant-private'),
+                       ('jail_web','/html'),('jail_private','/busan-assistant-private'),
+                       ('current_common','common.php')]:
+        try:
+            info=s.lstat(path)
+            print(label,'directory' if stat.S_ISDIR(info.st_mode) else 'file_or_link')
+        except OSError as exc:
+            print(label,'errno',exc.errno)
+    owner = None
     errors = []
     def check(name, operation):
         try:
@@ -20,7 +30,16 @@ def audit(s):
             errors.append(name)
             print(name, str(exc) if isinstance(exc, Blocked) else type(exc).__name__)
 
+    check('web',lambda:inspect(s,ROOT,stat.S_ISDIR))
+    try:
+        owner=inspect(s,PRIVATE,stat.S_ISDIR)
+    except Blocked as exc:
+        print('private',str(exc))
+        errors.append('private')
+
     def config(name):
+        if owner is None:
+            raise Blocked('private_unavailable')
         path = PRIVATE+'/'+name
         if s.lstat(path).st_uid != owner.st_uid:
             raise Blocked('owner_mismatch')
