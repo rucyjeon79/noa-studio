@@ -39,40 +39,23 @@ jobs:
             inspect(s,ROOT+'/common.php',stat.S_ISREG)
             assert api_call(read_json(s,PRIVATE+'/activity-account.json'),'activity.php')['activity_member']['id']=='busanjibuon'
           
-            import subprocess,collections,json
-            from busan_on_audit.prepare_candidate import patch_comment,patch_notification
             names=['activity-account.json','push-vapid.json','ai-chat.json','comments-settings.json']
-            for n in names:inspect(s,PRIVATE+'/'+n,stat.S_ISREG,0o600)
-            cmd="""set -eu
-          umask 077
-          cd /hosting/rucyjeon79/busan-assistant-private
-          d=gas-config-backup-20261211
-          if [ ! -e "$d" ]; then
-           mkdir -m 700 "$d"
-           for f in activity-account.json push-vapid.json ai-chat.json comments-settings.json; do cp "$f" "$d/$f"; done
-          fi
-          test ! -L "$d"
-          for f in activity-account.json push-vapid.json ai-chat.json comments-settings.json; do cmp "$f" "$d/$f"; done
-          echo VERIFIED"""
-            with t.open_session(timeout=15) as ch:
-             ch.settimeout(20);ch.exec_command(cmd)
-             ok=ch.makefile('rb').read().strip()==b'VERIFIED' and ch.recv_exit_status()==0
-             print('private backup verified',ok)
-            print('server runtime files',sorted(set(s.listdir(ROOT+'/busan-assistant')) & {'newsroom-account.php','gas-receipts.php','comment-worker.php','notification-api.php','recovery-lib.php','gas-worker.php','scheduler.php'}))
-            counts=collections.Counter()
-            for n in s.listdir(PRIVATE+'/comment-queue'):
-             if not n.endswith('.json'):continue
-             try:
-              with s.open(PRIVATE+'/comment-queue/'+n,'rb') as f:state=json.loads(f.read(65536)).get('status')
-              counts[state if state in ('pending','posting','posted','uncertain','skipped') else 'other']+=1
-             except Exception:counts['unknown']+=1
-            print('queue counts',dict(counts))
-            for n,patch in [('comment-worker.php',patch_comment),('notification-api.php',patch_notification)]:
-             with s.open(ROOT+'/busan-assistant/'+n,'rb') as f:src=f.read().decode()
-             if n=='notification-api.php':print('member preferences integrated','notification-member-preferences.php' in src and 'busan_push_pref_read(' in src)
-             try:out=patch(src)
-             except ValueError as e:print(n,'candidate incompatible',str(e)[:100]);continue
-             print(n,'patched lint',subprocess.run(['php','-l'],input=out,text=True,capture_output=True).returncode)
-            assert ok
+            folder=PRIVATE+'/gas-config-backup-20261211'
+            try:s.mkdir(folder,0o700)
+            except OSError:pass
+            inspect(s,folder,stat.S_ISDIR,0o700)
+            for n in names:
+             inspect(s,PRIVATE+'/'+n,stat.S_ISREG,0o600)
+             with s.open(PRIVATE+'/'+n,'rb') as f:data=f.read()
+             if n not in s.listdir(folder):
+              with s.open(folder+'/'+n,'wx') as f:f.write(data)
+              s.chmod(folder+'/'+n,0o600)
+             inspect(s,folder+'/'+n,stat.S_ISREG,0o600)
+             with s.open(folder+'/'+n,'rb') as f:assert hmac.compare_digest(data,f.read())
+             print('backup verified',n)
+            print('queue modes',[oct(stat.S_IMODE(x.st_mode)) for x in s.listdir_attr(PRIVATE+'/comment-queue') if x.filename.endswith('.json')])
+            with s.open(ROOT+'/busan-assistant/comment-worker.php','rb') as f:src=f.read().decode()
+            print('standard token check', 'HTTP_X_BUSAN_AGENT_TOKEN' in src, 'native receipt', 'busan_on_supplement_v1' in src)
+            print('settings enabled',read_json(s,PRIVATE+'/comments-settings.json').get('enabled') is True)
           
           PY
