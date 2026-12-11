@@ -80,6 +80,9 @@ def audit(s):
 
 def main():
     host,user,password,pin=configuration(os.environ)
+    for domain in ('skhnslu-busan.com','rucyjeon79.dothome.co.kr'):
+        addresses={entry[4][0] for entry in socket.getaddrinfo(domain,443,type=socket.SOCK_STREAM)}
+        print(domain,'matches configured host',host in addresses)
     with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as transport:
         transport.get_security_options().key_types=('ssh-ed25519',)
         transport.start_client(timeout=20)
