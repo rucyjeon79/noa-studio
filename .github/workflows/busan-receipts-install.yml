@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
       - run: python3 -m pip install paramiko==3.5.1
-      - name: Install only a new read-only receipt endpoint, never replace an existing file
+      - name: Validate live Busan compatibility and preserve private settings
         env:
           BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
           BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
@@ -26,7 +26,6 @@ jobs:
           import os,socket,hmac,paramiko,stat,uuid,urllib.request,urllib.error
           from busan_readonly_check import configuration,fingerprint,ROOT,PORT
           from busan_on_audit.busan_on_recovery import PRIVATE,inspect,read_json,api_call
-          src="<?php\n// Fixed read-only daily publication receipts. Never accepts work or credentials for publication.\nini_set('display_errors','0');\nheader('Cache-Control: no-store');\nif ($_SERVER['REQUEST_METHOD']!=='POST'){http_response_code(405);exit;}\nif (!hash_equals('639baf9d8dce1d186f26eaceb258137d06bdcec06c8d890f950bf25631c6bdd1',hash('sha256',$_SERVER['HTTP_X_BUSAN_READER']??''))){http_response_code(403);exit;}\nob_start();\nrequire_once dirname(__DIR__).'/common.php';\ntry {\n $day=(new DateTimeImmutable('now',new DateTimeZone('Asia/Seoul')))->format('Y-m-d');\n $admin=sql_real_escape_string($config['cf_admin']);\n $out=['day'=>$day,'note'=>[],'news'=>[],'errors'=>[]];\n $boards=sql_query(\"SELECT bo_table FROM {$g5['board_table']} WHERE bo_table='note' OR bo_table REGEXP '^busan_news(_[a-z0-9_]+)?$'\",false);\n if(!$boards)throw new RuntimeException();\n while($b=sql_fetch_array($boards)){\n  $t=$b['bo_table'];\n  if(!preg_match('/^(note|busan_news(_[a-z0-9_]+)?)$/D',$t))continue;\n  $kind=$t==='note'?'note':'news';\n  $q=sql_query(\"SELECT w.wr_id,w.wr_datetime,w.wr_name='챗지기자' AS byline,w.mb_id='$admin' AS owner,\n   (SELECT SUM(po_point) FROM {$g5['point_table']} WHERE mb_id='$admin' AND po_rel_table='$t' AND po_rel_id=w.wr_id AND po_rel_action='쓰기') AS points\n   FROM {$g5['write_prefix']}$t w WHERE w.wr_is_comment=0 AND w.wr_datetime >= '$day 00:00:00' AND w.wr_datetime <= '$day 23:59:59' AND w.mb_id='$admin' ORDER BY w.wr_id DESC LIMIT 40\",false);\n  if(!$q){$out['errors'][]=$t;continue;}\n  while($r=sql_fetch_array($q))$out[$kind][]=['board'=>$t,'id'=>(int)$r['wr_id'],'time'=>$r['wr_datetime'],'byline'=>(bool)$r['byline'],'adminPoints'=>$r['points']===null?null:(int)$r['points']];\n }\n $private=dirname(__DIR__,2).'/busan-assistant-private/';\n foreach(['activity-account.json','push-vapid.json','comments-settings.json','ai-chat.json'] as $file)$out['readable'][$file]=is_readable($private.$file);\n $out['claimLibrary']=is_file(__DIR__.'/recovery-lib.php');\n ob_end_clean();header('Content-Type: application/json');header('Cache-Control: no-store');echo json_encode($out);\n}catch(Throwable $e){ob_end_clean();http_response_code(503);}\n".encode()
           host,user,pw,pin=configuration(os.environ)
           with socket.create_connection((host,PORT),15) as sock,paramiko.Transport(sock) as t:
            t.get_security_options().key_types=('ssh-ed25519',)
@@ -39,26 +38,41 @@ jobs:
             inspect(s,ROOT+'/busan-assistant',stat.S_ISDIR)
             inspect(s,ROOT+'/common.php',stat.S_ISREG)
             assert api_call(read_json(s,PRIVATE+'/activity-account.json'),'activity.php')['activity_member']['id']=='busanjibuon'
-            dst=ROOT+'/busan-assistant/gas-receipts.php'
-            tmp=PRIVATE+'/stage-'+uuid.uuid4().hex
-            try:
-             with s.open(tmp,'wx') as f:f.write(src)
-             s.chmod(tmp,0o644)
-             with s.open(tmp,'rb') as f:assert f.read()==src
-             s.rename(tmp,dst)
-            finally:
-             try:s.remove(tmp)
-             except FileNotFoundError:pass
-            try:
-             for data,code in [(None,405),(b'{}',403)]:
-              try:urllib.request.urlopen('https://skhnslu-busan.com/busan-assistant/gas-receipts.php',data,timeout=25)
-              except urllib.error.HTTPError as e:
-               if e.code!=code:raise
-              else:raise RuntimeError('unexpected anonymous access')
-             with urllib.request.urlopen('https://skhnslu-busan.com/',timeout=25) as r:assert '부산지부'.encode() in r.read()
-             print('receipt reader installed, anonymous requests rejected, homepage verified')
-            except Exception:
-             s.remove(dst)
-             raise
+          
+            import subprocess,collections,json
+            from busan_on_audit.prepare_candidate import patch_comment,patch_notification
+            names=['activity-account.json','push-vapid.json','ai-chat.json','comments-settings.json']
+            for n in names:inspect(s,PRIVATE+'/'+n,stat.S_ISREG,0o600)
+            cmd="""set -eu
+          umask 077
+          cd /hosting/rucyjeon79/busan-assistant-private
+          d=gas-config-backup-20261211
+          if [ ! -e "$d" ]; then
+           mkdir -m 700 "$d"
+           for f in activity-account.json push-vapid.json ai-chat.json comments-settings.json; do cp "$f" "$d/$f"; done
+          fi
+          test ! -L "$d"
+          for f in activity-account.json push-vapid.json ai-chat.json comments-settings.json; do cmp "$f" "$d/$f"; done
+          echo VERIFIED"""
+            with t.open_session(timeout=15) as ch:
+             ch.settimeout(20);ch.exec_command(cmd)
+             ok=ch.makefile('rb').read().strip()==b'VERIFIED' and ch.recv_exit_status()==0
+             print('private backup verified',ok)
+            print('server runtime files',sorted(set(s.listdir(ROOT+'/busan-assistant')) & {'newsroom-account.php','gas-receipts.php','comment-worker.php','notification-api.php','recovery-lib.php','gas-worker.php','scheduler.php'}))
+            counts=collections.Counter()
+            for n in s.listdir(PRIVATE+'/comment-queue'):
+             if not n.endswith('.json'):continue
+             try:
+              with s.open(PRIVATE+'/comment-queue/'+n,'rb') as f:state=json.loads(f.read(65536)).get('status')
+              counts[state if state in ('pending','posting','posted','uncertain','skipped') else 'other']+=1
+             except Exception:counts['unknown']+=1
+            print('queue counts',dict(counts))
+            for n,patch in [('comment-worker.php',patch_comment),('notification-api.php',patch_notification)]:
+             with s.open(ROOT+'/busan-assistant/'+n,'rb') as f:src=f.read().decode()
+             if n=='notification-api.php':print('member preferences integrated','notification-member-preferences.php' in src and 'busan_push_pref_read(' in src)
+             try:out=patch(src)
+             except ValueError as e:print(n,'candidate incompatible',str(e)[:100]);continue
+             print(n,'patched lint',subprocess.run(['php','-l'],input=out,text=True,capture_output=True).returncode)
+            assert ok
           
           PY
