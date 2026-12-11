@@ -20,6 +20,19 @@ def audit(s):
             print(label,'directory' if stat.S_ISDIR(info.st_mode) else 'file_or_link')
         except OSError as exc:
             print(label,'errno',exc.errno)
+    for label,path in [('home','.'),('web',ROOT),('private',PRIVATE)]:
+        try:
+            names=set(s.listdir(path))
+            known={'html','www','public_html','htdocs','busan-assistant-private','common.php',
+                   'busan-assistant','activity-account.json','push-vapid.json','ai-chat.json',
+                   'comments-settings.json','comment-queue','push-subscriptions'}
+            print('listing',label,'count',len(names),'expected',sorted(names & known))
+        except OSError as exc:
+            print('listing',label,'errno',exc.errno)
+        try:
+            print('stat',label,oct(stat.S_IMODE(s.stat(path).st_mode)))
+        except OSError as exc:
+            print('stat',label,'errno',exc.errno)
     owner = None
     errors = []
     def check(name, operation):
