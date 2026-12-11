@@ -89,6 +89,19 @@ def main():
         if not hmac.compare_digest(fingerprint(transport.get_remote_server_key()),pin):
             raise SystemExit('host key mismatch')
         transport.auth_password(user,password,fallback=False)
+        # Compare the SSH shell view with SFTP without reading any credentials.
+        # Only fixed account paths, and only boolean access results leave the host.
+        try:
+            with transport.open_session(timeout=15) as ch:
+                ch.settimeout(15)
+                ch.exec_command("for p in html html/common.php busan-assistant-private busan-assistant-private/activity-account.json; do if test -r \"$HOME/$p\"; then echo readable; else echo unavailable; fi; done")
+                lines=ch.makefile('rb').read(1024).splitlines()
+                if len(lines)==4 and all(x in (b'readable',b'unavailable') for x in lines):
+                    print('SSH shell web/common/private/actor readable', [x==b'readable' for x in lines])
+                else:
+                    print('SSH shell view unconfirmed')
+        except Exception as exc:
+            print('SSH shell check unavailable',type(exc).__name__)
         with paramiko.SFTPClient.from_transport(transport) as s:
             s.get_channel().settimeout(20)
             audit(s)
