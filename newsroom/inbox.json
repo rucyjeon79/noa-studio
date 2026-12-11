@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-11",
+      "title": "SK브로드밴드 디도스 공격 추정…보상 대책은?",
+      "publisher": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yYXZnSy1rbF91MVRKMWVxRDdTb2hIS1g3VkpWWDJiSEtOTWkydUo0VG9fTUt4dGQ3OWNfcGQ3VUxGVWtDVTgtRERPZER5eXdUaGNWdw?oc=5",
+      "published_at": "2026-12-11T02:18:23+09:00",
+      "publisher_host": "news.jtbc.co.kr"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-10",
       "title": "DC 투자 부담 벗어난 SK브로드밴드, AI 전환으로 2030년 매출 5조 겨냥",
       "publisher": "데일리안",
@@ -62,13 +71,31 @@
       "publisher_host": "www.lcnews.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-03",
-      "title": "말하듯 묻고 모바일로 공유기 관리…SK브로드밴드, 'B world' 개편",
-      "publisher": "파이낸셜포스트",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NSWhHWTUyWXlZeV9XZHVRWU9nbDJMZ0dvM1NtTlBrWTF4TXZLcjZqcVRoSlZycnFsVHRCb2dyc01tTGJaZk9EN09OdnFoNmMtdzcwT0ZWMWg3Tm5XOERCdC1XblhZek5PQzB2NmZsYkxfaEFD?oc=5",
-      "published_at": "2026-12-03T18:16:58+09:00",
-      "publisher_host": "www.financialpost.co.kr"
+      "topic": 3,
+      "date": "2026-12-11",
+      "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+      "publisher": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUEVIMU9ta1l0ZzVOMlAwR2lKZXJnRTh0UHZYWHNDZFhtcTd5YVNRRGs0N1Y5U25ZUEN5YWpEcGpuZlJLT2NCNHF1QThGMV9JSm1nWVRaYUF1eU12WUo2SmRaTHhJWlZJTVltTQ?oc=5",
+      "published_at": "2026-12-11T10:11:29+09:00",
+      "publisher_host": "www.dailysecu.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-11",
+      "title": "[핫이슈] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료",
+      "publisher": "뉴스워치",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JOHpza1lyNzRrSUc5VWQ1aVpfa01Wdzk2R0JpblJHdjN6YzVSNzl0aU9DVG9Ud2FWN0hZT25SeFJtai1vazNUQnBOaVc3UHZQbk1tNGozQ21IMU55cGFVWFUxMmtzdkxYN0E?oc=5",
+      "published_at": "2026-12-11T08:58:35+09:00",
+      "publisher_host": "www.newswatch.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-10",
+      "title": "SK텔레콤, 노타와 AI 모델 ‘A.X K2’ 경량화…첫 응답 시간 17.2% 단축",
+      "publisher": "NSP통신",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fM2lvWDhPQzNjcmRDR2JBaERVa2lMMTFIamNBMUdUTDVQOEQxTUROV2E1RW9maGYxMXVlNWVqWWF4YXV5ckU5QTY4ZFJGaFlKdUthVmYyVVVnUTlyWUlESA?oc=5",
+      "published_at": "2026-12-10T14:42:15+09:00",
+      "publisher_host": "www.nspna.com"
     },
     {
       "topic": 3,
@@ -116,31 +143,40 @@
       "publisher_host": "theggnews.com"
     },
     {
-      "topic": 3,
-      "date": "2026-12-10",
-      "title": "SK텔레콤·노타, A.X K2 전문가 모듈 20% 줄여…첫 응답 시간 17.2% 단축",
-      "publisher": "뉴스퀘스트",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlS0FhNF9XZGRCTFdfQkw0NkxXbG0xNXhFSHZDYVg0U1ZYTm5OM1FXRS1ra2VVTWxBQnFkbmd2eElfSWRTOGVkME9pYkxQbGZGMElPUjFnN0M4RzdwU3hWQ1R4ZlJ5LS12YnduanVlaw?oc=5",
-      "published_at": "2026-12-10T09:47:54+09:00",
-      "publisher_host": "www.newsquest.co.kr"
+      "topic": 4,
+      "date": "2026-12-11",
+      "title": "[주간 기업동향] 최태원 SK그룹 회장, 대구와 AX 인재 양성 협력 外",
+      "publisher": "반론보도닷컴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BNExxT1JzZ2k1bHMyMEtnT2tnTXlZYnpLVnhlNGtvbE5aTi1MLWYxel9GX2g1VEtjRXoxc3FsUTFlUGtLSTFxdUNYWFRPNEdkYlVESnd5RGJwTXZNM1hqZEZSbDc0ZElyOXgxZU83U2zSAXBBVV95cUxNQTRMcU9Sc2dpNWxzMjBLZ09rZ015WWJ6S1Z4ZTRrb2xOWk4tTC1mMXpfRl9oNVRLY0V6MXNxbFExZVBrS0kxcXVDWFhUTzRHZGJVREp3eURicE12TTNYamRGUmw3NGRJcjl4MWVPN1Ns?oc=5",
+      "published_at": "2026-12-11T08:00:00+09:00",
+      "publisher_host": "www.banronbodo.com"
     },
     {
-      "topic": 3,
-      "date": "2026-12-10",
-      "title": "SK네트웍스 인크로스, SK텔레콤 고객용 'T딜' 개인정보 유출",
-      "publisher": "굿모닝경제",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyU1RiQXhEc29Ocmxtc2xQUno2OERHMmN5ak1zeGhFNmZyemRHQlEwSGd4N0ZWQVJjUk4yeWh3OEJtUmI5QTFSN29qYi0tQk9lSXp3UUZhQ3NKU3FUc3VVRFk5cWV4bmVkWXNQeg?oc=5",
-      "published_at": "2026-12-10T09:35:55+09:00",
-      "publisher_host": "www.goodkyung.com"
+      "topic": 4,
+      "date": "2026-12-11",
+      "title": "[SK그룹 인사&조직] ⑥바이오사이언스, '개발·재무' 임원 승진…적자 탈출 묘수될까",
+      "publisher": "FETV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TelYtbjdYeHV4UnBJV21CbnpUaUVVakVtWDJyaFpTZ0RBVVVEQVpEU2xOLWxHZGN3emcxR215bGlzU2xteWxGU2VFZzNRSmdGMXdHVGtuQnlwUGEzQVhyNVY1U1ZHVWR6?oc=5",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "publisher_host": "www.fetv.co.kr"
     },
     {
-      "topic": 3,
+      "topic": 4,
+      "date": "2026-12-11",
+      "title": "[SK그룹 인사&조직] ⑤SK온, '가동률 하락' 탈출법 '영업·PM'서 찾는다",
+      "publisher": "FETV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpakJFVEppNWZSb1BTc29tRGx2TG5RR3pDeFBqOTRNcTdJdnFOZjdaWlQ1Vmt4TlBWWWNoODFqWDREc0dQTWlkckJDclRzVVptald2NWNZMmxvMC10QVJvUHF5MUxsYTVQ?oc=5",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "publisher_host": "www.fetv.co.kr"
+    },
+    {
+      "topic": 4,
       "date": "2026-12-10",
-      "title": "SK텔레콤, 노타와 ‘A.X K2’ 경량화…첫 응답 시간 17% 줄여",
-      "publisher": "라이센스뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UVkljLVhlOVNWNVhfUEpBeUR2eU1BSGZfZzcyWldKbFVsVE1RbnNPRkVuczhTRTZ3MG1BcVFCQzFpTDMtZl8zUmFMaHlHTlZERFZ4T1VjLVVVYjFTMjFZYlF6dm1qR0VnMGt3?oc=5",
-      "published_at": "2026-12-10T09:23:12+09:00",
-      "publisher_host": "www.lcnews.co.kr"
+      "title": "최태원 SK그룹 회장 '메모리 생산 재편'…미국은 HBM·말레이는 범용",
+      "publisher": "인사이트코리아",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRGJFZ2dtTklaVEJUdmlCMlM5WEh2cUZzc2VNTWJTZHJzX3hnR2ZrV3pFQkFpUW5na1lWaFBuNmE2QjNnYUtJR2pfcEdodFFvOTZRc09vNUdEby1ZMFZUeGVHY2hkTlV6MXdISjlGOVJJbU3SAXdBVV95cUxQelZWc2FVUDRWZzJyU2pKOWNEV0JLOFFSWEJSQ3RUbnVoTGg5STVjZFRxc3RuckVJSkcxaEYzR2R6c1g5TUV3S2FrNkpKX1ZYNXJNX24zOEwxUnVXaWxlV01ielVUTUQ2ejBGT0VxSmRveXk4TjlLTQ?oc=5",
+      "published_at": "2026-12-10T15:38:06+09:00",
+      "publisher_host": "www.insightkorea.co.kr"
     },
     {
       "topic": 4,
@@ -162,6 +198,15 @@
     },
     {
       "topic": 4,
+      "date": "2026-12-10",
+      "title": "SK그룹, 합작으로 키운 중국 합작부터 푼다…사업 효율화",
+      "publisher": "네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjA4a3lDdjE3VjExemVkQ2dwb29WdVhjLXU2ei05MFdudHMzLVlmbzhOcDF1aFJFbmdwOVNxTUNwdUc3aWZoQnZEaF85dWRoakpUTGkxUWpGbjNTQUtUY3V4T1pZU0E1OVRtY0lLN3lIZzAzYjZ5VHdHdTBDZ040eg?oc=5",
+      "published_at": "2026-12-10T06:50:00+09:00",
+      "publisher_host": "contents.premium.naver.com"
+    },
+    {
+      "topic": 4,
       "date": "2026-12-09",
       "title": "추경호 대구시장, 최태원 SK그룹 회장 만나 대구 투자 확대 요청",
       "publisher": "이로운넷",
@@ -170,121 +215,76 @@
       "publisher_host": "www.eroun.net"
     },
     {
-      "topic": 4,
-      "date": "2026-12-09",
-      "title": "언론인 출신 권로미 부사장, SK그룹 홍보 총괄",
-      "publisher": "코리아리포트",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OTkNsWVp4RlJPRHl2YWlQdXpST0ZkWnNfdDBRUHlyOG5jOXhqZUY5LUpTN1NreHc0LW1Rc25IdGd6VXhFRXRmbmM0eXZNUnVvdHMxS0NsdmU1TXhwOFdpLV93c2JNMFRiX281VkdrTG4?oc=5",
-      "published_at": "2026-12-09T13:36:31+09:00",
-      "publisher_host": "www.koreareport.co.kr"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-09",
-      "title": "대구시·SK그룹, 반도체 인재 양성…등록금 지원부터 채용까지",
-      "publisher": "Tbc.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmhvZEYydnhtMVRKYzJUVWlzVEdrVVdCREZBS24wT1JQZE1VNGN3NUwxZGhpTEx4MnY2b1VUNzk2dXZaZkJWZTZfbDRYTHNNWThndWhWeERWZ3F4OTFXU1c0blZCblpmVDdfZXFueERpcGRzOHFKWHFXZ05LNFhYOA?oc=5",
-      "published_at": "2026-12-09T10:38:54+09:00",
-      "publisher_host": "www.tbc.co.kr"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-09",
-      "title": "추경호 대구시장·최태원 SK그룹 회장 만났다",
-      "publisher": "프레시안",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOUZKY1VuNWVRalIyZEp6MlZEZVBGWlc3UktHaEZ2cEdpQjZMQ3ZhcnY2ZFh0VDFsSkpXSFJVemdGRi1ZaXhFS1FxMHpBUjNpcndFeDJvVnZOTzFlSjdJVjFvcEZ6bldwX3BF?oc=5",
-      "published_at": "2026-12-09T06:28:42+09:00",
-      "publisher_host": "www.pressian.com"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-08",
-      "title": "[포토뉴스] 대구의 젊음 인재 양성을 위해 SK그룹이 나선다. 추경호·최태원 의기투합",
-      "publisher": "대구일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HY0RpM3FFbjJmV2RfdHZPUUYzWGVyRkIxZnNTRjNvZzVEV0NJSG4tTmViRGJ0eWtnNkluZVBhcHNlOTVFX0g1OXR0dUppTW1zMFJ6THJSSHZlejNWcG5STldfb3pZTUw2?oc=5",
-      "published_at": "2026-12-08T18:27:58+09:00",
-      "publisher_host": "www.idaegu.com"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-08",
-      "title": "'지분 0%' 최태원 장녀, SK그룹 후계자 될까…3대 승계 변수",
-      "publisher": "땅집고",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wZVE5VnpOTjZmemlranpBVno5Sjg5RlFKLUNWS3lUQzYzNmR4Z1VLMW5DcWRxWVJQZ212V0d4aFJfWW96S2s0YWkxTGNZUXp5cWVHdnhwM2hiWHplWTZlMkk4WFdpVWlhSmdvMHJlVXNndXFGLTlpT1hGUUF1Rm_SAXNBVV95cUxQcFRweEZhamJLMEhIQkc2NXU3TDc4Z3dFZEpGNEw2XzJzRllLbnlncFBCVE8zTmt0bkp4Y0hiRlpFeFU1NEpYUlhGWWZJN0dUOU9SZ2dDTXFCTy1sTlNQT3dORVNlSERoWnhGSU05NFpQS2M4?oc=5",
-      "published_at": "2026-12-08T06:00:00+09:00",
-      "publisher_host": "realty.chosun.com"
+      "topic": 5,
+      "date": "2026-12-11",
+      "title": "충북개발공사 노동조합, 장애인 근로자 자립에 힘 보탠다",
+      "publisher": "국토일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KaHROOHNYRjBnZFIxTTFYYmZzQnF2YUNqNlpVaG9vbHp4cXAwNTZPVS1hbWZFZHZkODdfYmNpdFlLaVRIeWRJMEwwanBUN2VpUklpYTFRVXprc3V0UEJ2cVRTUQ?oc=5",
+      "published_at": "2026-12-11T17:55:48+09:00",
+      "publisher_host": "www.ikld.kr"
     },
     {
       "topic": 5,
       "date": "2026-12-11",
-      "title": "금강고속 노동조합 성금 전달",
-      "publisher": "강원도민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb19ESTVzcnRzeEQteTJodG1TRFdjM2J3SVRRNldHYVVnRWg1ZXJjTWtsV2NwaDJ4RTVNVGFZTjZOYW1SV00yVWtNTWdpZ0w0N1BFOExoWXQxR2lFTzJNaFZscXlXcFE?oc=5",
-      "published_at": "2026-12-11T00:02:01+09:00",
-      "publisher_host": "www.kado.net"
+      "title": "한화오션 노조, 금속노조 탈퇴안 부결...산별노조 유지",
+      "publisher": "거제뉴스광장",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TbkJoMzhtdG1DRFdLSWZGaHppSmJDRDZmV3cyNDNrZG1Ja0x6a0tUZUlJU3o0X19KM1JJV1MxQ1JGalQ0WkRDQ0FZTGVZa2Z5X1RQQll5N2dMOVI2Y1FWUHVFOHFOSjdqX25XRkd3?oc=5",
+      "published_at": "2026-12-11T17:55:24+09:00",
+      "publisher_host": "www.gjnewsplaza.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "광주시, 공무직 노동조합과 2026년도 임금 협약 체결…기본급 2.7% 인상",
-      "publisher": "파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03cFJLaFFFMWloUV9aSkR4WmdFbjk3MW9nNnVLcTJQWWQ1ZG42TVJqT2JRbS1LYldRMDBNeFhoaXFCcndGa0c2SFlBOXc0UkR4aE9pMllkSFBTanZMVGxNRER2SUtfdXdib2lCbg?oc=5",
-      "published_at": "2026-12-10T22:02:51+09:00",
-      "publisher_host": "www.fntoday.co.kr"
+      "date": "2026-12-11",
+      "title": "한화오션 원청노조, 금속노조 탈퇴안 부결…산별노조 유지",
+      "publisher": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zb013SnNXQXZZWWk3d0gtaW5MSlB1S3FaZkVHaDlkY3lqWEM4eEdOcmRkRmlmMVRnZDh1SlNjQzZCZzNJRnc5NHpfek9zQS1KRnJGeWRTOTJueU5CMU1JVGdmSTc?oc=5",
+      "published_at": "2026-12-11T17:55:14+09:00",
+      "publisher_host": "www.m-i.kr"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "\"공직사회 갑질 등 개선\"…제5대 경북공무원노조연맹 출범",
-      "publisher": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13SVRlbVJ4WEowQTFDSGVSWjNwbGN5cUxfOHpPSk13MlhoVG4zdWU1UzJodDdlS3ZodkJIcDc2M2tMSmNUeXF3MUpFZEJwcWV3QjEyajhMMk5xcGvSAWBBVV95cUxPdzViaFFselF6ek1JYzR3M2NvNVVGd00tMHV2cDhoZ1dRNUxUazBBbUV0OXpYbEVScVJKQW9BOC1tZms5N2V5NE1HSHN4V3ljTTJWX3A5SmQ0cGMzVEdhQnk?oc=5",
-      "published_at": "2026-12-10T16:59:19+09:00",
-      "publisher_host": "www.yna.co.kr"
+      "date": "2026-12-11",
+      "title": "충북개발공사 노동조합, ‘담쟁이 국수 일일점주’ 봉사활동 펼쳐",
+      "publisher": "서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Yi1oaVhDZjY3dTZmcFNRR0RvdU5tZExpRFZOMWQ3T3BKeG5NaGdUNHZqSEV1VlhJbWk1d3JjSHdvNlVES1AtNU5YVmFXNXF2Nzk0clVObmF2cjBfOURrbmhNRW4xTmZLcWNR?oc=5",
+      "published_at": "2026-12-11T17:37:19+09:00",
+      "publisher_host": "www.snakorea.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "전국시군구공무원노동조합연맹, 정덕영 양주시장에 감사패…근무환경·복지 향상 노력",
-      "publisher": "국제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UERxQlBXYUg2YVdYYWt5TTZLSDY5RDA5R19HVndxbWU2TWJ2cEo1TDRmRURSeElQZEhOQUkzUkduMkZPaTNQNW5sMVF1NXA4bjNtemxudXB6cmRobUJHUWZWR25yQi1FYTcxT2V3?oc=5",
-      "published_at": "2026-12-10T16:56:28+09:00",
-      "publisher_host": "www.gukjenews.com"
+      "date": "2026-12-11",
+      "title": "인천 부평구, 하청노동자 원청교섭 요구에도 ‘반쪽’ 공고 후 절차 방치",
+      "publisher": "인천투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPTU9qSllBZnpNNGxWdURUMmg2eXByNjhZai1OSW1LR3U5VGYxc0NXMC1CeUg0clpMbkg0RXhmRVJ1djRCSUhvalg0RU5kUkdhMlNDMmZ1WUxpYlR3SktNMEdJdTNGZE5nQTlGM3dxX2M?oc=5",
+      "published_at": "2026-12-11T15:01:13+09:00",
+      "publisher_host": "www.incheontoday.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "전국시군구공무원노동조합연맹, 정덕영 양주시장에 감사패 수여",
-      "publisher": "뉴스피크",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RZjNoQjhlRFlxMldLUHcyVjhneUVpeHBfUEF5NUU1bXp4MzJxYzUza29YWTAxQS16Z044c1lHNmNEWVFNanFMbElfTEpZRHIyeHlnNnNWT21seVFHWmpoa2l6SnZMTmxvdXc?oc=5",
-      "published_at": "2026-12-10T16:45:57+09:00",
-      "publisher_host": "www.newspeak.kr"
+      "date": "2026-12-11",
+      "title": "“21년 이후 5년 만의 단체협약 갱신… 노동조합 활동 보장 및 조합원 복지 향상 기반 마련”",
+      "publisher": "경기매일",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXNlZlOUdMRzEwSEhneFBLTWFHRF9jZE9mbTNTenJBSGZza2xfZmdkVTFfYndzSmpRTldoWnlRVHJqXzRIdGJTOUJvaG8xVmdUV1hsbnJTRDQtTHFBRkRlVE1OTDZNeGs?oc=5",
+      "published_at": "2026-12-11T13:32:00+09:00",
+      "publisher_host": "www.kgmail.kr"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "경상북도공무원노동조합연맹, 제5대 곽병주 위원장 체제 출범…조직 확대·권익 향상 본격화",
-      "publisher": "미디어디펜스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1cEc4LU1uRjZzN0VDNVEzSDdxQWJzd1ROdjFaSVVRR29KYy1oR29wVGxoazA3Ml9rZC1ZZ09RZmxGSV9GcjlDYjJRTlZ1QW5MRVBlNWNhVVJMYzNJWU5FaTQxcXFrZXFWWkxj?oc=5",
-      "published_at": "2026-12-10T16:32:42+09:00",
-      "publisher_host": "www.mediadf.co.kr"
+      "date": "2026-12-11",
+      "title": "양평군공무직노동조합, 양평군에 사랑의 연탄 모으기 성금 100만 원 기탁",
+      "publisher": "한국시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FejRkcHl4cDlSTXA2cUpkWTVMNmZMVzgzUDVGRmVvM1UxMTl3ZXVxQ1VIWnBuVFBEQ0ZGcEtXMVJocjZDUUxnOGxKeDZDZmVUWHJQTEV6WE9Vb3UxTUN5Vk5WLUdkbzNBNlE?oc=5",
+      "published_at": "2026-12-11T13:10:52+09:00",
+      "publisher_host": "www.hksisaeconomy.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-10",
-      "title": "정덕영 양주시장, 전국시군구 공무원노동조합연맹 감사패 수상",
-      "publisher": "전국매일신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03MEsxai1faFpqTFpBdXBINk1mN3ZHSGFwS0Q4WnpLTkJQUXFoQjVmZjRtaEF2dGotNWhvZnB6OTlsbTJPRmFRbHlyRlFVLWZtbk5yclZEcjAyM2tyZnlJMjZhd1FWU0hzQXpoclN3?oc=5",
-      "published_at": "2026-12-10T16:24:11+09:00",
-      "publisher_host": "www.jeonmae.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-10",
-      "title": "경상북도공무원노동조합연맹, 제5대 경북연맹 출범식 개최",
-      "publisher": "칠성고라이프",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KY1pBOXpDUjh0bzNkNWh2RVItTnE3eHMwVjliUmtkald2N2ZxX0JxTnBFcmdJbmJvTl9mQmFYd2k2aWU4U3RYZkZEV3lTRHVCOS1LNk5hNzhjY3BwYU14WTR3Rkx0UHVxdDJNeU53?oc=5",
-      "published_at": "2026-12-10T15:42:16+09:00",
-      "publisher_host": "www.chilgoklife.com"
+      "date": "2026-12-11",
+      "title": "전국시군구공무원노동조합연맹, 정덕영 양주시장에 감사패",
+      "publisher": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXbEk4bEFwdlcwWXlELUt4T25NaTAwXzk1S0tGUzdSZGR5YUpCeXVOWTB6TkxCQVJWVy0xaUgwVmM0T2ZGYWJfenJvcVJXaGdEYXVvRmpYWThEWjRRLUJieW9fU1A1ZFgycTN1NTRTV2xlSTg?oc=5",
+      "published_at": "2026-12-11T12:23:23+09:00",
+      "publisher_host": "m.dnews.co.kr"
     },
     {
       "topic": 6,
