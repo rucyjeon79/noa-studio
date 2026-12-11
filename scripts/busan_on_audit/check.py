@@ -99,7 +99,9 @@ def main():
                 if len(lines)==4 and all(x in (b'readable',b'unavailable') for x in lines):
                     print('SSH shell web/common/private/actor readable', [x==b'readable' for x in lines])
                 else:
-                    print('SSH shell view unconfirmed')
+                    notice=b' '.join(lines+[ch.makefile_stderr('rb').read(1024)]).lower()
+                    markers=[k for k in ('disabled','restricted','denied','sftp only','not available','not allowed','not found','permission','blocked','shell','login','access','expired') if k.encode() in notice]
+                    print('SSH shell view unconfirmed',ch.recv_exit_status(),markers)
         except Exception as exc:
             print('SSH shell check unavailable',type(exc).__name__)
         with paramiko.SFTPClient.from_transport(transport) as s:
