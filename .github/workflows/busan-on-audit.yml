@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
       - run: python3 -m pip install paramiko==3.5.1
-      - name: Inspect dependencies without deployment or delivery
+      - name: Verify Busan hosting dependencies during the approved SSH window
         env:
           BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
           BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
