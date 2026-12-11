@@ -1,0 +1,40 @@
+name: Busan ON read-only readiness
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-on-audit.yml','scripts/busan_on_audit/**']
+permissions: {contents: read, statuses: write}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/main'
+    environment: busan-readonly
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python3 -m pip install paramiko==3.5.1
+      - name: Inspect dependencies without deployment or delivery
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: PYTHONPATH=scripts python3 scripts/busan_on_audit/check.py
+      - name: Exercise isolated recovery and claim tests
+        if: always()
+        working-directory: scripts/busan_on_audit
+        run: |
+          python3 -m unittest discover -s tests
+          php tests/test_claims.php
+      - name: Link this diagnostic run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+        run: |
+          state=failure
+          if [ "$RESULT" = success ]; then state=success; fi
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f context=busan/readiness -f state="$state" -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --silent
