@@ -2,6 +2,54 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service 장애 접수 전에 AI가 먼저 해결, 'B world'에선 찾지 말고 바로 질문⋯ SKB 고객 경험은 어떻게 달라졌을까?",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5009",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service 연휴·수강신청·대형 이벤트마다 반복되는 DDoS 공격, 왜 통신사 백본망에서 막아야 하는가",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5008",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service 연말 홈파티는 ‘B tv+’와 함께! 올겨울 정주행 VOD 10선",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5010",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service NEW NEW 장애 접수 전에 AI가 먼저 해결, 'B world'에선 찾지 말고 바로 질문⋯ SKB 고객 경험은 어떻게 달라졌을까?",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5009",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service NEW NEW 연휴·수강신청·대형 이벤트마다 반복되는 DDoS 공격, 왜 통신사 백본망에서 막아야 하는가",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5008",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-14",
+      "title": "AI & Service NEW NEW 연말 홈파티는 ‘B tv+’와 함께! 올겨울 정주행 VOD 10선",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5010",
+      "published_at": "2026-12-14T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-11",
       "title": "SK브로드밴드 디도스 공격 추정…보상 대책은?",
       "publisher": "JTBC",
@@ -19,56 +67,20 @@
       "publisher_host": "www.dailian.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-10",
-      "title": "[단독] KT·SK브로드밴드, 북극 해저케이블 사업 참여 추진",
-      "publisher": "이코노미트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBeVlMWUV4OVNjMFhsSUp2dHoydHk4Q3hfS3Q5SGNvZklvbVhUaWs2OVZqOGt2TGdlWEwwX2U0bDVqMWlabVV0SHB1Y3QxOHBEWmJXekNGRnR4NGFJSTZRWnFEdndpbExhRnZXelV2V3ZKNjNmMV9r?oc=5",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "publisher_host": "www.economytribune.co.kr"
+      "topic": 3,
+      "date": "2026-12-14",
+      "title": "SKT, 모두의 AI ‘에이닷올’ 출시… 전화·문자로도 쉽게, 필요한 일은 안심하고 맡긴다",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.sktelecom.com/233980",
+      "published_at": "2026-12-14T14:00:06+09:00"
     },
     {
-      "topic": 2,
-      "date": "2026-12-07",
-      "title": "AI & Service [인터뷰] AX혁신을 이끄는 구성원을 만나다.",
-      "publisher": "SK브로드밴드 뉴스룸",
-      "url": "https://www.skbroadband.com/newsroom/5006",
-      "published_at": "2026-12-07T00:00:00+09:00"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-07",
-      "title": "AI & Service NEW NEW [인터뷰] AX혁신을 이끄는 구성원을 만나다.",
-      "publisher": "SK브로드밴드 뉴스룸",
-      "url": "https://www.skbroadband.com/newsroom/5006",
-      "published_at": "2026-12-07T00:00:00+09:00"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-04",
-      "title": "[WIKI 현장] SK브로드밴드, AI·양자 기술로 네트워크 안정성 높인다",
-      "publisher": "위키리크스한국",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsbk9rSDBvNlBhMjhITUs2S2M1RnI4OXU2bTVjUFc3dE5rcDRid1VTS1lPT1dQOWJ3N2oyYzF5bVJWREhMb0NuNW9rb29FQUZMeU9adXRDZTJRSmtrN0NYU2ExZ3oyVDJKTk5sdnUxU3g?oc=5",
-      "published_at": "2026-12-04T15:42:17+09:00",
-      "publisher_host": "www.wikileaks-kr.org"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-04",
-      "title": "SK브로드밴드 AX추진실 신설…케이블 이탈 막을 조직도",
-      "publisher": "자본시장뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tN3RNUF9SdDhFYkF1a2o0R2N3T0VFbGNRc3B4TmJIOEJKNmc5aFE1a1FVaG5LWi1oQmQ2RkxvdEhoT29QMzZhancwOUpQT3JHZ0ZqbGJkdkNxdnkxcEJ1RVBuTUlyTGM?oc=5",
-      "published_at": "2026-12-04T12:30:00+09:00",
-      "publisher_host": "www.jabon.co.kr"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-03",
-      "title": "SK브로드밴드, ‘AX추진실’·‘사업개발실’ 신설…AI 네이티브 전환 가속",
-      "publisher": "라이센스뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kcGVHZjAxTXRzcUd1OGJMd2VCNWZLTGVrOElMZlhUMXFTMlBQRlgyb1p6TGhKMC1Da2MtWFB0Mlo5bVlNeWZfZVl0VlFFWVQxdDAxY014ODZjRndLZlNRZHo1cC11Vzk3aWVr?oc=5",
-      "published_at": "2026-12-03T21:29:20+09:00",
-      "publisher_host": "www.lcnews.co.kr"
+      "topic": 3,
+      "date": "2026-12-14",
+      "title": "SKT, ‘ZEM폰 포켓몬 파이리 에디션’ 출시",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.sktelecom.com/233964",
+      "published_at": "2026-12-14T08:46:10+09:00"
     },
     {
       "topic": 3,
@@ -100,6 +112,14 @@
     {
       "topic": 3,
       "date": "2026-12-13",
+      "title": "SKT, 세계적 AI 학회서 잇따라 연구 성과… 초개인화 AI 추천 기술 경쟁력 입증",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.sktelecom.com/233949",
+      "published_at": "2026-12-13T08:31:47+09:00"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-13",
       "title": "[심층분석] SK텔레콤, 초개인화 AI 추천 기술 고도화…글로벌 학술 성과를 사업 경쟁력으로 연결할 수 있을까",
       "publisher": "뉴스밸류",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HUzRCcjBVckxaNVJfbGFsU2xaTEY4dWJyQkJoNWFlajVha05MUVVTbzFORjZPc3FlcG5OSjgwcGlGaG54ckU0N2p3WFRITWtyRFBxWV9EOHZITm9zZUp6T0Jodmtkd2h4VEE?oc=5",
@@ -114,33 +134,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUEVIMU9ta1l0ZzVOMlAwR2lKZXJnRTh0UHZYWHNDZFhtcTd5YVNRRGs0N1Y5U25ZUEN5YWpEcGpuZlJLT2NCNHF1QThGMV9JSm1nWVRaYUF1eU12WUo2SmRaTHhJWlZJTVltTQ?oc=5",
       "published_at": "2026-12-11T10:11:29+09:00",
       "publisher_host": "www.dailysecu.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-11",
-      "title": "[핫이슈] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료",
-      "publisher": "뉴스워치",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JOHpza1lyNzRrSUc5VWQ1aVpfa01Wdzk2R0JpblJHdjN6YzVSNzl0aU9DVG9Ud2FWN0hZT25SeFJtai1vazNUQnBOaVc3UHZQbk1tNGozQ21IMU55cGFVWFUxMmtzdkxYN0E?oc=5",
-      "published_at": "2026-12-11T08:58:35+09:00",
-      "publisher_host": "www.newswatch.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-10",
-      "title": "SK텔레콤, 노타와 AI 모델 ‘A.X K2’ 경량화…첫 응답 시간 17.2% 단축",
-      "publisher": "NSP통신",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fM2lvWDhPQzNjcmRDR2JBaERVa2lMMTFIamNBMUdUTDVQOEQxTUROV2E1RW9maGYxMXVlNWVqWWF4YXV5ckU5QTY4ZFJGaFlKdUthVmYyVVVnUTlyWUlESA?oc=5",
-      "published_at": "2026-12-10T14:42:15+09:00",
-      "publisher_host": "www.nspna.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-10",
-      "title": "AI 경쟁, 이제는 ‘운영비’ 싸움…SK텔레콤, 국산 NPU에 힘 싣는다",
-      "publisher": "이지경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBObjh6MWdUX05GS2ZCRl9XbXRMSTB6R0w1QzUyTXA5V190ekl2XzFlOWl1QUp3NzVlbWVQcmtvYXBhQ0EyVFRQaWV0cTIyU3V2eWNVTGFObGFpcjlYa2tjdzZBVnNLbkFael9qc2ln?oc=5",
-      "published_at": "2026-12-10T14:39:31+09:00",
-      "publisher_host": "www.ezyeconomy.com"
     },
     {
       "topic": 4,
@@ -216,75 +209,84 @@
     },
     {
       "topic": 5,
-      "date": "2026-12-13",
-      "title": "전국시군구공무원노동조합연맹, `정덕영`양주시장에 감사패 수여",
+      "date": "2026-12-14",
+      "title": "제주도내 7개 공공기관 노동조합, 청년 소통 워크숍 개최",
+      "publisher": "헤드라인제주",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzX3ZEV01NcFZsZkQyT1NITExncVZmNUVSa0xQWHcwR25HRWt5UXktRG1jX2pVNldiQnlrNWZNbm5SU2NraU0tUXY5alhJWF9wSXlDZGNoVXFIT2hPUkNrR3pXSlNCYlh4Q0RpRzFaUVlCUmc?oc=5",
+      "published_at": "2026-12-14T17:06:02+09:00",
+      "publisher_host": "www.headlinejeju.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-14",
+      "title": "제주 도내 7개 공공기관 노동조합, 청년 소통의 장 열어",
+      "publisher": "지금제주",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15OXhuN0NhUmxhT2VqZzRBeUtTaXVoOWp3NW5PVjdkZ1NaYUJOcy0tc0Y3RGU0ZXZXc1hTWDZ4djFJbWhWMGNnUDVQeG1VY2hvZlBTbl9ST2FBYnlnMEp2eE9pZUZWQXgtd04xcWFB?oc=5",
+      "published_at": "2026-12-14T16:47:43+09:00",
+      "publisher_host": "www.jigeumjeju.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-14",
+      "title": "제주특별자치도공무원노동조합, 사랑의 김장김치 300kg 후원",
+      "publisher": "제주사회복지신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkWGl0LTRvT09NazZZMVVKVlZfTFFZbXMzV2ZqejZsb2pQOWpjSGUxME9XOHNsWUtPbndFMjJlS2RpV1RIZWp4ejFUU3hGdHk5Z2ljdDBRWEYtdXo0Z282Mk1WcGd2ejdPYlZuY0tHZ1o?oc=5",
+      "published_at": "2026-12-14T15:02:56+09:00",
+      "publisher_host": "www.jejubokjinews.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-14",
+      "title": "양주시·양주시공무직노동조합 2026년 임금협약 체결",
       "publisher": "미디어투데이",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGNFMEM2UE9YSFVkUmhQbzRDZ3lCcTM0YjQ2WjFEM3JhR0dKOVBsT0c5dzhwem9MRUtKNDlSODk3YnJxRi0yR3ZRYW1oTUpkUFZneFk5SmJsZEFtQjFtU1VTWVBzV1Qtc3U2UnFOeU14aHBfQkJxRzFVd2g1UmFnbVRXUXR0YUFPYmZ6ZHE0ZmZmeWVpeUlLSg?oc=5",
-      "published_at": "2026-12-13T19:28:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLYTZaaURhUFlSQ1RIOWdoLWJDZWxfUEs3aVJfLS1YVDg4NUFDRXkzbnNtcVltcHZmdlAxZXNnNFlzTE11SXhERGlB?oc=5",
+      "published_at": "2026-12-14T14:44:00+09:00",
       "publisher_host": "www.mediatoday.asia"
     },
     {
       "topic": 5,
-      "date": "2026-12-13",
-      "title": "화성특례시, 공무직노동조합과 간담회 개최...‘현장 안전·처우 개선 맞손’",
-      "publisher": "타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpOXBVdUtSal90dXFlX1I4NXRXbzFvMW5zMGQ2YTZIdkpRRGdGLTRNSHVEUld1azV6MUh6NDFBcXNqMGRzX1JLdWR3d2hTSGVMMW1oaA?oc=5",
-      "published_at": "2026-12-13T13:02:01+09:00",
-      "publisher_host": "www.timenews.co.kr"
+      "date": "2026-12-14",
+      "title": "양주시·양주시공무직노동조합 2026년 임금협약 체결",
+      "publisher": "경기평화신문",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FYklyOWF1ZDMtejBNTDdNTmc1UVpHT28tSU9uTms4amhFSlpXNi05Ti0tbV81MlYxTzBxRHAyZjNVb05TT2dWdDF3?oc=5",
+      "published_at": "2026-12-14T14:44:00+09:00",
+      "publisher_host": "www.ggpyeonghwa.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-13",
-      "title": "제주도-공무원노조, 민선 9기 첫 단체교섭 시작",
-      "publisher": "일간제주",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51LWNCOUs1blRNRUl6NTlNRjd5Y2xmbnliR0xEb3RYX2lZWWdqbVdYYW5PYVlpalcwc0NwZkdULUg0aHRBaFgyUVFabEpsMldRQjEzQzRnWWZ6TXJxTHY4eXA2OGRrblFDQkNFWA?oc=5",
-      "published_at": "2026-12-13T12:00:15+09:00",
-      "publisher_host": "www.ilganjeju.com"
+      "date": "2026-12-14",
+      "title": "양주시·양주시공무직노동조합 2026년 임금협약 체결",
+      "publisher": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5scExfdkNucHdQeld3QjZleExDRlh3NGxWcDM5RjUzTEt1YkgtSnRmTjRDYzJTbGVheks4TF9tc3dWaTQ?oc=5",
+      "published_at": "2026-12-14T14:44:00+09:00",
+      "publisher_host": "www.gipress.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-13",
-      "title": "공지사항 - 전국보건의료산업노동조합 구미차병원지부 박상태 지부장 장인상",
-      "publisher": "보건의료노조",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwSDN5U3kzR29CeW9DVVlYOHVWSTF4UVdzS0tSOGJoMXpVaUVlTURnM1FoNGNiQTlfTHl0ZTZrU01fb2ZzVUhkOGl5akZSRnB0dWlIUTFrTQ?oc=5",
-      "published_at": "2026-12-13T11:01:01+09:00",
-      "publisher_host": "bogun.nodong.org"
+      "date": "2026-12-14",
+      "title": "\"3년째 단체교섭 체결해야\"…울산교육공무직노조",
+      "publisher": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9odE83c1NHUzJseFlWektxUkVka3RsU1NZRUNFV3piZ1RKeFluaFdmRms5SmliUFRkUnI3Z1dYckNTcUQ3UndJMVFTTnM1bk03ZkthSm9zWGd3azktXzByStIBeEFVX3lxTFBIMHpVaG41b3RYa3JWRlprXzNnSUtnLTRQbjd5cW9Od2VNakZ6UVVrS1o5VVJZbTJicl8wLUpUTmU1clFyWmNHNFl2YWFGUkd0LUlReEpvM0xHM0RmajdDcEd6bnJGTTVpR0Z0cHMzX3FfZk5YcmdWSA?oc=5",
+      "published_at": "2026-12-14T13:21:19+09:00",
+      "publisher_host": "www.newsis.com"
     },
     {
       "topic": 5,
-      "date": "2026-12-13",
-      "title": "충북개발공사 노동조합, ‘담쟁이 국수 일일점주’ 봉사활동",
-      "publisher": "충청타임즈",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LTVdjTURqTU5NYTJiSlkyNU9xQUdpQ01hcmdLXzNlMHVKQUhZb0FjVnloeWk5aDNNOFZaVjRaUzc2ODVHazRackt0UUdXUmE0QzBkQ1F3dVpsZkpaZGJLNzJuY2p5UVZp?oc=5",
-      "published_at": "2026-12-13T10:39:00+09:00",
-      "publisher_host": "www.cctimes.kr"
+      "date": "2026-12-14",
+      "title": "KPGA 노동조합, 수원 지역 이웃에 연탄 1000장 기부",
+      "publisher": "와이드스포츠",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzcjBPMXlQR01pT19pUmM2eE1adzNnR1JEbERjV1JxbzJGMWFreXhPb0Yzd19zd3VGLTJJdnJYR1pMdlA1YnB0bW5DY0V4cjlJVllqX2pMSTNhd0N6VjBUOFVSVy1WRVJid192U0t5OA?oc=5",
+      "published_at": "2026-12-14T09:44:31+09:00",
+      "publisher_host": "www.widesports.co.kr"
     },
     {
-      "topic": 5,
-      "date": "2026-12-13",
-      "title": "화성특례시, 공무직노동조합과 간담회 개최...‘현장 안전·처우 개선 맞손’",
-      "publisher": "www.newszoom.kr",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1LSGI4akI4R0gtZHFJNWdWUmw4bzB0d0dRdmZSdkZaZGwta1RpYWt3eUlWdWkyYlFJbVk4OHl2ek5JVi1N?oc=5",
-      "published_at": "2026-12-13T10:38:00+09:00",
-      "publisher_host": "www.newszoom.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-13",
-      "title": "화성특례시, 공무직노동조합과 간담회 개최…‘현장 안전·처우 개선 맞손’",
-      "publisher": "서프라이즈뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fY3A2eS0tY1RQandTS2dEcEI2Y2JCdTdKQXJXdk5TV0Z4bkFFQTI2NkcyYVZSVGpEZm9oNlhxeUxiTHp3RnMzWDdLSTY3Wnd5RlVuWlhrUi1fc0ItS3RWWHVlWXhySDFkdll2b0VR?oc=5",
-      "published_at": "2026-12-13T06:08:56+09:00",
-      "publisher_host": "www.surprisenews.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-12",
-      "title": "노동조합 총회·대의원회 정족수, 몇 명이 남아 있어야 의결할 수 있을까요?",
-      "publisher": "잉크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lbTNMMXF4dUtGQ2ZUQUNnSjlaZDdEYjJBZkNucXBZbjBGWXhfZTF4TUJObDA4N1ZlMl83RFRMWEo4YUR0WFRIb2RIME9tZGtOdkU5YWpiRmcyOVhIczlRaDFMMnN2UQ?oc=5",
-      "published_at": "2026-12-12T16:38:21+09:00",
-      "publisher_host": "www.inknews.kr"
+      "topic": 6,
+      "date": "2026-12-14",
+      "title": "\"일하는 사람 기본법 실효성 없어…근로자추정제 도입해야\"",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80NEVXUlZ6WXNnb0NnenNDNDJmMlVJOHRlZ0tUUFhxdDNuVEhXTTZfMkR2a3Zxai04UVlBRjJqZmFXN080Xzk0LTUyV2kxSkRTTmo3Q1RVM3BNakVBblVTYtIBYEFVX3lxTE80NEVXUlZ6WXNnb0NnenNDNDJmMlVJOHRlZ0tUUFhxdDNuVEhXTTZfMkR2a3Zxai04UVlBRjJqZmFXN080Xzk0LTUyV2kxSkRTTmo3Q1RVM3BNakVBblVTYg?oc=5",
+      "published_at": "2026-12-14T12:15:41+09:00",
+      "publisher_host": "www.yna.co.kr"
     },
     {
       "topic": 6,
@@ -350,13 +352,22 @@
       "publisher_host": "www.nongmin.com"
     },
     {
-      "topic": 6,
-      "date": "2026-12-10",
-      "title": "오늘부터 개정 근로기준법 시행… 4시간 근무 시 휴게시간 없이 즉시 퇴근 허용",
-      "publisher": "nbn 시사경제",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TZ0Z5VVpDc1RHaERzSW4xblJGWHdQSmdrb2JVSEotSGFTR3pqazk4Yml3THdpUjdfcGdpbGQydV9aNlFoUFRrWjMxMXUwMzJScDVqa1VyWGc3dmdDMGRwdkVkQ0VHcFRtSEE?oc=5",
-      "published_at": "2026-12-10T09:49:21+09:00",
-      "publisher_host": "www.nbnbiz.co.kr"
+      "topic": 7,
+      "date": "2026-12-14",
+      "title": "2032년까지 세계 일자리 8900만개 순증…AI가 고용 구조 바꾼다",
+      "publisher": "뉴시안",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QktQY2tQVG5kTU54WkVRLUtCWHFtUUpaT0kyYldCQXBEMzExNUJzZW1TQWx5cWxReTNsSjRGbUtva3o3cERWY2hlb3Q4Sm82dXc3U2JNUExqeGRYQUdtYXR3eU40bzlYV0Q5dw?oc=5",
+      "published_at": "2026-12-14T15:32:36+09:00",
+      "publisher_host": "www.newsian.co.kr"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-14",
+      "title": "세계경제포럼 \"2032년 AI 1900만개 일자리 창출\"",
+      "publisher": "포인트데일리",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2TFVZd2RhTjgwbm1FeE9yemFmdl95MkZrSUxFbVlsNkdNVHBWY2NBMWoxSVoxcndFOHBMRmFSOVowSEpqQVNaRUVheTdJZ1J2REszSFZuV0dlR3BWa2xNc0ZXZWxIbWhTcm45R3dubW8?oc=5",
+      "published_at": "2026-12-14T14:36:18+09:00",
+      "publisher_host": "www.pointdaily.co.kr"
     },
     {
       "topic": 7,
@@ -410,24 +421,6 @@
       "publisher": "International Labour Organization",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmhRcnRSZDhEc2JUQkJDcnVORDVZRjZGODk2S1RtOHZiR2VUNkFlZlMySWlLNm9ZUVdFS3pDMm9Xd2daRUZacTRjcWFDMWFqSDhBR3QwYUstdWhvbVhfYk5IR0lkdC1WSFJLR3VROURiVEFQbFhNQ1hWdFo4MWU1QzRYNnY2WTVRMzhrZkFtc2FhcXoybllLQVoxUVZGV01S?oc=5",
       "published_at": "2026-12-12T03:34:27+09:00",
-      "publisher_host": "www.ilo.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-12",
-      "title": "ILO and the French Development Agency strengthen collaboration to advance decent job creation and just transitions",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0dWUy1QZGtic3pPZHFES3NHcG1jeW10YVVyc0pzb01KODdZV3h2NHFJYmhKOHY2OWpvN3ZRX1Q0Y3hxd1FHaEd3WXh0bFhwaTMwN0ZnUEZoVC0ySDE2akk0UGlPaXJ1b05leWhEaUJUMHBIZlVXbkN4dnJ5WWNJUS1RZ3hBRW9IQU5uS0lmU2pvUXJUVFhNeHdrRnJqalowRnBpdy1DdkMzRzA?oc=5",
-      "published_at": "2026-12-12T03:34:14+09:00",
-      "publisher_host": "www.ilo.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-12",
-      "title": "Japan–ILO cooperation strengthens maternity protection and occupational safety and health in India",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnVLOWtKeWdTaVl1YjdGcHo3YkV0djNwNlhZRXg3VWExTTZDZ3V3SE4teFBtZnRRa3Zqc00xS1h0WGJ3bEVRS3QtVHZUZ054NnNONWJCTFdyYkg1SzJFLW9qczVELWtueDJuNkE2UU5STHl0ZjNCOFpxeVJhME1ZRXd1MmZGVTJXSk9sempLZ1B0Vmx1dVNsQW1URTlmWU5CYmR1WmVMOHJfUDl4QU5vUHJRaw?oc=5",
-      "published_at": "2026-12-12T00:55:39+09:00",
       "publisher_host": "www.ilo.org"
     }
   ]
