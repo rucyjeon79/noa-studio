@@ -44,9 +44,17 @@ jobs:
             s.get_channel().settimeout(20)
             home=s.normalize('.')
             print('home matches legacy',home==os.path.dirname(ROOT),'web folder in home','html' in s.listdir(home))
-            if 'html' in s.listdir(home):ROOT=home.rstrip('/')+'/html'
+            roots=[]
+            for d in [home]+[home+'/'+x.filename for x in s.listdir_attr(home) if stat.S_ISDIR(x.st_mode) and not x.filename.startswith('.')]:
+             try:
+              names=set(s.listdir(d))
+              print('directory',os.path.basename(d),'site markers',sorted(names.intersection({'common.php','busan-assistant','theme','bbs','html','public_html','index.php'})))
+              if {'common.php','busan-assistant','theme','bbs'}<=names: roots.append(d)
+             except PermissionError:pass
+            assert len(roots)==1,'no unique verified Busan web root'
+            ROOT=roots[0]
             inspect(s,ROOT,stat.S_ISDIR)
-            PRIVATE=os.path.dirname(ROOT).rstrip('/')
+            PRIVATE=home.rstrip('/')
             print('site markers',[(k,k in s.listdir(ROOT)) for k in ('common.php','busan-assistant','theme')])
             inspect(s,ROOT+'/busan-assistant',stat.S_ISDIR)
             inspect(s,ROOT+'/common.php',stat.S_ISREG)
