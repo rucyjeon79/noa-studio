@@ -40,10 +40,17 @@ jobs:
            t.start_client(timeout=20)
            assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
            t.auth_password(user,pw,fallback=False)
+           try:
+            with t.open_session(timeout=12) as ch:
+             ch.settimeout(15)
+             ch.exec_command("pwd; for d in . html busan-assistant-private; do if test -d \"$d\"; then echo directory-ok \"$d\"; fi; done; ls -ld html busan-assistant-private 2>/dev/null; test -f html/common.php && echo gnu-present")
+             print('shell check',ch.recv(700).decode(errors='replace')[:500])
+           except Exception as e:print('shell status',type(e).__name__)
            with paramiko.SFTPClient.from_transport(t) as s:
             s.get_channel().settimeout(20)
             home=s.normalize('.')
             print('home matches legacy',home==os.path.dirname(ROOT),'web folder in home','html' in s.listdir(home))
+            print('home entries count',len(s.listdir(home)),len(s.listdir('.')),'home markers',[(x.filename,str(stat.filemode(x.st_mode))) for x in s.listdir_attr('.') if x.filename in ('html','busan-assistant-private','www','public_html')])
             roots=[]
             for d in [home]+[home+'/'+x.filename for x in s.listdir_attr(home) if stat.S_ISDIR(x.st_mode) and not x.filename.startswith('.')]:
              try:
