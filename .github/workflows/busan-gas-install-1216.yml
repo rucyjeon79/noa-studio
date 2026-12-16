@@ -42,7 +42,12 @@ jobs:
            t.auth_password(user,pw,fallback=False)
            with paramiko.SFTPClient.from_transport(t) as s:
             s.get_channel().settimeout(20)
-            inspect(s,PRIVATE,stat.S_ISDIR,0o700)
+            home=s.normalize('.')
+            print('home matches legacy',home==os.path.dirname(ROOT),'web folder in home','html' in s.listdir(home))
+            if 'html' in s.listdir(home):ROOT=home.rstrip('/')+'/html'
+            inspect(s,ROOT,stat.S_ISDIR)
+            PRIVATE=os.path.dirname(ROOT).rstrip('/')
+            print('site markers',[(k,k in s.listdir(ROOT)) for k in ('common.php','busan-assistant','theme')])
             inspect(s,ROOT+'/busan-assistant',stat.S_ISDIR)
             inspect(s,ROOT+'/common.php',stat.S_ISREG)
             pending=[]
@@ -82,7 +87,7 @@ jobs:
              print(job,'native publisher verified')
             try:
              for dest,data in pending:
-              tmp=PRIVATE+'/stage-'+uuid.uuid4().hex
+              tmp=PRIVATE+'/.busan-stage-'+uuid.uuid4().hex+'.php'
               try:
                with s.open(tmp,'wx') as f:f.write(data)
                s.chmod(tmp,0o644)
