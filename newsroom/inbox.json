@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-15",
+      "title": "SK브로드밴드 데이터센터 관련 온실가스 배출 1년 새 37.9% 증가, 나머지 5개 기업 배출량의 절반",
+      "publisher": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pM1E5b3VxenZsdGNCaEJSSWRXNFluaGFaU1JqX0JUME9Ia0w4cnNBS3RVSFJvV05sc1I0aGUxcUZZUEN6bGpkdTRaNVJ5REM1Vkk5UUE2aTVPU216d3U5cVJaLWNGTlhTdzdnZjRISGhJZjA?oc=5",
+      "published_at": "2026-12-15T11:00:33+09:00",
+      "publisher_host": "www.businesspost.co.kr"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-14",
       "title": "AI & Service 장애 접수 전에 AI가 먼저 해결, 'B world'에선 찾지 말고 바로 질문⋯ SKB 고객 경험은 어떻게 달라졌을까?",
       "publisher": "SK브로드밴드 뉴스룸",
@@ -58,85 +67,103 @@
       "publisher_host": "news.jtbc.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-10",
-      "title": "DC 투자 부담 벗어난 SK브로드밴드, AI 전환으로 2030년 매출 5조 겨냥",
-      "publisher": "데일리안",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaU5Kc05BS2htRmdtbkp4U1pKMjlheTNKT2wyTWtoVUI1WV80ckxtM3UyX0dPT3JYd2hSYlhTYkNEU1dUUnRXeWFCdy0xb0kzWHNJRG40ZGtPeUYtRHlpdVZNYTl6eWp0cjc4bjc1RWowV1hVS2JfZFZmR0xJZ0RjUGRwU3E1N2pqMC13eGg1Z2RhMDJIM29rTGpJeXg3Z3NXeFZCd1FtMmpjZWRld3BIY0NlT2FYYndKazkxMW9RWkExSnU3RTVKUEVmb3Mxck51Vl9BcDNGYXVTaW0zdXJEODBZSnJmd0MtTW9uQVEyMl9naWhrdTJFcQ?oc=5",
-      "published_at": "2026-12-10T11:17:00+09:00",
-      "publisher_host": "www.dailian.co.kr"
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "제주항공, 항공유 급락에 목표가 67%↑…SK텔레콤, 앤트로픽 상장 뒤 22% 급락은 비중 확대 기회 [株토피아]",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNjZnQVhxb0dDYmJSenJCbmNLRGtjbnNKUG9GSlpjYXNnTDZvT1NheWI5amRWOHMtRFk0T3MxQ2xfTEs2cV84UDd4aHdNdWJFRl9iVmFRWlZBUQ?oc=5",
+      "published_at": "2026-12-16T11:10:09+09:00",
+      "publisher_host": "www.fnnews.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "SK텔레콤, 앤트로픽 상장 후 과도한 주가 조정...’비중 확대’ By 알파경제 alphabiz",
+      "publisher": "Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4MVZPYTJBeXd1bTdHakVFZW0zR3ZBN0ZHdEk4Wm9aZWl4QnNQbTRjdG55UmlSSkhZTW1oQ0NLM21tcVg1ZVNtbFFaRTZqYWhTYno1UTN3UkZRcjl1cC1MV3pEd0x6cVNXdmdVQ3dBczM?oc=5",
+      "published_at": "2026-12-16T10:50:00+09:00",
+      "publisher_host": "kr.investing.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "현대차證 \"SK텔레콤, 본업 대비 과도한 주가 조정…목표가 상향\"",
+      "publisher": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nX2tUeWJzRVI5WXVjVy1qMWJPY2ZSWGhQSkpZMkFidXBPUG9mRWUwdTFBRC1FUElDdm9iOXZhU0hiRGZVTHJKOWMyRjhVSHM2RTFVOHVkUnhkejZqZUF3?oc=5",
+      "published_at": "2026-12-16T09:38:27+09:00",
+      "publisher_host": "www.news1.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "SK텔레콤, 순차입금 감소…목표가 상향-현대차",
+      "publisher": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5",
+      "published_at": "2026-12-16T09:21:10+09:00",
+      "publisher_host": "www.mt.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "\"SK텔레콤, 앤스로픽 상장 후 과도한 주가 하락…목표가↑\"",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zeUpCSXFqRDM4dW0yRHAzRGVoNnVuNDkyMEdrN2hCdks5RFJrbjF0LWRtUEVjUXdCNTl6Zkl5cVh3eDlYR3dESVE4T2pyYmFGT00zaF94SkdlQQ?oc=5",
+      "published_at": "2026-12-16T08:42:03+09:00",
+      "publisher_host": "www.fnnews.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "[리포트 브리핑]SK텔레콤, '높아진 투자 매력' 목표가 122,000원 - 현대차증권",
+      "publisher": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44R0pvcVA4MVhHNk94bHAxcUdCd0lWSEp0M2l2dW1LVTMtUXd5LWRCZjZtVlFTUjE4eFNjYy1Bell2VGVxOWlUT3R5ejNJb2s3bktHVEo5eGhXWHYw?oc=5",
+      "published_at": "2026-12-16T08:42:00+09:00",
+      "publisher_host": "www.newspim.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-16",
+      "title": "현대차證 \"SK텔레콤, 주가 조정에 투자 매력 높아져…목표가↑\"",
+      "publisher": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nb3JIdUR3T0pkejJMZzVoNGVsZjR6NXFXS0NGM3VFQ3NSSTdqYmFDNDNPM2FscmpiUEtmdDBOV2FJdGlOTFdWV1VpYlAzRGFIMDYwWEdrZXRqQjl6ZGk5adIBeEFVX3lxTE9JeUJjOGcwLW5Fb0Iyb1RRYXpuOUZKVEFhSGdQRlBpNjFoVUhSOHpUZk1ObVB1TEhkeGRETngzckk5c1BVQjJBeVFCdGszSVdWQ1dSRk9oSlh3dVVEV0NWanBSN29hVUM4aGlkZ1NpSE94Mi14ZC1Lcw?oc=5",
+      "published_at": "2026-12-16T08:32:05+09:00",
+      "publisher_host": "www.newsis.com"
     },
     {
       "topic": 3,
       "date": "2026-12-15",
-      "title": "정재헌 SK텔레콤 대표, '에이닷올' 출시…전화 대행·증명서 79종",
-      "publisher": "CEO저널",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wSG42Tzd0RmJuZVFLaUlWd3VNZmVDcWlIU0I2d015WlgwaHUtbjNfcVJBUWhzUVVRckpaXzZ5N0FLb1RRNks2UlVxTFpvMzNxajlDUnVWRFhvZTJ2ME5Db2VyTmZabG_SAWtBVV95cUxNQ042eGVVTzJBR0gyMFJxRlZ4b0hucnZSUHc2d2E0NWVFNWNCb0x5ejY3LUdMYTVwR2xUS3F5Tk41RmYtUU9HR3VRdloyOHNhclNwSmkwdVhlUmVfazlpQm50d1V2YlhKYlllOA?oc=5",
-      "published_at": "2026-12-15T10:51:51+09:00",
-      "publisher_host": "www.ceojhn.com"
+      "title": "정부 ‘모두의 AI’ 출범 첫날 접속 혼선…KT·카카오·SK텔레콤 서비스 한때 차질",
+      "publisher": "제민일보",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWbUs4RGNaaWh2TjJvUFUtNExLT2IySmZmVk1TOXJCN0h0b19OQU43WnBRWFl4aVo2TlF3QjUwSUVkR3B0cE9BN2VGaTNZZHNrYS1BYjM4N25qMzdWZ0MwTWthS0FNbFE?oc=5",
+      "published_at": "2026-12-15T23:40:14+09:00",
+      "publisher_host": "www.jemin.com"
     },
     {
-      "topic": 3,
+      "topic": 4,
+      "date": "2026-12-16",
+      "title": "최태원 SK그룹 회장 \"끝내 못 푼 숙제, 기업 안에 있었다\"",
+      "publisher": "파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mZHFEVWtTN2hPOFpyRnRWaGVZTjNLYkpvRG1TaWZrSDFSTFlJWGNIaWZGQnhhRHhsUjNTQzkxeXR3OGNnNG5PZ2l0alBiUkFIWHJud2hENndYeE5DaDlCNkpuaU43Y1Zvem5tYUp2bVhCOWlk?oc=5",
+      "published_at": "2026-12-16T11:00:00+09:00",
+      "publisher_host": "www.financialpost.co.kr"
+    },
+    {
+      "topic": 4,
       "date": "2026-12-15",
-      "title": "SK텔레콤, 전화·문자로 쓰는 모두의 AI ‘에이닷올(A.ll)’ 출시",
-      "publisher": "위런치",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44czJwX0xSVW9kQkxoN0lOMFM5YVJRYVBtY0JVa1M3ckFOTDd2YzFjVDJJX0h0d3pGYWlGMGZjZFVRVUhWU0FENVg5VVhHbW9QZXFWRTYxMXU5TlRYVHpteEx0Y0U?oc=5",
-      "published_at": "2026-12-15T10:43:53+09:00",
-      "publisher_host": "welaunch.kr"
+      "title": "일본 향하는 SK그룹, 더 긴밀해지는 밀월 관계",
+      "publisher": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZk9MamNpOElBV0RpTHBwZ2RoV2podkkydnVsZVNPVEZYd3l5QkFCYk14UVlYaTNoOHRwcS1tNzRNOGhZeFJBeE9XS1JEWWNkQWMwWDhMM29iQdIBWEFVX3lxTE0tUnp2UHM3QzVBSmwxME9vUEJHcDdHWW1aRHUwWGQxZDY2SWtZN3BJVUdjSUoxV21MNmlvSkJ4czBSaXJDUUg5REhqQ3d2aGpvakJOVzcwemI?oc=5",
+      "published_at": "2026-12-15T18:05:53+09:00",
+      "publisher_host": "www.ajunews.com"
     },
     {
-      "topic": 3,
+      "topic": 4,
       "date": "2026-12-15",
-      "title": "SK텔레콤·KT·카카오, 한국 정부 무료 AI 에이전트 공동 개발",
-      "publisher": "IDNFinancials",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNREZEOHR0ODNPNXE5SXUyYWtnNXp6MFhpME43RzlKS3NmMTdyZmhHaEtiR0cySHJ0Rkl6WVhZLXpFM0ZhdmNZQzFVV0lOb2UtTlZEUFZRcFlCTGtzbUQyQjBDSWVBRnhxMDdoODFLZEN0b3IxWlhiQVJMU1FDU1NiRWRWVEVvNndQMVR3T2ZrcVA5WGV0UW1Ya2FtaVh5cF9OMWU5ZnBZSWxzSE5PbTVKVUJHck9BZlBjMHhqOVBoV0t0ZEd1c19JUlNtUmxQWEs1a0FPSmE1R18xSjktbFFvV3UyVV9pUXd0NWpvOUtoc2trRE5wZ0lULVBrM08tcjl1WExwR1JDRjZyRGdVZkVVOWZZUUJ3b1RnNWRQWkpNb2dPaU1zV0tYN2FNczNraTNUVWRxdkZvSWhnZ1BzbWNlM3pRYzU2N003MVpPdVdpVFNNZFlzeUc1dQ?oc=5",
-      "published_at": "2026-12-15T09:00:00+09:00",
-      "publisher_host": "www.idnfinancials.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-15",
-      "title": "SK텔레콤노조, 전태일의료센터에 5천만원 기부",
-      "publisher": "매일노동뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZEp5RnlXYjlrSldhM3o5ck5nRUdUeU40ZTBTYWdPbWp6cnZWUm5JN1RyMks4ZHMtVG9RNmdDNU1fUnc2UHVYT3NTSnVHOFBOOHowcGRPU2UzeTBpazd4bmFRS0pDWWsyZmNTWE1rWFQ?oc=5",
-      "published_at": "2026-12-15T06:30:03+09:00",
-      "publisher_host": "www.labortoday.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-15",
-      "title": "혹시 콜포비아? AI 비서가 대신 예약·재촉…SK텔레콤 ‘에이닷올’ 출격",
-      "publisher": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QVWgxU3JwUFR6a2I4bThTUndEbHk1cUN2MGhUZk1sSVhoVEU5Znp5MEdZOVJtSktvNWN1dVB3Z3NxT3gwTC1qXzBDN0dhZkxtdW5aeQ?oc=5",
-      "published_at": "2026-12-15T00:25:50+09:00",
-      "publisher_host": "www.mk.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-14",
-      "title": "대신 전화해주고 청약 자격 알려주고···공개된 SKT·KT·카카오 ‘모두의 AI’ 보니",
-      "publisher": "시사저널e",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EX21wS2p0clF0ME0xS3VZci1vWUxxVlVtOF81VjRhTzBsQkpmcU1uY3dQclBmVm9UbHVPYXR0MUpFSmlWS05nd2lKTmpOZTlERTREVTNONS1xN3dVeDBlOHp4bU1BdXkzTnZ1TUNqbFNnZllaN1HSAXZBVV95cUxNRF9tcEtqdHJRdDBNMUt1WXItb1lMcVZVbThfNVY0YU8wbEJKZnFNbmN3UHJQZlZvVGx1T2F0dDFKRUppVktOZ3dpSk5qTmU5REU0RFUzTjUtcTd3VXgwZTh6eG1NQXV5M052dU1DamxTZ2ZZWjdR?oc=5",
-      "published_at": "2026-12-14T17:45:18+09:00",
-      "publisher_host": "www.sisajournal-e.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-14",
-      "title": "[위클리오늘] 이동통신 소식_KT, SK텔레콤(12.14)",
-      "publisher": "위클리오늘",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBacG4tSEU0Y3FZUE9idE9VOUFJc1diYjdrWEFNXzI1WWw1RnFzcTJqc2dpZFM5Um9EcE9qd0ZJT2VHQmRiQVFlNVo2RlFxNlRiYjc3SWJJcnFJYzZncFg4aFFkZVM0WkhkeUxrSUNn?oc=5",
-      "published_at": "2026-12-14T17:22:04+09:00",
-      "publisher_host": "www.weeklytoday.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-14",
-      "title": "SK텔레콤, AI 에이전트 ‘에이닷올’ 출시",
-      "publisher": "글로벌뉴스통신GNA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSEYteE9xX0ZjZDlfb3Z1QmdoUlpTbFJCNDFVcHlaUGFJa01PSXVkZzhGWXpFTmNuUmdRdzhrbXZuRWZlY1NTWjFDT2s0anVkLWV0RVBMT1gyajNDM1piSzRpRFphTEZrOWc4TFBkWnBrYlpT?oc=5",
-      "published_at": "2026-12-14T17:08:39+09:00",
-      "publisher_host": "www.globalnewsagency.kr"
+      "title": "모두가 말릴 때 하이닉스 인수…\"회사 아닌 미래를 샀다\"",
+      "publisher": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMU1NRdTNMSGFHZEVwTk9iWEdaN0hsU0xlNXFwMHJwSmhVQjhsOTRSY0puREx3UEk1ZVJncTVyZDhQeDZPUlZIek1OOWJEXzUxZ2RTNzBqWDZEUQ?oc=5",
+      "published_at": "2026-12-15T17:45:31+09:00",
+      "publisher_host": "www.hankyung.com"
     },
     {
       "topic": 4,
@@ -158,6 +185,15 @@
     },
     {
       "topic": 4,
+      "date": "2026-12-14",
+      "title": "SK그룹 행복나눔재단, 의성서 청년 주도 지역 사회문제 해결 성과 공유",
+      "publisher": "일요주간",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hN2EybllkRFJ1TW16WmVWbWhjQmJObVdKWGlLQ1VvNWxQTnItTzVrVVpNWTdBaEtmME50YVRMSUZfeFg5NGtOdnVmamtBaHdGOWl6Yl9vV1FzUjU0WXdDTElWOXJBWTJIMnF1ZnJIbzdRTnM4MGVIUNIBckFVX3lxTE10ODN0T2xWN1hKcTZMMXhWUU16QV9kYnNrdlZ6YmlkLWhYM0dPWS1BOTBWc2IzVnVrcjVXWkp5TlRXY3p4MTNkTnZRYW9paXdBR09LU1lzSVlZOXlEMXZSUGQ1N2QxWGF1N2RaT3g3dGx2QQ?oc=5",
+      "published_at": "2026-12-14T14:59:40+09:00",
+      "publisher_host": "www.ilyoweekly.co.kr"
+    },
+    {
+      "topic": 4,
       "date": "2026-12-11",
       "title": "[주간 기업동향] 최태원 SK그룹 회장, 대구와 AX 인재 양성 협력 外",
       "publisher": "반론보도닷컴",
@@ -175,112 +211,85 @@
       "publisher_host": "www.fetv.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-11",
-      "title": "[SK그룹 인사&조직] ⑤SK온, '가동률 하락' 탈출법 '영업·PM'서 찾는다",
-      "publisher": "FETV",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpakJFVEppNWZSb1BTc29tRGx2TG5RR3pDeFBqOTRNcTdJdnFOZjdaWlQ1Vmt4TlBWWWNoODFqWDREc0dQTWlkckJDclRzVVptald2NWNZMmxvMC10QVJvUHF5MUxsYTVQ?oc=5",
-      "published_at": "2026-12-11T07:00:00+09:00",
-      "publisher_host": "www.fetv.co.kr"
+      "topic": 5,
+      "date": "2026-12-16",
+      "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결 : 네이버 블로그",
+      "publisher": "Naver Blog",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWZYdzN6OERmYlJEaG9oUFBOdTQwcGRLOFVRUXhqYkR6WExocGNMdVFMY1pBVXhLY245V2p6TGw3dzh3Y3h5XzJySVk0Q0piU0xPbDFUOVhPT0JLTUowdldGTnN1ZHZ2ZGhaNDFUNFQ2eUZqYW51MDN4cHpGZEozUENxTkNjNWpjeDVmbG9ORQ?oc=5",
+      "published_at": "2026-12-16T09:00:36+09:00",
+      "publisher_host": "blog.naver.com"
     },
     {
-      "topic": 4,
-      "date": "2026-12-10",
-      "title": "최태원 SK그룹 회장 '메모리 생산 재편'…미국은 HBM·말레이는 범용",
-      "publisher": "인사이트코리아",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRGJFZ2dtTklaVEJUdmlCMlM5WEh2cUZzc2VNTWJTZHJzX3hnR2ZrV3pFQkFpUW5na1lWaFBuNmE2QjNnYUtJR2pfcEdodFFvOTZRc09vNUdEby1ZMFZUeGVHY2hkTlV6MXdISjlGOVJJbU3SAXdBVV95cUxQelZWc2FVUDRWZzJyU2pKOWNEV0JLOFFSWEJSQ3RUbnVoTGg5STVjZFRxc3RuckVJSkcxaEYzR2R6c1g5TUV3S2FrNkpKX1ZYNXJNX24zOEwxUnVXaWxlV01ielVUTUQ2ejBGT0VxSmRveXk4TjlLTQ?oc=5",
-      "published_at": "2026-12-10T15:38:06+09:00",
-      "publisher_host": "www.insightkorea.co.kr"
+      "topic": 5,
+      "date": "2026-12-16",
+      "title": "원주문화재단-원주문화재단노동조합, 단체협약 및 임금단체협약 체결",
+      "publisher": "강원타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vNUJyQlRWcV9xak9EM1ZwaTRKaWdpdXk4VEdnbndXendRaEhCbmM3VGNjb29TMTQ5b2hqZ3JXWHBMa2hRbWVJZzhSYUhfeDRrWmJaUE9XWmcxVk0x?oc=5",
+      "published_at": "2026-12-16T08:30:00+09:00",
+      "publisher_host": "www.kwtimes.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-10",
-      "title": "SK그룹, HBM 넘어 AI 인프라로…데이터센터 사업 확장 속도",
-      "publisher": "PRESS9",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sa3ppMGI4MzVwTVNOZTJsU0NtRWFZUXpkVFdORXhkUzJVb2U0NkRkdDNCREJhaXVETVZUMDgyNWNSLU1nM2xndURVYU9MeERPV3BLd01OcUlYTlQxcnlnby12a05GQQ?oc=5",
-      "published_at": "2026-12-10T12:00:00+09:00",
-      "publisher_host": "www.press9.kr"
+      "topic": 5,
+      "date": "2026-12-16",
+      "title": "[부산 브리핑 모음(12월16일)] HMM 노동조합, 부산 사회복지시설에 기부금 1000만 원 전달 등",
+      "publisher": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IUVJNRXp5d3RMMjFjVVYzM1JoNmR5RFpNSEh6eGY4OF82R00zaW80aTNUMWZ3TGpTc3JSZUl5T1VlMmQyQWZRbjJabktDSm9iZWxiRGhhMEJzSjVmLTgyblVWUjg2X2VfM3Bza3JDTDNnTTg?oc=5",
+      "published_at": "2026-12-16T08:22:05+09:00",
+      "publisher_host": "m.dnews.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-10",
-      "title": "[SK그룹 인사&조직] ③오너 3세에 맡긴 SK바이오팜 '미래 먹거리'",
-      "publisher": "FETV",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zTEFGTFVPMFRrMU53eHppZ3JzN2hJXzRYdmR0NS1Sd0t6YUM4VmRxZDZkdGJCaDhiWi1Hd0hrRk9nSW1Ha2Y0SGt0N2NFZmlmTjdlN01hbDhyUVVZb0FCUFJBbVg1OWM5?oc=5",
-      "published_at": "2026-12-10T11:45:28+09:00",
-      "publisher_host": "www.fetv.co.kr"
+      "topic": 5,
+      "date": "2026-12-16",
+      "title": "원주문화재단·노동조합, 단체협약 체결식 개최",
+      "publisher": "원주신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EX3I2Y1YzT0l0ajhmUXpaRDR0M2daZnRNYUhXcUFtSFE0LVMwS2xubld4dThHUUl5TlI1djMtNnYxNnNlWFljZ3VEY2kxalV0TGtjazBJaHI1c0lZNjBxVFV2MmNaTU1K?oc=5",
+      "published_at": "2026-12-16T05:29:24+09:00",
+      "publisher_host": "www.iwjnews.com"
     },
     {
       "topic": 5,
       "date": "2026-12-15",
-      "title": "노동조합 보충임금협약 체결",
-      "publisher": "축산신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45aWJtRmFjUW5WODBPSko4Qkx0ZkJobzhvMHh1ZFpzdmdoNzlxT0JrWVNUekhPZ3VqcFdiTGg0Rmd3MU9YeFAtYTdvejZfMHpHNTVlTlZIekNUV29meFlkYW5aX0tISVI3?oc=5",
-      "published_at": "2026-12-15T15:52:58+09:00",
-      "publisher_host": "www.chuksannews.co.kr"
+      "title": "부산광역시, HMM 노동조합, 사회복지시설 지원 기부금 1천만 원 전달",
+      "publisher": "타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jVldGTXVOZGJrcVpSMi1PWFdKOEpBdEx5djRLZy01R1JONjZvWkZnREpCa1c5ZnpKZmIya3V6NEFtaUxWeG1iX29YS3Fadl93UVlzSg?oc=5",
+      "published_at": "2026-12-15T20:02:01+09:00",
+      "publisher_host": "www.timenews.co.kr"
     },
     {
       "topic": 5,
       "date": "2026-12-15",
-      "title": "금속노조 광주전남지부 \"조선소서 숨진 노동자 사인은 질식사\"",
-      "publisher": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vekpveWpESTRzWGh1MlliemZ3QXVFdG1ETU1zU0RHcklWU2VfTzRjTjJzU3U0T1Y4RmZFZ1VfM01aQmRWV2JOMVBuam1hNV9EZHphT3F2bVRzd1HSAWBBVV95cUxOSmVUcnU2dUxnX3BDZzJxaDJhS2tUN3ByZklDUHVBaFVyXzQ5dUhSbkI5WlQtRm1YVGY3TUhuOEZMeDI1YVpFMGVacUU1b1lGYURaeUwtS3N4RVBxNnlCYkg?oc=5",
-      "published_at": "2026-12-15T14:31:48+09:00",
-      "publisher_host": "www.yna.co.kr"
+      "title": "HMM 노동조합, 사회복지시설 지원 기부금 1천만 원 전달",
+      "publisher": "K채널",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFY3VicmV3eUMtZ1l4WDBZaHdPTXlQZVMzZTRneUhKUmFiVnRhRjBHMkhtaTRoOTRkRUtXeUVza0Z5LUtuX19RbU4wdS1mY0djSkYyVHpyUWdabDdHaW1zS1F0N3JQR2Ftemc?oc=5",
+      "published_at": "2026-12-15T19:39:28+09:00",
+      "publisher_host": "www.kchannel.kr"
     },
     {
       "topic": 5,
       "date": "2026-12-15",
-      "title": "원주문화재단, 첫 노동조합과 단체·임금협약 동시 체결",
-      "publisher": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhanprMzAydExTYjFTZFhvNzZ0NTNSenBjOE96MEM0aTVUMW1qTFFBU1JXWkRqXzJmTVJ5bGhvVVAxVGVQTEd6UlhGUFBVbXVwZHJkXzYxLVlCT0pCMUVQS9IBYEFVX3lxTFBhanprMzAydExTYjFTZFhvNzZ0NTNSenBjOE96MEM0aTVUMW1qTFFBU1JXWkRqXzJmTVJ5bGhvVVAxVGVQTEd6UlhGUFBVbXVwZHJkXzYxLVlCT0pCMUVQSw?oc=5",
-      "published_at": "2026-12-15T14:05:15+09:00",
-      "publisher_host": "www.yna.co.kr"
+      "title": "부산시·HMM 노동조합, 사회복지시설에 기부금 1천만 원 전달",
+      "publisher": "세계환경신문",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZkxQb2hPbXVkY2xkb29zOWszYkk3RVhBR0c1ZFFTLWZkUkdLNW5LY1NCWTlWMDV4WXJOM2hOb1cwZEFtYlB4THMwLW9FcTYydm84YklYOHo0aFg3SlNj?oc=5",
+      "published_at": "2026-12-15T17:30:10+09:00",
+      "publisher_host": "www.e-newsp.com"
     },
     {
       "topic": 5,
       "date": "2026-12-15",
-      "title": "원주문화재단, 첫 노동조합과 단체·임금협약 동시 체결",
-      "publisher": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdzRoWG1GcDdnLV8zOEhkMEZPLVZpM1ctVmFxYzZEVldYSFEtZ1hpbXgyTmFGaVVscERvVUJpSmRYdldaOU5lYmlzTlNfSndLQlE?oc=5",
-      "published_at": "2026-12-15T14:05:15+09:00",
-      "publisher_host": "stock.mk.co.kr"
+      "title": "천안시청공무직노동조합, 취약계층 위해 복지재단에 200만원 기탁",
+      "publisher": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WMU1TeXpUeFd5X2ZwbWtLcHIzRzNpM0kyYWRnRzRvLTRHQkFiaHkwSVpicXFxbFZMdFdkazdUWFlZZ3Budm1hSGl0c2pwUDV4QzFpa3d1RGZCblpzU0FJOXBYUVo?oc=5",
+      "published_at": "2026-12-15T17:05:53+09:00",
+      "publisher_host": "www.m-i.kr"
     },
     {
-      "topic": 5,
+      "topic": 6,
       "date": "2026-12-15",
-      "title": "천안시청공무직노동조합, 천안시복지재단에 200만 원 후원",
-      "publisher": "충남일보",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBua041cWpZczBVZTBzNUUwZTJXUTNmM1ZoaHdDWWFfOHBUS2ZjWGZLUkRpcEhPc2w0cFoyV1c2czl3VGZXbk4xUDc4Ulo4WWhSVWJmcmxXNWhZb19OMXlBck5sT3JILVRENTNzZUtCd2dnMHM?oc=5",
-      "published_at": "2026-12-15T14:03:12+09:00",
-      "publisher_host": "www.chungnamilbo.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-15",
-      "title": "원주문화재단, 노동조합과 단체협약 체결",
-      "publisher": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yTHN6NXZRM2Q3SFQ0N184Q1h3dnk3R2RrcW5SMnJ0bjV3dmxVT3pDVlRMWV9YNFlKY3FtbTlxWmR0RC16V3NtcWNYUHduQW5iejEyVG9aUVRTdVBs?oc=5",
-      "published_at": "2026-12-15T14:02:00+09:00",
-      "publisher_host": "www.newspim.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-15",
-      "title": "신통재생치과, 서울특별시청 노동조합 강동구지부와 공무원 지정병원 업무협약 체결",
-      "publisher": "https://www.entv.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Ynl4Y2JkWlZPNmxkbTFybGh3QXBWYVFrc1o5ZTllc3hJVGlLRHJ0Y05oMEpXeVJjbDRmc0tRR2oweTVyOFhERm9pbXJ4aHFCY2VodjZSZExlcnktSTJpQ2dWblg?oc=5",
-      "published_at": "2026-12-15T13:30:36+09:00",
-      "publisher_host": "www.entv.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-15",
-      "title": "천안시복지재단, 천안시청공무직노동조합 200만 원 후원",
-      "publisher": "엠뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zbnZiWHU5M0FCTVEzdDg4ejYzNkVoLUowdG9zU3FHQnFSSWlWZHFxN2tXUURuYzd1aDY0YTgzVlZlSmNrenJCSkhOZ3ZybWVQX1lkYlh6LVFFVGNrcU5FWU9rMDBmbkE?oc=5",
-      "published_at": "2026-12-15T11:02:03+09:00",
-      "publisher_host": "www.cmni.news"
+      "title": "[포럼] 근로기준법의 확대 적용 유예를",
+      "publisher": "부산파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZMV8zUjh5ZEZIRm8xMHpLRGotTWQxM0Y4a0dORjY1TWR3aHJmWWk5M2tjX3ZfR3FBRVpUYWl1NEFydVl1T19kMzFPWnFncUROT2RiMjZxWkJHSlAt?oc=5",
+      "published_at": "2026-12-15T19:07:00+09:00",
+      "publisher_host": "busan.fnnews.com"
     },
     {
       "topic": 6,
@@ -312,6 +321,24 @@
     {
       "topic": 6,
       "date": "2026-12-14",
+      "title": "“최저임금도 못 받아” 근로기준법 확대 요구하는 청년들",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeUwxZGtEWkJRVG43N1JQZTRPSVBwOGJIT01KbVBPUDZzWHBwYVBfOEJ4cmt3S3I2VFRpaUZNSWE0ODljenYxR3N4NGZmUlUzODcyNDRSZjRNb1IzQmJrUklCT2ZveGRqSHZnaFhGLXE?oc=5",
+      "published_at": "2026-12-14T17:00:00+09:00",
+      "publisher_host": "www.labortoday.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-14",
+      "title": "HD현대중공업 반복되는 사망 사고…노동법 위반 798건",
+      "publisher": "SBS Biz",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Qm1kY2JYcTFKSXBKRTNyVDNRNUdTM29ES3VYRzVybERjYkhsXzVXNlYxNkhtcW1SU3NrVWZVQWFMdTlOR1lJaHFVR1JEN1NyVmtJ0gFYQVVfeXFMT0hDcnBxMGF2aUlmYWZVRVp0M2k1SU9jY0JPVUV0X000ekdTaTJWb1Q1dzRENHdPQjZfNUJSaW91NG9GZE9XT2tkWm0zVjUtMkdBLUN2eDJPQQ?oc=5",
+      "published_at": "2026-12-14T15:20:00+09:00",
+      "publisher_host": "biz.sbs.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-14",
       "title": "\"일하는 사람 기본법 실효성 없어…근로자추정제 도입해야\"",
       "publisher": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80NEVXUlZ6WXNnb0NnenNDNDJmMlVJOHRlZ0tUUFhxdDNuVEhXTTZfMkR2a3Zxai04UVlBRjJqZmFXN080Xzk0LTUyV2kxSkRTTmo3Q1RVM3BNakVBblVTYtIBYEFVX3lxTE80NEVXUlZ6WXNnb0NnenNDNDJmMlVJOHRlZ0tUUFhxdDNuVEhXTTZfMkR2a3Zxai04UVlBRjJqZmFXN080Xzk0LTUyV2kxSkRTTmo3Q1RVM3BNakVBblVTYg?oc=5",
@@ -328,31 +355,40 @@
       "publisher_host": "news.jtbc.co.kr"
     },
     {
-      "topic": 6,
-      "date": "2026-12-12",
-      "title": "노동법은 있지만 보호받지 못하는 사람들",
-      "publisher": "www.sideview.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LMU9MN00yYmRGZkE3NGdlYmlHOFRQZDd2Nm1XN3RpdFJrVzB5X1k1SENBUklsUXJFRzlDX2pQQ3dYZ3dxLUJMSmVxNC1KU3hPSG9zN3FTNk9qVGVYWVZlXy1MTnNTXzgwOTdGYw?oc=5",
-      "published_at": "2026-12-12T22:33:29+09:00",
-      "publisher_host": "www.sideview.co.kr"
+      "topic": 7,
+      "date": "2026-12-16",
+      "title": "Trade Union Information Rights: A New Duty For Employers",
+      "publisher": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTlIMUFSdWNVMlVOSE05VWJBQVY4aTQxZDhpVDB5d0t1alM0WWtwdGI5b0xxdnBvbTFxeEVWV3NzdUQ2eW9tMnBJdEJnZjlOTWxoU2pLMThQdnBTMVludExjaTkwY3Q3MmlwYlNPbVpIOV82RTY1OHF3S3JhcG9nTktQUkxVNXRWTjZIRzM4Q0xyQU1Xc2lOM1NKWUxwelRtSkc3VC1BWjhTc3AtVThnNUczdmFCWHVCTklQb2U0MElreWM1?oc=5",
+      "published_at": "2026-12-16T01:31:12+09:00",
+      "publisher_host": "www.legal500.com"
     },
     {
-      "topic": 6,
-      "date": "2026-12-10",
-      "title": "초광역특구발 노동법 대수술…\"경쟁력 강화\" \"노동권 후퇴\"",
-      "publisher": "법치뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RSVNVUUdnTklzMHFvUVlKb1FBcjd1ekN1T0l3TEY3X0IwcUR2VEtsYk1sYkxHc29lM3VxZkN1Qnd2c05aaEgwbEpJdDRTZ3M1bk40bmdXcTIwR1lPVVZqeHNpR3o?oc=5",
-      "published_at": "2026-12-10T22:09:42+09:00",
-      "publisher_host": "www.bubb.co.kr"
+      "topic": 7,
+      "date": "2026-12-15",
+      "title": "ILO joins G20 partners to reflect on ten years of entrepreneurship action",
+      "publisher": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzI2bURSeGxIXzVTN0ZobG81ZFNzRU1sRWNhRHhyS2dZZEFOXzU5TjNLemxBNldfV3BkTEVSTTgwRWZXSnpidDZOSWEyS0FRWUhSbVZwZmRPYmlpTmJLN3NKMk5EenF0bHdocWNocURzME1QVmd1bmFjTWhQV2oxRG44NHBiYVdFc0RXQlc5dkJNcWZYNFBuTHY4ZXVsSHA2Z0Rz?oc=5",
+      "published_at": "2026-12-15T22:03:53+09:00",
+      "publisher_host": "www.ilo.org"
     },
     {
-      "topic": 6,
-      "date": "2026-12-10",
-      "title": "반차 쓰면 1시 퇴근해도 된다... 개정 근로기준법 시행",
-      "publisher": "한스경제",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTS0N2OHBjSlhNYmJYQkc0ZThCUnR1UDc2TDR5Z1l1cWVkVnVZc0FVQzliNWFZU2FHOWlZX0RiaUU0eHpyTGJVN2M0N3lTWlktNGFMaUdORHB3bS1WZlZPWFdxLUd1dWF6RVQw0gFvQVVfeXFMTjI2RWJtZnRCb09QWVVlV0FDQ0VsVG9QcTZ2dzQyWXEyVkRtWnRJTnNuaTJHWFVVTUF3NlJxMHR4TkwxYkdzYWtCelNaV09RYUl3Y1lRRDI1S2IyUzhJV2QyMkFFQ0xVVm14aHdWWjRz?oc=5",
-      "published_at": "2026-12-10T21:03:19+09:00",
-      "publisher_host": "www.hansbiz.co.kr"
+      "topic": 7,
+      "date": "2026-12-15",
+      "title": "Quality jobs are key to Europe’s competitiveness, ILO tells EU conference",
+      "publisher": "Unric",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84OHZqeHBVZnFiQ0otR2xySzBEZ0JOSFJJQTFGZldONW5SUW1YS3BRV3ZJcXpTMHNSYU1XcDc5bWRCX1M5cUo1MTFBQk5jNDJGRDdxSy1wNmkwWFBKb1ZMekJ5d1VfQWdNOTNQWkt1ZUNxZw?oc=5",
+      "published_at": "2026-12-15T19:29:55+09:00",
+      "publisher_host": "unric.org"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-15",
+      "title": "Morocco prepares for new ILO reporting system ahead of 2027 labour standards reviews",
+      "publisher": "HESPRESS English - Morocco News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnUzMFA1djJtU1BSeWZ3aUYxVjRONjFfQTZ6V1hQT3RLZ1NFUzUyajdybnJzQVVkMi04QVljbkxwNWVGSnYtSVAxTWE2bW9nRTV1LVQxRkFsc1hjbWtyRURHQzRUTGVBMGZRRmhuSWpTQU9NMlE2cF81VFExczdyQ2xZQkhUSHhsckhZODR2b2cwSVlWUHNGNmRtR2ZxU0lPTHU0SV9fd3lEOXBjS1RCSktYNnZjYjhmZjhsTg?oc=5",
+      "published_at": "2026-12-15T02:53:45+09:00",
+      "publisher_host": "en.hespress.com"
     },
     {
       "topic": 7,
@@ -375,55 +411,19 @@
     {
       "topic": 7,
       "date": "2026-12-14",
+      "title": "ILO 보고서, 농업 노동자의 만성적 소득 격차 지적 - 뉴스 및 통계",
+      "publisher": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2p0cjc5bUdHN1JQb3dwV3BhRE53S29CbWMzN3Y2MzhJTlBqSXBMU0V4clB2S181bFdXTHFxRUZUc3ZDZ2ItZDgyN21QZlpBeHJidmxyd1Aydkc4TmpMVi0yaE8tRERFQ0cxSWx5Q0xDY2FaakYwNEN1MWdQVDloalBMY0NhNzh1bUxOa1FmYkNXQTlXdHJnXzdVbmRaWHN2NlNn?oc=5",
+      "published_at": "2026-12-14T19:30:19+09:00",
+      "publisher_host": "www.indexbox.io"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-14",
       "title": "Agricultural workers face significant gaps in labour income and working conditions, new ILO study finds",
       "publisher": "International Labour Organization",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzUxRzhQdFgwUTdWNzVNNHNYbndFdnE5bzRXOUxhRzU4R0NnN0t0SllCV2RTLUJhTVdYOUMtZnYtMDZIYkk1YjJMOGNCaFQyRk9kTG1Xb20xTmhFVFpMSnlwNF9YTGlqeGd4RFFKelVjQzdxSzZxam5zVHJobVc5VlBCMGJrUnJMNGthV1NDNW5uSTZ1VWdmV1YybTJzd3RDb3RsZA?oc=5",
       "published_at": "2026-12-14T18:53:43+09:00",
-      "publisher_host": "www.ilo.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "2032년까지 세계 일자리 8900만개 순증…AI가 고용 구조 바꾼다",
-      "publisher": "뉴시안",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45QktQY2tQVG5kTU54WkVRLUtCWHFtUUpaT0kyYldCQXBEMzExNUJzZW1TQWx5cWxReTNsSjRGbUtva3o3cERWY2hlb3Q4Sm82dXc3U2JNUExqeGRYQUdtYXR3eU40bzlYV0Q5dw?oc=5",
-      "published_at": "2026-12-14T15:32:36+09:00",
-      "publisher_host": "www.newsian.co.kr"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "세계경제포럼 \"2032년 AI 1900만개 일자리 창출\"",
-      "publisher": "포인트데일리",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2TFVZd2RhTjgwbm1FeE9yemFmdl95MkZrSUxFbVlsNkdNVHBWY2NBMWoxSVoxcndFOHBMRmFSOVowSEpqQVNaRUVheTdJZ1J2REszSFZuV0dlR3BWa2xNc0ZXZWxIbWhTcm45R3dubW8?oc=5",
-      "published_at": "2026-12-14T14:36:18+09:00",
-      "publisher_host": "www.pointdaily.co.kr"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-12",
-      "title": "세계경제포럼(WEF) 보고서는 2032년까지 8,900만 개의 새로운 일자리가 창출될 것으로 예측하며, 비기술 부문이 일자리 수 측면에서 가장 큰 비중을 차지할 것으로 전망한다.",
-      "publisher": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzNidGo3V1RRR1I3YTRLTVBPVHRPaFBUUkVOakFsZ1dDS1JvNUJHREdYb0M3b1pTX2MwTGlsNmM2aWdMYkZETnlOdks0bVBVTUxBVTJjYUFHekRFNGNpb3dXU2Z6bWxfZnBsbk1wVGNWV3cyU0xhbDZiSW9pX3djU3dJTE5DdGdXZGZXcXNJa1VVWElRc0FGcXFGbWVuUGhsLW9SUklpSjI2Qi1GeG5US0hYR2IxN3k3R0FmUHY4VEk3SzNiLXppTw?oc=5",
-      "published_at": "2026-12-12T21:25:19+09:00",
-      "publisher_host": "www.vietnam.vn"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-12",
-      "title": "Ea Drông, 해외 노동 수출에서 생계 방향 열어",
-      "publisher": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYlp3S21hajRSb2VpR2RqVGVEcThSa2k3ajB3UWF0UE9KeVp1UnBQNWp3WDVka3BENmJkZ1RMMFczOFoyUkEwUXRVUllJNy1JYmp5RFNMNElTeFl1dHVlZmw4WEgzaUxUcEQ3UGRDRkVCWnlJWDVMU1BUMXBlM2tPMWNZT1lMR0JldnV6cmgtN0k1Zw?oc=5",
-      "published_at": "2026-12-12T19:49:28+09:00",
-      "publisher_host": "ko.laodong.vn"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-12",
-      "title": "Building safer workplaces in Montenegro: Progress and challenges under ILO Convention No. 190",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHoxOW5JZTd5Z001SHJZLTNEb0V4UHJEWFNOYk1zRi1JNE5NWnZsTFJqVWhZNXprb3dnck9qWENZdzdxRFU5cUJnU2x1aFNraUF2YkJuclNMNXU1YmotdDJ4ejZfNVZ2Zkg5OXVTVFdERm05T3NYR2ktS1pseGZHMVFXWWV2QmlZMEdVakUwWTZwc1JxLXlxNk9aX29rdEdhcHZUV2RTNlFGQkE?oc=5",
-      "published_at": "2026-12-12T07:06:03+09:00",
       "publisher_host": "www.ilo.org"
     }
   ]
