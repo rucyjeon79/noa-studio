@@ -1,0 +1,103 @@
+name: One-time Busan GAS editorial installation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-gas-install-1216.yml']
+permissions: {contents: read, statuses: write}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  inspect:
+    if: github.actor == 'rucyjeon79' && github.ref == 'refs/heads/main'
+    environment: busan-readonly
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python3 -m pip install paramiko==3.5.1
+      - name: Validate live Busan compatibility and preserve private settings
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          PYTHONPATH=scripts python3 - <<'PY'
+          import os,socket,hmac,paramiko,stat,uuid,urllib.request,urllib.error
+          from busan_readonly_check import configuration,fingerprint,ROOT,PORT
+          from busan_on_audit.busan_on_recovery import PRIVATE,inspect,read_json,api_call
+          host,user,pw,pin=configuration(os.environ)
+          import time,subprocess
+          for attempt in range(30):
+           try:
+            sock=socket.create_connection((host,PORT),10)
+            break
+           except OSError:
+            if attempt==29: raise
+            time.sleep(10)
+          with sock,paramiko.Transport(sock) as t:
+           t.get_security_options().key_types=('ssh-ed25519',)
+           t.start_client(timeout=20)
+           assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+           t.auth_password(user,pw,fallback=False)
+           with paramiko.SFTPClient.from_transport(t) as s:
+            s.get_channel().settimeout(20)
+            inspect(s,PRIVATE,stat.S_ISDIR,0o700)
+            inspect(s,ROOT+'/busan-assistant',stat.S_ISDIR)
+            inspect(s,ROOT+'/common.php',stat.S_ISREG)
+            pending=[]
+            installed=[]
+            for job,base,source in [('news','busan-assistant','newsroom-account.php'),('note','theme/UXC_Flarumix','busan-rights-daily.php')]:
+             folder=ROOT+'/'+base
+             inspect(s,folder,stat.S_ISDIR)
+             original=folder+'/'+source
+             inspect(s,original,stat.S_ISREG)
+             if job=='news':inspect(s,folder+'/newsroom-account-import.php',stat.S_ISREG)
+             with s.open(original,'rb') as f:src=f.read(80000).decode()
+             assert src.startswith('<?php') and src.count('function bn_identity(')==1 and src.count('bn_identity(')==2
+             assert 'php://input' in src and ('newsroom-account-import.php' if job=='news' else 'function bnrights_daily(') in src
+             gate="""<?php
+            declare(strict_types=1);
+            header('Cache-Control: no-store, private');
+            ini_set('display_errors','0');
+            function bn_identity(string $unused,string $body):bool{
+             $k=$_SERVER['HTTP_X_BUSAN_EDITOR']??'';
+             $t=$_SERVER['HTTP_X_BUSAN_TIME']??'';
+             $mac=$_SERVER['HTTP_X_BUSAN_MAC']??'';
+             if(strlen($k)!==108||!hash_equals('15c0d61f9211833fdbcfdfd9a6b33a34eb6e25649cc414fe9b6e81a5a40b0b20',hash('sha256',$k))||!ctype_digit($t)||abs(time()-(int)$t)>120)return false;
+             return hash_equals(base64_encode(hash_hmac('sha256','JOB|'.$t.'|'.$body,$k,true)),$mac);
+            }
+            if(($_SERVER['REQUEST_METHOD']??'')!=='POST'){http_response_code(405);exit;}
+            if(!bn_identity('',file_get_contents('php://input',false,null,0,60001))){http_response_code(403);exit;}
+
+            if(($_SERVER['HTTP_X_BUSAN_CHECK']??'')==='1'){header('Content-Type: application/json');echo '{"ready":"JOB"}';exit;}
+            """.replace('JOB',job)
+             tail=src[src.index("if (",src.index("\n}",src.index('function bn_identity('))+2):]
+             assert 'REQUEST_METHOD' in tail[:130]
+             code=gate+tail
+             assert subprocess.run(['php','-l'],input=code,text=True,capture_output=True).returncode==0
+             dest=base+'/gas-editor-'+job+'.php'
+             assert dest.split('/')[-1] not in s.listdir(folder)
+             pending.append((dest,code.encode()))
+             print(job,'native publisher verified')
+            try:
+             for dest,data in pending:
+              tmp=PRIVATE+'/stage-'+uuid.uuid4().hex
+              try:
+               with s.open(tmp,'wx') as f:f.write(data)
+               s.chmod(tmp,0o644)
+               with s.open(tmp,'rb') as f:assert f.read()==data
+               s.rename(tmp,ROOT+'/'+dest)
+               installed.append(ROOT+'/'+dest)
+              finally:
+               try:s.remove(tmp)
+               except FileNotFoundError:pass
+              try:urllib.request.urlopen('https://skhnslu-busan.com/'+dest,b'[]',timeout=25)
+              except urllib.error.HTTPError as e:assert e.code==403
+              else:raise RuntimeError('expected denial')
+              print(dest,'installed; anonymous request rejected')
+             with urllib.request.urlopen('https://skhnslu-busan.com/',timeout=25) as r:assert '부산지부'.encode() in r.read()
+            except Exception:
+             for f in installed:s.remove(f)
+             raise
+          PY
