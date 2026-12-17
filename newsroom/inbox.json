@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-17",
+      "title": "DMB 사실상 퇴장 수순…SK브로드밴드 데이터센터 사업 분할 허가",
+      "publisher": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HTDZ5Nk5tQUhOT2k0enlwUlpnRWV0V3FiQkVuYlg0TnVIR3RDRGRMODg5TWRmVnN2cUluaExpak5aZmVUM2M5Q2xaRXNYb0FIOGtYcTE1RkRiejhaMlI0c2dsRUFjM1nSAWxBVV95cUxQSDAtaWRfUldRTTVIcThEcUo0YmQxQnZDSjdOVUM2YS1PbGs2TWE3c21WSm83VzRtaDhMTnRMa2RkQTU2TzVnYi1WOThvNG9tX0VFNEstYWlyb1FjU2l5T1BaR19aYjFyTVNCTXo?oc=5",
+      "published_at": "2026-12-17T02:50:43+09:00",
+      "publisher_host": "www.mt.co.kr"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-16",
       "title": "SK브로드밴드 법인 분할 허가, 8700억 추가 투자 조건",
       "publisher": "문화저널21",
@@ -64,13 +73,13 @@
       "publisher_host": "www.financialpost.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-16",
-      "title": "MBN 786.5점 ‘역대 최고’로 5년 재승인…SK브로드밴드 분할도 허가",
-      "publisher": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFOFVQa0lIWHN3bEZKNTN0ZGhzZTN4RDRSQktHUXd4ZlZ0S25aYkI3anRESElib3lOVjNaZWFUbjRCamNIRkJ4TGVJRDBINTFjSk5LYg?oc=5",
-      "published_at": "2026-12-16T18:50:11+09:00",
-      "publisher_host": "news.jtbc.co.kr"
+      "topic": 3,
+      "date": "2026-12-17",
+      "title": "티맵(TMAP)이 그린 2026년 대한민국 이동 지도",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwWFJ1RlRGSi1xSDBPb0lJYmZ6RU9MZktkdFRqbklmOVQ5dmZaY21rSzVrRWEwaE9HcG96ZkE2R190N1FsU1VGZg?oc=5",
+      "published_at": "2026-12-17T08:35:00+09:00",
+      "publisher_host": "news.sktelecom.com"
     },
     {
       "topic": 3,
@@ -134,15 +143,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5",
       "published_at": "2026-12-16T09:21:10+09:00",
       "publisher_host": "www.mt.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-16",
-      "title": "\"SK텔레콤, 앤스로픽 상장 후 과도한 주가 하락…목표가↑\"",
-      "publisher": "파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zeUpCSXFqRDM4dW0yRHAzRGVoNnVuNDkyMEdrN2hCdks5RFJrbjF0LWRtUEVjUXdCNTl6Zkl5cVh3eDlYR3dESVE4T2pyYmFGT00zaF94SkdlQQ?oc=5",
-      "published_at": "2026-12-16T08:42:03+09:00",
-      "publisher_host": "www.fnnews.com"
     },
     {
       "topic": 4,
@@ -246,6 +246,15 @@
     {
       "topic": 5,
       "date": "2026-12-16",
+      "title": "충북교육청, 충북교육청노동조합과 노사협의회 협약 체결",
+      "publisher": "충청매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01SzJxdjFZejdfcjBlcWVJR3pRLVZ2ZHRXVGFjMHJqbnRzSGNyWjFIajA3Ull1cVViSS1mbGlvU0JjMllUcFNKcHpvRXNseWNINDA3aU9qSXR4Mi1zVHlYOU1qYkVjb3FDREE?oc=5",
+      "published_at": "2026-12-16T18:40:08+09:00",
+      "publisher_host": "www.ccdn.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-16",
       "title": "[포토] 한전KPS노조, 사장 ‘직무 정지’ 촉구",
       "publisher": "참여와혁신",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMVRHZ3BkUWxIWlZXQXNmcklWVFRHWlFWb2lJTEhIZVVfYV9LZW5MUnEzQ0pFVlJyelpoRUFFQkEwTm9jRGp1cV9uZVdUS05NM1lWVzE0b282cFZYOF85R1ZwVUNtaGJlS09ady13?oc=5",
@@ -273,20 +282,11 @@
     {
       "topic": 5,
       "date": "2026-12-16",
-      "title": "금강고속노동조합 성금 기탁",
-      "publisher": "강원도민일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HVDdDbkhFc09tWmZtSDVNM3h4aFRYU0dTYjItcUVEUFZPV20zUVJsSW5rQmYtS0lrd0xtV3VKT1Jhd0dzWU5rV3Z6em9jXzRzOVN6cmxFaHZrWGx2WlJ5RHZfNEwya0RB?oc=5",
-      "published_at": "2026-12-16T17:48:08+09:00",
-      "publisher_host": "www.kado.net"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-16",
-      "title": "논산시의회, 3개 노동조합과 ‘갑질·부패 근절’ 협약",
-      "publisher": "놀뫼신문",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hX2k1elVfWWNpZjBnSTVfcGdtSTN3bm91bmxwOWFqRnlPQTZxcVF4NEZlNVpHWkI2UUQyWTNyaF9rT3hxcVk0Q01UU2wxTkFoN3VzSG5yRFlKOE5SVnc?oc=5",
-      "published_at": "2026-12-16T17:16:02+09:00",
-      "publisher_host": "nmn.ff.or.kr"
+      "title": "논산시의회, 3개 노동조합과 ‘갑질·부패 근절’ 업무협약 체결",
+      "publisher": "대한투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PeFBoMnJRSmdZaDdYOVhMSGlJUTFsNVJlT18yR0hzQU1kVUJmX3pjUF9ERnhjcUoybnFrQkZIZGVPcWdiazVadTRuODZJdjQzaHB5QjRzRC0tRGl3azU2WGxjc3NmQ05WbHc?oc=5",
+      "published_at": "2026-12-16T17:56:44+09:00",
+      "publisher_host": "www.dhtoday.com"
     },
     {
       "topic": 6,
@@ -296,6 +296,15 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VLVBySDhYcnJVdTJDQWNQQlB5Z1B6djF1RUxFaUhDTWE3cGxTZDFlanMtSUhZSThxM01sRFpDMTBRU3cxUWJuc2hQUV82Q3dzSmVRaWpnQ3FObzlYY1dmQWtrNmFfNEw5ZHlpRmlmdkVHUQ?oc=5",
       "published_at": "2026-12-16T22:39:36+09:00",
       "publisher_host": "www.webeconomy.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-16",
+      "title": "나주시의회, 직장 내 괴롭힘 보호 사각지대 해소 위한 '근로기준법' 개정 촉구",
+      "publisher": "타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TQ0lFVG5kMXBWNXZyOVh2UzVobWJZcUtzUGVsRnFRMFhza2g4SUMydFNWTk1mVUNmc0lVRWl6bG9STk9tM21TdVhyU3lBYjFWTGJ0VA?oc=5",
+      "published_at": "2026-12-16T18:32:01+09:00",
+      "publisher_host": "www.timenews.co.kr"
     },
     {
       "topic": 6,
@@ -314,6 +323,15 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wVUFBTnN0aWgtN3dCUkg2M3M3T3pScUk3MWNNSjkzUk00bjZtQ1hKS2JCdDBCU3hfVUFEWUZfT2U0bWRtUjJMUUpzNjM3OFJyRGxQMGd0aXNUSnB0QjRodFY4bDAxdXE4b3Nr?oc=5",
       "published_at": "2026-12-16T10:44:00+09:00",
       "publisher_host": "www.addnewsin.com"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-16",
+      "title": "“최저임금도 못 받아” 근로기준법 확대 요구하는 청년들",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeUwxZGtEWkJRVG43N1JQZTRPSVBwOGJIT01KbVBPUDZzWHBwYVBfOEJ4cmt3S3I2VFRpaUZNSWE0ODljenYxR3N4NGZmUlUzODcyNDRSZjRNb1IzQmJrUklCT2ZveGRqSHZnaFhGLXE?oc=5",
+      "published_at": "2026-12-16T06:30:03+09:00",
+      "publisher_host": "www.labortoday.co.kr"
     },
     {
       "topic": 6,
@@ -343,22 +361,49 @@
       "publisher_host": "www.everynews.co.kr"
     },
     {
-      "topic": 6,
-      "date": "2026-12-15",
-      "title": "[포토] ‘일하는 청년에게 근로기준법을!’",
-      "publisher": "일요시사",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhRXpDNGc4Z2ZTOWhQeTVUWW1MX3k0cWtzSGwweDZNbERySXV2OXVSdHBHX2tmRHkycW9uR0tYZDNBMGFoZFhNY3g0S0JCRGhhVGdrbFBOZ2N2WVVkTlhNUXVNNWs?oc=5",
-      "published_at": "2026-12-15T11:11:54+09:00",
-      "publisher_host": "www.ilyosisa.co.kr"
+      "topic": 7,
+      "date": "2026-12-17",
+      "title": "ILO, 네팔 이주노동자 사회보호 강화 촉구",
+      "publisher": "IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2Etd1JMU0UzdG5ycVVGcFJZbmNCNUM2eFFQRVZIYWt1R0gtRmlEVFhCTWhDN01FSXRZaW51Z29ibUNidXViOTB1TlQ3Uldxa29lanE0c2ZhWmNkaDlyeEV2LUNXSlNZLU40VE1GRHpLQ0FINWE0Q0RPVEdWS3FYYUxPMHRDeVdnSTZ6VHQwUzFMTVFsTGdRVE45RmY?oc=5",
+      "published_at": "2026-12-17T06:31:32+09:00",
+      "publisher_host": "www.indexbox.io"
     },
     {
-      "topic": 6,
-      "date": "2026-12-14",
-      "title": "“최저임금도 못 받아” 근로기준법 확대 요구하는 청년들",
-      "publisher": "매일노동뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeUwxZGtEWkJRVG43N1JQZTRPSVBwOGJIT01KbVBPUDZzWHBwYVBfOEJ4cmt3S3I2VFRpaUZNSWE0ODljenYxR3N4NGZmUlUzODcyNDRSZjRNb1IzQmJrUklCT2ZveGRqSHZnaFhGLXE?oc=5",
-      "published_at": "2026-12-14T17:00:00+09:00",
-      "publisher_host": "www.labortoday.co.kr"
+      "topic": 7,
+      "date": "2026-12-17",
+      "title": "ILO calls for action to make social protection a reality for Nepali migrant workers",
+      "publisher": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzBHZ0pKVTlpZk9KdWtmZmNjeXpsVVRCUVRFSmxnbmd6TWZMeG5fXzc4b1VsckJTX3EyMkhyd2hRNFVvRkxnWTMzV1B5Z1g1NW9OM2VqbmRUeFpHZE83Z043SjZLOTBZc01FazduMHRubVFodDBsQkxEalRoNkFYZEk2dmIxUjBJVEs1SVNOdjQ0ekFHZ2xhQXJUeVhvTmVqNnV5SGpXNA?oc=5",
+      "published_at": "2026-12-17T01:43:15+09:00",
+      "publisher_host": "www.ilo.org"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-16",
+      "title": "Indonesia’s Ministry of Manpower and ILO call for disability inclusion beyond recruitment",
+      "publisher": "International Labour Organization",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUZnSDA1Z3NZeUdJM2JTa2tpRzVRU25DN2l4clpvZC1zVmNjdkg2VGRFNXV3YjIzcHRrMnVsMGdqRG5ucjZMLTFqZl9idXJ5QzloUm9xamFkUU1Ec3VZX28ydldIa0hFNTRwa1VTUWM1d2l1UVFmU3BCY1ZkeFVGODNRTTJGMEh0bzd4bE5FZ09IMXhhWnA2aWpMZ3ZHT05aSzBudmtFTk4zSGFDQTk0S3hn?oc=5",
+      "published_at": "2026-12-16T23:24:35+09:00",
+      "publisher_host": "www.ilo.org"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-16",
+      "title": "베트남의 노동 생산성은 두 배 이상 증가하며 지속 가능하고 포용적인 성장을 향해 나아가고 있습니다.",
+      "publisher": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHZSejFjQkViTU56YmgxODg0WUpzMm9zUXZtTGxZUVpDWDRzTDNxOEJLREY1X1VKT1RsUTlPMWRMNFl6dDRHUThOSG1XS3NaSlRpWWJTNzZZaElUbEJGazd3ZkZ2NGtncFhiQVJtMGZmVXpEb2JBNWVnNmh1Y3JiYTRyME1nYXBIamdERjlkcU9zUUV5YnpzVDc4WnBWZURJWUI2TzR5SHNRbHNPMFhLZ0RKazFMRFNS?oc=5",
+      "published_at": "2026-12-16T22:05:40+09:00",
+      "publisher_host": "www.vietnam.vn"
+    },
+    {
+      "topic": 7,
+      "date": "2026-12-16",
+      "title": "Trade union access rules are changing",
+      "publisher": "HR Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa1BMUUFvSlBnZk9Damhld0t1WWs5ZTZVa05lS05OYkpmOS1FdzI1M1BYamdLa3Fla1pQTm12b2pOTGRjcTRSMUxTdDV6UnRBSk5ZNEJKOU1FY0lFeDlTWk1YVk1ubFZlRVZTQjRsQWVWdmoxZVVpMnNONEdxdXBSNnBYS1F6ZE1WNGNF?oc=5",
+      "published_at": "2026-12-16T18:07:17+09:00",
+      "publisher_host": "www.hrmagazine.co.uk"
     },
     {
       "topic": 7,
@@ -386,51 +431,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84OHZqeHBVZnFiQ0otR2xySzBEZ0JOSFJJQTFGZldONW5SUW1YS3BRV3ZJcXpTMHNSYU1XcDc5bWRCX1M5cUo1MTFBQk5jNDJGRDdxSy1wNmkwWFBKb1ZMekJ5d1VfQWdNOTNQWkt1ZUNxZw?oc=5",
       "published_at": "2026-12-15T19:29:55+09:00",
       "publisher_host": "unric.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-15",
-      "title": "Morocco prepares for new ILO reporting system ahead of 2027 labour standards reviews",
-      "publisher": "HESPRESS English - Morocco News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMnUzMFA1djJtU1BSeWZ3aUYxVjRONjFfQTZ6V1hQT3RLZ1NFUzUyajdybnJzQVVkMi04QVljbkxwNWVGSnYtSVAxTWE2bW9nRTV1LVQxRkFsc1hjbWtyRURHQzRUTGVBMGZRRmhuSWpTQU9NMlE2cF81VFExczdyQ2xZQkhUSHhsckhZODR2b2cwSVlWUHNGNmRtR2ZxU0lPTHU0SV9fd3lEOXBjS1RCSktYNnZjYjhmZjhsTg?oc=5",
-      "published_at": "2026-12-15T02:53:45+09:00",
-      "publisher_host": "en.hespress.com"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "ILO advances digital wages for decent work in Ethiopia’s horticulture sector",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjF2N1FuS01NQ2pfLTRMOEhHSWNRNDV1TTE0eENNQUVrcVNCQlozdlJxZmxJVEZELVVIR0ZXTDg3aDRZMng2eVk5aFZWWTZyZVRKdWJFLTc0QmY0emZ2d2NXSjV6MzBqQ3MzUHgzTUEwQmdiODByYlBnYVdjUzU0bUlHc2pHRjNOZ3pBblo3ckVmYnRxem1jN3l5eHZ6TzA4dU8yY0tVWGdONTlraFBCZw?oc=5",
-      "published_at": "2026-12-14T21:43:25+09:00",
-      "publisher_host": "www.ilo.org"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "ILO advances digital wages for decent work in Ethiopia’s horticulture sector",
-      "publisher": "EIN News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmR6Z3dJMjZhOEkwbi1TRmQ1aTNIWUo1LVdlR1p0OXZ2MS1vMDVFRFhlZEVrUlJJWnBlVlFPTlE4UnFtbVZubHdrVjNWSTQ3VllxT1kwTjlJYmxfTlVUQl9iTV9CM09RNTE2R2tTaHExTWg5T212MWpUTjd3aWdWMWluRkxiZzJOa094RExTU2Z2LWlONGNiejdIcUxXdmN5T1lhM1hyQnFNV0RtS2dLTV9hNFhiV3FMRmc?oc=5",
-      "published_at": "2026-12-14T19:54:00+09:00",
-      "publisher_host": "www.einnews.com"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "ILO 보고서, 농업 노동자의 만성적 소득 격차 지적 - 뉴스 및 통계",
-      "publisher": "IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2p0cjc5bUdHN1JQb3dwV3BhRE53S29CbWMzN3Y2MzhJTlBqSXBMU0V4clB2S181bFdXTHFxRUZUc3ZDZ2ItZDgyN21QZlpBeHJidmxyd1Aydkc4TmpMVi0yaE8tRERFQ0cxSWx5Q0xDY2FaakYwNEN1MWdQVDloalBMY0NhNzh1bUxOa1FmYkNXQTlXdHJnXzdVbmRaWHN2NlNn?oc=5",
-      "published_at": "2026-12-14T19:30:19+09:00",
-      "publisher_host": "www.indexbox.io"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-14",
-      "title": "Agricultural workers face significant gaps in labour income and working conditions, new ILO study finds",
-      "publisher": "International Labour Organization",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzUxRzhQdFgwUTdWNzVNNHNYbndFdnE5bzRXOUxhRzU4R0NnN0t0SllCV2RTLUJhTVdYOUMtZnYtMDZIYkk1YjJMOGNCaFQyRk9kTG1Xb20xTmhFVFpMSnlwNF9YTGlqeGd4RFFKelVjQzdxSzZxam5zVHJobVc5VlBCMGJrUnJMNGthV1NDNW5uSTZ1VWdmV1YybTJzd3RDb3RsZA?oc=5",
-      "published_at": "2026-12-14T18:53:43+09:00",
-      "publisher_host": "www.ilo.org"
     }
   ]
 }
