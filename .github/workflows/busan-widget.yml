@@ -112,7 +112,18 @@ jobs:
                 preflight.append({'file':n,'status':'missing'})
               print(json.dumps({'preflight_audit':preflight},ensure_ascii=False))
               conflicts=[p for p in preflight if p['status'] not in ('current','allowed','missing')]
-              assert not conflicts,'existing_unowned_file_conflicts:'+json.dumps(conflicts,ensure_ascii=False)
+              one_time_replace={'busan-assistant/notification-api.php':'5f4d85b6bb15568ba011e5c7ccf25774d119c20295e1b17ab9944336b0d67357','busan-assistant/notification-client.js':'c520dd16230f2aa3974ebc854fd775898609bdec169d0218258f3ca300c35303'}
+              for p in conflicts:
+               n=p['file']
+               assert p['status']=='conflict' and p.get('sha256')==one_time_replace.get(n) and not p.get('truncated'),'unexpected_conflict:'+json.dumps(p,ensure_ascii=False)
+               with s.open(ROOT+'/'+n,'rb') as f:old=f.read(200000)
+               assert hashlib.sha256(old).hexdigest()==p['sha256'],'server_file_changed_since_audit'
+               backup_name='backup-'+n.rsplit('/',1)[-1]+'.'+time.strftime('%Y%m%dT%H%M%SZ',time.gmtime())+'.'+p['sha256'][:8]
+               backup_path=private+'/'+backup_name
+               with s.open(backup_path,'wx') as f:f.write(old)
+               s.chmod(backup_path,0o600)
+               with s.open(backup_path,'rb') as f:assert hashlib.sha256(f.read(200000)).hexdigest()==p['sha256'],'backup_verify_failed:'+n
+               print(json.dumps({'backup_created':backup_name,'backup_sha256':p['sha256']},ensure_ascii=False))
               queue=private+'/comment-queue'
               try:s.mkdir(queue,0o700)
               except OSError:assert stat.S_ISDIR(s.lstat(queue).st_mode) and s.normalize(queue)==queue
