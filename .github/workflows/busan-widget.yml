@@ -96,23 +96,23 @@ jobs:
               expected={'busan-assistant/persona.php','busan-assistant/widget-api.php','busan-assistant/widget.js','busan-assistant/widget.css','busan-assistant/comment-worker.php','busan-assistant/ai-runtime.php','busan-assistant/ai-settings.php','extend/busan-on.extend.php','busan-assistant/notification-lib.php','busan-assistant/notification-api.php','busan-assistant/notification-client.js','sw.js'}
               assert set(files)==expected
               # Preflight every destination before activating any extension.
+              allowed_hashes={'busan-assistant/persona.php': '63c0dbf01fcb00cccfc39da3989297c8a3ae7b3a083ef8c3e0e419da30c3afb0', 'busan-assistant/widget-api.php': '02ac2cdb6e2e28012317aa83a669db02141e7e9d84ac9bf97a263f938447175d', 'busan-assistant/widget.js': '7a11cf6fd2827172df2d63cfac5b9f8163530f12f0b4864a1426aa6d8b0e870f', 'busan-assistant/widget.css': '4be3d465d561cf7a5839cd8a0dd8b61c7f623c0649e4c50e2dc055bc4d7ae38e', 'busan-assistant/comment-worker.php': '55ec8fe717970e6b43b4433c2dc13e1422173cfbebcb61f67ded4922be10ca94', 'extend/busan-on.extend.php': 'c5ca93e950d1a9212c9571cf8f75411d6b61aeee1dc8edb3b0c5039674f556a1', 'busan-assistant/ai-runtime.php': 'ac2d565f57200068a8672e6f9c8190662b69ed10eb2aa5417027fd0e5ad1e19b', 'busan-assistant/ai-settings.php': 'eceb21818fe84204daa815ead5a95f5ba248cec017e23a0ad967df599977cc66', 'sw.js': 'f2b9e0271b5039b8b4113d5a2fefeb71bd9743720fcb52cbb5b27f34e349498f', 'busan-assistant/notification-lib.php': 'df3b77f94bc54523bb09575c9bf3692c5827d71c5315121cd4123dd787bed2c0', 'busan-assistant/notification-api.php': '71a3af0fc495106d71ea8cb23598e93200f1cc1877a7966b32a37e8577c7225a', 'busan-assistant/notification-client.js': '0ba2ea832a59c103b143c5da14f10adebd75eb3e1fc9169cf8069354d929535e'}
+              preflight=[]
               for n,data in files.items():
                target=ROOT+'/'+n
                try:
-                assert stat.S_ISREG(s.lstat(target).st_mode) and s.normalize(target)==target
+                st=s.lstat(target)
+                if not stat.S_ISREG(st.st_mode) or s.normalize(target)!=target:
+                 preflight.append({'file':n,'status':'not_regular_or_path_mismatch','size':st.st_size});continue
                 with s.open(target,'rb') as f:old=f.read(200000)
-                if n=='extend/busan-on.extend.php' and hashlib.sha256(old).hexdigest()=='c5ca93e950d1a9212c9571cf8f75411d6b61aeee1dc8edb3b0c5039674f556a1':
-                 assert s.lstat(target).st_size==len(old),'backup_source_truncated'
-                 backup_name='backup-busan-on.extend.php.'+time.strftime('%Y%m%dT%H%M%SZ',time.gmtime())+'.c5ca93e9'
-                 backup_path=private+'/'+backup_name
-                 try:
-                  with s.open(backup_path,'wx') as f:f.write(old)
-                  s.chmod(backup_path,0o600)
-                 except OSError:pass
-                 with s.open(backup_path,'rb') as f:assert hashlib.sha256(f.read(200000)).hexdigest()=='c5ca93e950d1a9212c9571cf8f75411d6b61aeee1dc8edb3b0c5039674f556a1','backup_verify_failed'
-                 print(json.dumps({'backup_created':backup_name,'backup_sha256':'c5ca93e950d1a9212c9571cf8f75411d6b61aeee1dc8edb3b0c5039674f556a1'},ensure_ascii=False))
-                assert old==data or hashlib.sha256(old).hexdigest()=={'busan-assistant/persona.php': '63c0dbf01fcb00cccfc39da3989297c8a3ae7b3a083ef8c3e0e419da30c3afb0', 'busan-assistant/widget-api.php': '02ac2cdb6e2e28012317aa83a669db02141e7e9d84ac9bf97a263f938447175d', 'busan-assistant/widget.js': '7a11cf6fd2827172df2d63cfac5b9f8163530f12f0b4864a1426aa6d8b0e870f', 'busan-assistant/widget.css': '4be3d465d561cf7a5839cd8a0dd8b61c7f623c0649e4c50e2dc055bc4d7ae38e', 'busan-assistant/comment-worker.php': '55ec8fe717970e6b43b4433c2dc13e1422173cfbebcb61f67ded4922be10ca94', 'extend/busan-on.extend.php': 'c5ca93e950d1a9212c9571cf8f75411d6b61aeee1dc8edb3b0c5039674f556a1', 'busan-assistant/ai-runtime.php': 'ac2d565f57200068a8672e6f9c8190662b69ed10eb2aa5417027fd0e5ad1e19b', 'busan-assistant/ai-settings.php': 'eceb21818fe84204daa815ead5a95f5ba248cec017e23a0ad967df599977cc66', 'sw.js': 'f2b9e0271b5039b8b4113d5a2fefeb71bd9743720fcb52cbb5b27f34e349498f', 'busan-assistant/notification-lib.php': 'df3b77f94bc54523bb09575c9bf3692c5827d71c5315121cd4123dd787bed2c0', 'busan-assistant/notification-api.php': '71a3af0fc495106d71ea8cb23598e93200f1cc1877a7966b32a37e8577c7225a', 'busan-assistant/notification-client.js': '0ba2ea832a59c103b143c5da14f10adebd75eb3e1fc9169cf8069354d929535e'}.get(n), 'existing_unowned_file_conflict:'+n+':'+hashlib.sha256(old).hexdigest()
-               except FileNotFoundError:pass
+                h=hashlib.sha256(old).hexdigest()
+                status='current' if old==data else ('allowed' if h==allowed_hashes.get(n) else 'conflict')
+                preflight.append({'file':n,'status':status,'sha256':h,'size':st.st_size,'truncated':st.st_size!=len(old)})
+               except FileNotFoundError:
+                preflight.append({'file':n,'status':'missing'})
+              print(json.dumps({'preflight_audit':preflight},ensure_ascii=False))
+              conflicts=[p for p in preflight if p['status'] not in ('current','allowed','missing')]
+              assert not conflicts,'existing_unowned_file_conflicts:'+json.dumps(conflicts,ensure_ascii=False)
               queue=private+'/comment-queue'
               try:s.mkdir(queue,0o700)
               except OSError:assert stat.S_ISDIR(s.lstat(queue).st_mode) and s.normalize(queue)==queue
