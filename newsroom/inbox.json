@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-19",
+      "title": "데이터센터 떼는 SK브로드밴드···유선·미디어로 매출 5조 도전",
+      "publisher": "시사저널e",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ReFE0NnZDVVBlWEItQ2dERGlSbUVsZHFGVWlaNXJqZS1SYWZTc0hwUWg4ZkJuUWhXOHRRWmFTa3h2RWZiTkFrZndrTmIwNDh5bFFlVGM1dVhOaGhFalhhcWI0bEJTZnJUWjhYZ0VBZVBLd9IBdkFVX3lxTE5JTmdsSnE2dUdLZ1dMSFZ2aGVOaGlHLTNtcmlTYXRmN21MdFk0b0hNYmR4aFV3dUp1TklfM3NOeC1uUnQ2WmM2Tk1sMlZlaElZQVdXeF9rUTByaTlHc2ZPRjZMbUtrV3AtUmY0QVZyMmY5bUhYSFE?oc=5",
+      "published_at": "2026-12-19T09:00:00+09:00",
+      "publisher_host": "www.sisajournal-e.com"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-18",
       "title": "광진소방서, SK브로드밴드 현장작업자 대상 소방안전교육",
       "publisher": "FPN-소방방재신문",
@@ -62,15 +71,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yWDdSdzkwSlZmcVVjSFIxaTJvWko4ZUQxWnAycDdnRXhFOVBzcHhkZU1OenMwdFpTUy1DbzBGQTFOd2poUTBScXlReTQtOXNQUmhlaw?oc=5",
       "published_at": "2026-12-16T20:26:07+09:00",
       "publisher_host": "m.segye.com"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-16",
-      "title": "SK브로드밴드, 데이터센터·해저케이블 사업 분리…정부 조건부 허가",
-      "publisher": "솔루션뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9meHk5azdWT3JFYzVWZ01TVmxiLVFOSjJXRnA2U1lFdnhJVzFwelZJU1RLcGlsQTZudENjUm54RDJsUDRoREQ1V0FDTWxjdzV4dHJfaFNZTU8ycHNyaWkxenNham5uMlViZURv?oc=5",
-      "published_at": "2026-12-16T20:19:01+09:00",
-      "publisher_host": "www.solnews.co.kr"
     },
     {
       "topic": 3,
