@@ -48,6 +48,9 @@ jobs:
                   with paramiko.SFTPClient.from_transport(t) as s:
                       s.get_channel().settimeout(25)
                       root=ROOT+'/busan-assistant'
+                      try:s.lstat(root)
+                      except FileNotFoundError:
+                          s.mkdir(root);s.chmod(root,0o755);print('module_directory_created')
                       if s.normalize(root)!=root or not stat.S_ISDIR(s.lstat(root).st_mode):raise RuntimeError('unexpected_module_path')
                       try:
                           with s.open(probe,'wx') as f:f.write(source.encode())
