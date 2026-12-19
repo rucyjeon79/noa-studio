@@ -26,11 +26,41 @@ if(is_file($credentialPath)) {
     $credential=json_decode(file_get_contents($credentialPath),true);
     if(($credential['id']??'')!==$id||!is_string($credential['password']??null)||!is_string($credential['agent_token']??null)) account_stop('credential_invalid');
 } else {
-    if(!empty($existing['mb_id'])) account_stop('owned_account_credential_missing');
     $credential=['id'=>$id,'password'=>bin2hex(random_bytes(32)),'agent_token'=>bin2hex(random_bytes(32)),'scope'=>'status-only'];
-    $oldMask=umask(0077);$f=fopen($credentialPath,'x');
-    if(!$f) account_stop('credential_create_failed');
-    fwrite($f,json_encode($credential));fclose($f);chmod($credentialPath,0600);umask($oldMask);
+    if(!empty($existing['mb_id'])) {
+        if(($existing['mb_name']??'')!==$name||($existing['mb_nick']??'')!==$name||(int)($existing['mb_level']??0)!==10||!empty($existing['mb_leave_date'])||!empty($existing['mb_intercept_date'])) account_stop('account_state_unverified');
+        $tempPath=$private.'/activity-account.json.rotate-tmp';
+        $recovered=false;
+        if(is_file($tempPath)) {
+            if(is_link($tempPath)||(fileperms($tempPath)&0777)!==0600) account_stop('credential_temp_mode_mismatch');
+            $tempCredential=json_decode((string)file_get_contents($tempPath),true);
+            if(!is_array($tempCredential)||($tempCredential['id']??'')!==$id||!is_string($tempCredential['password']??null)||!is_string($tempCredential['agent_token']??null)||($tempCredential['scope']??'')!=='status-only') account_stop('credential_temp_invalid');
+            if(check_password($tempCredential['password'],$existing['mb_password'])) {
+                if(!rename($tempPath,$credentialPath)) account_stop('credential_recovery_commit_failed');
+                chmod($credentialPath,0600);$credential=$tempCredential;$recovered=true;
+            } else {
+                if(!unlink($tempPath)) account_stop('stale_credential_temp_remove_failed');
+            }
+        }
+        if(!$recovered) {
+            $passwordHash=get_encrypt_string($credential['password']);
+            if(!is_string($passwordHash)||$passwordHash===''||!check_password($credential['password'],$passwordHash)) account_stop('password_hash_unverified');
+            $oldMask=umask(0077);$f=fopen($tempPath,'x');
+            if(!$f) {umask($oldMask);account_stop('credential_temp_create_failed');}
+            $payload=json_encode($credential);$written=fwrite($f,$payload);$closed=fclose($f);umask($oldMask);
+            if($written!==strlen($payload)||!$closed||!chmod($tempPath,0600)) {unlink($tempPath);account_stop('credential_temp_write_failed');}
+            $escapedHash=sql_real_escape_string($passwordHash);$escapedId=sql_real_escape_string($id);$escapedMarker=sql_real_escape_string($marker);
+            if(!sql_query("UPDATE {$g5['member_table']} SET mb_password='$escapedHash' WHERE mb_id='$escapedId' AND mb_memo='$escapedMarker'",false)) {unlink($tempPath);account_stop('native_member_password_update_failed');}
+            $rotatedCheck=get_member($id);
+            if(empty($rotatedCheck['mb_id'])||($rotatedCheck['mb_memo']??'')!==$marker||!check_password($credential['password'],$rotatedCheck['mb_password'])) account_stop('db_update_unverified_temp_retained');
+            if(!rename($tempPath,$credentialPath)) account_stop('credential_commit_failed_temp_retained');
+            chmod($credentialPath,0600);
+        }
+    } else {
+        $oldMask=umask(0077);$f=fopen($credentialPath,'x');
+        if(!$f) account_stop('credential_create_failed');
+        fwrite($f,json_encode($credential));fclose($f);chmod($credentialPath,0600);umask($oldMask);
+    }
 }
 $ownerBefore=$config['cf_admin'];
 $created=false;
