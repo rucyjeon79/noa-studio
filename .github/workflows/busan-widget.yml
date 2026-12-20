@@ -1,11 +1,8 @@
 name: Busan ON floating guide and supplementary comments
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/busan-widget.yml']
   workflow_dispatch:
   schedule:
-    - cron: '33 3,7,11,15,19,23 * * *' # KST 12/16/20/00/04/08:33, every 4 hours
+    - cron: '0 10,22 * * *' # KST 07:00 and 19:00 theme changes
 permissions: {contents: read}
 concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
 jobs:
@@ -154,11 +151,13 @@ jobs:
                with s.open(target,'rb') as f:assert f.read(200000)==data
               print('verified six widget and event-hook files; private queue enabled')
           # Never log credentials, post bodies, or member records.
-          for _ in range(5):
-           req=urllib.request.Request('https://skhnslu-busan.com/busan-assistant/comment-worker.php',data=b'',headers={'X-Busan-Agent-Token':identity['agent_token']})
-           with urllib.request.urlopen(req,timeout=35) as r:result=json.loads(r.read(8192))
-           print(json.dumps(result,ensure_ascii=False))
-           if not result.get('processed'):break
+          # GAS busanTick owns the comment queue; scheduled workflow only dispatches push.
+          if mode=='workflow_dispatch':
+           for _ in range(5):
+            req=urllib.request.Request('https://skhnslu-busan.com/busan-assistant/comment-worker.php',data=b'',headers={'X-Busan-Agent-Token':identity['agent_token']})
+            with urllib.request.urlopen(req,timeout=35) as r:result=json.loads(r.read(8192))
+            print(json.dumps(result,ensure_ascii=False))
+            if not result.get('processed'):break
           if mode in ('push','workflow_dispatch'):
            with urllib.request.urlopen('https://skhnslu-busan.com/',timeout=25) as r:page=r.read(2000000).decode('utf-8')
            assert '/busan-assistant/widget.js?v=20261027-37' in page,'hook_missing'
