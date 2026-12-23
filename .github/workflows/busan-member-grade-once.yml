@@ -1,4 +1,4 @@
-name: Busan member grade source preflight
+name: Busan member grade verified release
 on:
   push:
     branches: [main]
@@ -6,76 +6,21 @@ on:
 permissions: {contents: read}
 concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
 jobs:
-  audit:
+  release:
+    if: github.repository == 'rucyjeon79/noa-studio' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     environment: busan-readonly
-    timeout-minutes: 5
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v4
         with: {persist-credentials: false}
+      - uses: shivammathur/setup-php@v2
+        with: {php-version: '8.2'}
       - run: python3 -m pip install -q paramiko==3.5.1
-      - name: Read approved member rendering source only
+      - name: Preimage checks, PHP regression, private backup, atomic deployment and live smoke
         env:
           BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
           BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
           BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
           BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
-        run: |
-          cd scripts
-          python3 - <<'PY'
-          import os,socket,hmac,stat,hashlib,re,json
-          import paramiko
-          from busan_readonly_check import configuration,fingerprint,PORT,ROOT
-          host,user,password,pin=configuration(os.environ)
-          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
-            t.get_security_options().key_types=('ssh-ed25519',)
-            t.start_client(timeout=20)
-            assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
-            t.auth_password(user,password,fallback=False)
-            try:
-              with t.open_session(timeout=12) as ch:
-                ch.settimeout(15)
-                ch.exec_command("test -f /hosting/rucyjeon79/html/common.php && printf BUSAN_SHELL_ROOT_OK")
-                out=ch.makefile('rb').read(100)
-                print('SHELL_ROOT_VERIFIED',out==b'BUSAN_SHELL_ROOT_OK',flush=True)
-            except Exception as exc:print('SHELL_UNAVAILABLE',type(exc).__name__,flush=True)
-            with paramiko.SFTPClient.from_transport(t) as s:
-              s.get_channel().settimeout(20)
-              roots=[ROOT,s.normalize('.'),'/html','/']
-              for root in dict.fromkeys(roots):
-                try:
-                  markers=[stat.S_ISREG(s.lstat(root.rstrip('/')+'/'+p).st_mode) for p in ('common.php','adm/member_form.php','lib/common.lib.php')]
-                  print('ROOT_MARKERS',root,markers,flush=True)
-                except OSError as e:print('ROOT_MARKERS',root,'errno',e.errno,flush=True)
-              assert s.normalize(ROOT)==ROOT and stat.S_ISDIR(s.lstat(ROOT).st_mode)
-              def read(p):
-                p=ROOT+'/'+p
-                a=s.lstat(p)
-                assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<1500000
-                with s.open(p,'rb') as f:return f.read()
-              print('ROOT_VERIFIED',flush=True)
-              paths=['adm/admin.menu200.php','adm/admin.head.php','extend/uxc_function.extend.php','extend/uxc_comment.extend.php','bbs/view_comment.php','lib/common.lib.php','theme/UXC_Flarumix/head.php']
-              for base in ['theme/UXC_Flarumix/skin/board','theme/UXC_Flarumix/mobile/skin/board','skin/board']:
-                try:
-                  for a in s.listdir_attr(ROOT+'/'+base):
-                    if not stat.S_ISDIR(a.st_mode):continue
-                    for n in ('list.skin.php','view.skin.php','view_comment.skin.php'):
-                      paths.append(base+'/'+a.filename+'/'+n)
-                except FileNotFoundError:pass
-              for p in paths:
-                try:b=read(p)
-                except FileNotFoundError:continue
-                x=b.decode('utf-8')
-                lines=x.splitlines()
-                print('FILE',p,hashlib.sha256(b).hexdigest())
-                if p=='adm/admin.menu200.php':print(x);continue
-                pat=r'member_sideview_items|add_replace|anonymous|anon_|익명|profile_img|profile_image|get_member_profile_img|member_icon|badge|level_icon|get_sideview|\[["\x27]name["\x27]\]|\[["\x27]wr_name["\x27]\]|\[["\x27]mb_level["\x27]\]|admin_menu'
-                hits=set()
-                for i,line in enumerate(lines):
-                  if re.search(pat,line,re.I) and not re.search(r'password|token|secret|email',line,re.I):
-                    hits.update(range(max(0,i-1),min(len(lines),i+2)))
-                for i in sorted(hits)[:110]:
-                  line=lines[i]
-                  if not re.search(r'password|token|secret|email',line,re.I):print(i+1,line[:350])
-              print('READ_ONLY_OK')
-          PY
+        run: python3 scripts/busan_member_grade_release.py
