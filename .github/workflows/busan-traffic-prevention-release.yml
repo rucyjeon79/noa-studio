@@ -1,0 +1,113 @@
+name: Busan traffic prevention verified release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-traffic-prevention-release.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  release:
+    if: github.repository == 'rucyjeon79/noa-studio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: shivammathur/setup-php@v2
+        with: {php-version: '8.2', extensions: mbstring, mysqli}
+      - name: Verify the durable release package and regressions
+        run: |
+          python3 - <<'PY'
+          import re,zipfile,base64,io,pathlib,hashlib
+          text=pathlib.Path('.github/workflows/busan-widget.yml').read_text()
+          b=base64.b64decode(re.search(r"data=base64.b64decode\('([^']+)'\)",text)[1])
+          z=zipfile.ZipFile(io.BytesIO(b))
+          for p,h in {'busan-assistant/widget.js':'ff21c24f71348e49fef1943eb14ec547a47b8ec54451c830aee5f2fb251f0ab4','extend/busan-on.extend.php':'a6ddaca82cd8def3455402fa84c29127e0ac9b1e548ae9063fee65fdb5c7eafb'}.items():
+              assert hashlib.sha256(z.read(p)).hexdigest()==h
+          z.extractall('/tmp/busan-traffic-widget')
+          PY
+          node --check /tmp/busan-traffic-widget/busan-assistant/widget.js
+          php -l /tmp/busan-traffic-widget/extend/busan-on.extend.php
+          npm install --prefix /tmp/busan-traffic-widget jsdom@26.1.0 --no-audit --no-fund
+          node /tmp/busan-traffic-widget/tests/widget-ui-test.cjs
+          node /tmp/busan-traffic-widget/tests/push-sw-test.cjs
+          node /tmp/busan-traffic-widget/tests/notification-client-test.cjs
+          python3 /tmp/busan-traffic-widget/tests/widget_smoke.py
+      - run: python3 -m pip install -q paramiko==3.5.1
+      - name: Authorised existing SFTP transport, verified private backup and limited atomic replacement
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,socket,hmac,stat,hashlib,json,secrets,urllib.request,urllib.error
+          from pathlib import Path
+          import paramiko
+          from scripts.busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          host,user,password,pin=configuration(os.environ)
+          hashes={'busan-assistant/widget.js':'04eb7efe97dff1b33305b68e0d02a9a0960883650f32e26ff4173fdc3c0170f6','extend/busan-on.extend.php':'362807a53e039820ec64c9c6aedf5b7603439b180cd49efd31579eccefac145b'}
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          def home():
+              try:
+                  with urllib.request.urlopen(urllib.request.Request('https://skhnslu-busan.com/',headers={'User-Agent':'BusanTrafficVerification/1.0'}),timeout=15) as r:
+                      return {'status':r.status,'site':r.url.startswith('https://skhnslu-busan.com/'),'traffic_notice':'guide-page.dothome.co.kr' in r.url,'html_prefix':r.read(350000)}
+              except urllib.error.HTTPError as e:return {'status':e.code,'site':False,'traffic_notice':'guide-page.dothome.co.kr' in e.url,'html_prefix':b''}
+              except Exception as e:return {'status':None,'site':False,'error':type(e).__name__,'html_prefix':b''}
+          baseline=home()
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+              t.get_security_options().key_types=('ssh-ed25519',);t.start_client(timeout=20)
+              assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+              t.auth_password(user,password,fallback=False)
+              with paramiko.SFTPClient.from_transport(t) as s:
+                  s.get_channel().settimeout(25)
+                  assert s.normalize(ROOT)==ROOT
+                  private=os.path.dirname(ROOT)+'/busan-assistant-private'
+                  assert s.normalize(private)==private and stat.S_ISDIR(s.lstat(private).st_mode)
+                  def read(p):
+                      a=s.lstat(p);assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<500000
+                      with s.open(p,'rb') as f:return f.read()
+                  def write(p,b,mode):
+                      with s.open(p,'wx') as f:f.write(b)
+                      s.chmod(p,mode);assert read(p)==b
+                  def atomic(p,b,mode):
+                      tmp=p+'.traffic-'+secrets.token_hex(8)+'.tmp'
+                      try:
+                          write(tmp,b,mode);s.posix_rename(tmp,p);assert read(p)==b
+                      finally:
+                          try:s.remove(tmp)
+                          except FileNotFoundError:pass
+                  candidate={p:(Path('/tmp/busan-traffic-widget')/p).read_bytes() for p in hashes}
+                  originals={};modes={}
+                  for p,n in candidate.items():
+                      d=ROOT+'/'+p;old=read(d)
+                      assert old==n or sha(old)==hashes[p], 'unexpected_live_preimage '+p+' '+sha(old)
+                      originals[p]=old;modes[p]=stat.S_IMODE(s.lstat(d).st_mode)
+                  backup=private+'/traffic-prevention-'+secrets.token_hex(8)
+                  s.mkdir(backup,0o700)
+                  for p,b in originals.items():write(backup+'/'+p.replace('/','__'),b,0o600)
+                  changed=[]
+                  try:
+                      for p,n in candidate.items():
+                          d=ROOT+'/'+p
+                          if originals[p]==n:continue
+                          assert read(d)==originals[p]
+                          changed.append(p);atomic(d,n,modes[p])
+                      for p,n in candidate.items():assert read(ROOT+'/'+p)==n
+                      post=home()
+                      if baseline['site'] and baseline['status']==200 and b'widget.js' in baseline['html_prefix']:
+                          assert post['site'] and post['status']==200 and b'widget.js?v=20261223-traffic1' in post['html_prefix'], 'live_regression'
+                      # Advisory crawl control; no IP ban, no normal URL access block.
+                      robots=ROOT+'/robots.txt'
+                      try:s.lstat(robots);robots_status='existing_preserved'
+                      except FileNotFoundError:
+                          data=b'User-agent: *\nDisallow: /adm/\nDisallow: /bbs/download.php\nDisallow: /bbs/write.php\nDisallow: /bbs/login.php\nCrawl-delay: 10\n'
+                          write(robots,data,0o644);robots_status='created'
+                      print('BUSAN_TRAFFIC_PROTECTION',json.dumps({'source_readback':True,'private_backup':True,'changed':changed,'robots':robots_status,'before_http':{k:v for k,v in baseline.items() if k!='html_prefix'},'after_http':{k:v for k,v in post.items() if k!='html_prefix'},'live_version_verified':b'widget.js?v=20261223-traffic1' in post['html_prefix'],'db_changes':0,'schedule_changes':0}),flush=True)
+                  except Exception:
+                      for p in reversed(changed):
+                          if read(ROOT+'/'+p)==candidate[p]:atomic(ROOT+'/'+p,originals[p],modes[p])
+                      raise
+          PY
