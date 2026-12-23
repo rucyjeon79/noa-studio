@@ -71,7 +71,12 @@ jobs:
                       files=[]
                       for rel in dirs:
                           d=ROOT+('/'+rel if rel else '')
-                          for e in s.listdir_attr(d):
+                          try:
+                              entries=s.listdir_attr(d)
+                          except FileNotFoundError:
+                              print(json.dumps({'missing_directory':rel}));continue
+                          print(json.dumps({'directory':rel,'directories':[e.filename for e in entries if stat.S_ISDIR(e.st_mode) and not e.filename.startswith('.')],'php_files':[e.filename for e in entries if stat.S_ISREG(e.st_mode) and e.filename.endswith('.php') and not re.search(r'config|secret|password|token|install',e.filename,re.I)]}))
+                          for e in entries:
                               if stat.S_ISREG(e.st_mode) and e.filename.endswith('.php') and 0<e.st_size<=750000 and not re.search(r'config|secret|password|token|install',e.filename,re.I):
                                   if rel=='' and e.filename not in ('head.php','head.sub.php','index.php','tail.php','tail.sub.php'):continue
                                   files.append((rel+'/' if rel else '')+e.filename)
