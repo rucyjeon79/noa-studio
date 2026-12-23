@@ -1,0 +1,94 @@
+name: Busan provider weblog traffic evidence
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-provider-weblog-evidence.yml']
+permissions: {contents: read}
+jobs:
+  evidence:
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python -m pip install -q requests beautifulsoup4
+      - name: Read official provider traffic report using existing FTP account, aggregate only
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,re,json,datetime,hashlib,urllib.parse
+          import requests
+          from bs4 import BeautifulSoup
+          from zoneinfo import ZoneInfo
+          from scripts.busan_readonly_check import configuration
+          _,user,password,_=configuration(os.environ)
+          host=user+'.dothome.co.kr'
+          origin='https://'+host
+          def get(url,auth=None):
+              for _ in range(3):
+                  p=urllib.parse.urlsplit(url)
+                  assert p.scheme=='https' and p.hostname==host and p.port in (None,443) and not p.username and not p.password and p.path.startswith('/weblog')
+                  with requests.get(url,auth=auth,allow_redirects=False,timeout=(8,20),stream=True,headers={'User-Agent':'BusanTrafficAudit/1.0'}) as r:
+                      if r.is_redirect:
+                          url=urllib.parse.urljoin(url,r.headers['Location']);continue
+                      raw=bytearray()
+                      for chunk in r.iter_content(16384):
+                          raw.extend(chunk)
+                          if len(raw)>2500000:raise ValueError('report_too_large')
+                      return r.status_code,r.headers.get('WWW-Authenticate',''),url,bytes(raw)
+              raise ValueError('too_many_redirects')
+          def safe(s):
+              s=' '.join(s.split())
+              s=re.sub(r'(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])',lambda m:'IP#'+hashlib.sha256(m.group().encode()).hexdigest()[:10],s)
+              s=re.sub(r'https?://[^\s]+',lambda m:urllib.parse.urlsplit(m.group()).hostname or 'external',s)
+              s=re.sub(r'\?[^\s]+','?[redacted]',s)
+              s=re.sub(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+','[email]',s)
+              return s[:220]
+          try:
+              code,challenge,url,raw=get(origin+'/weblog/')
+              print('WEBLOG_AUTH_CHALLENGE',json.dumps({'status':code,'basic':challenge.lower().startswith('basic')}),flush=True)
+              if code==401 and challenge.lower().startswith('basic'):
+                  code,_,url,raw=get(url,(user,password))
+              if code!=200:
+                  print('WEBLOG_BLOCKED',code);raise SystemExit(0)
+              soup=BeautifulSoup(raw,'html.parser')
+              print('WEBLOG_INDEX',json.dumps({'title':safe(soup.title.get_text()) if soup.title else '', 'tables':len(soup.find_all('table'))}),flush=True)
+              now=datetime.datetime.now(ZoneInfo('Asia/Seoul'));ym=now.strftime('%Y%m')
+              candidates=[]
+              for a in soup.select('a[href]'):
+                  dest=urllib.parse.urljoin(url,a['href']);p=urllib.parse.urlsplit(dest)
+                  if p.scheme=='https' and p.hostname==host and p.path.startswith('/weblog/') and re.search(ym,p.path):
+                      candidates.append(dest)
+              if candidates:
+                  code,_,url,raw=get(candidates[0],(user,password))
+                  if code!=200:print('WEBLOG_MONTH_BLOCKED',code);raise SystemExit(0)
+                  soup=BeautifulSoup(raw,'html.parser')
+              print('WEBLOG_REPORT',json.dumps({'title':safe(soup.title.get_text()) if soup.title else '', 'month_link_found':bool(candidates),'tables':len(soup.find_all('table'))}),flush=True)
+              for tab in soup.find_all('table'):
+                  rows=[]
+                  for tr in tab.find_all('tr',recursive=False)+[tr for body in tab.find_all('tbody',recursive=False) for tr in body.find_all('tr',recursive=False)]:
+                      cells=[safe(c.get_text(' ',strip=True)) for c in tr.find_all(['td','th'],recursive=False)]
+                      if cells:rows.append(cells)
+                  if not rows:continue
+                  header=' '.join(' '.join(row) for row in rows[:3])
+                  if re.search(r'KBytes|Hits|URLs|Sites|Daily|Hourly|Agents|Referrers|Total|전송량|일별|시간별',header,re.I):
+                      print('WEBLOG_TABLE',json.dumps({'heading':header[:300],'rows':rows[:34]},ensure_ascii=False),flush=True)
+          except (requests.RequestException,ValueError,AssertionError) as e:
+              print('WEBLOG_UNAVAILABLE',type(e).__name__)
+          # public HTTP smoke, no authentication and no media download
+          for path in ['/','/busan-assistant/widget.js?v=20261223-traffic1','/robots.txt','/Custom/img/icon-192.png']:
+              try:
+                  with requests.get('https://skhnslu-busan.com'+path,stream=True,allow_redirects=False,timeout=(8,15)) as r:
+                      b=b''
+                      if path=='/' and r.status_code==200:
+                          for chunk in r.iter_content(16384):
+                              b+=chunk
+                              if len(b)>350000:break
+                      print('BUSAN_LIVE_TRAFFIC',json.dumps({'path':path,'status':r.status_code,'cache':r.headers.get('Cache-Control'),'encoding':r.headers.get('Content-Encoding'),'bytes_header':r.headers.get('Content-Length'),'new_widget_version':b'widget.js?v=20261223-traffic1' in b,'redirect_host':urllib.parse.urlsplit(r.headers.get('Location','')).hostname}),flush=True)
+              except requests.RequestException as e:print('BUSAN_LIVE_UNAVAILABLE',path,type(e).__name__)
+          PY
