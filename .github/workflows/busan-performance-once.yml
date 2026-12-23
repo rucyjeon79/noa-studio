@@ -17,7 +17,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with: {php-version: '8.2'}
       - run: python3 -m pip install --quiet paramiko==3.5.1
-      - name: Measure, lint, backup, apply and verify exact live script anchors
+      - name: Read-only SFTP login-root diagnosis
         env:
           BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
           BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
@@ -26,38 +26,9 @@ jobs:
         run: |
           cd scripts
           python3 - <<'PY'
-          import os, re, stat, socket, hmac, hashlib, json, subprocess, tempfile, time, urllib.request
-          from pathlib import Path
+          import os, socket,hmac,stat,json
           import paramiko
           from busan_readonly_check import configuration,fingerprint,PORT,ROOT
-          origin='https://skhnslu-busan.com'
-          private='/hosting/rucyjeon79/busan-assistant-private'
-          theme='theme/UXC_Flarumix'
-          def page(path='/'):
-              req=urllib.request.Request(origin+path,headers={'User-Agent':'Busan-Performance-Check/1.0','Cache-Control':'no-cache'})
-              t=time.monotonic()
-              with urllib.request.urlopen(req,timeout=25) as res:
-                  ttfb=round(time.monotonic()-t,3)
-                  assert res.status==200 and res.url.startswith(origin+'/')
-                  body=res.read(2000000).decode('utf-8','replace')
-              print(json.dumps({'path':path,'ttfb_seconds':ttfb,'total_seconds':round(time.monotonic()-t,3),'bytes':len(body.encode())}))
-              assert '<html' in body.lower() and '</html>' in body.lower()
-              return body
-          def digest(data):return hashlib.sha256(data).hexdigest()
-          def checked_read(s,path):
-              st=s.lstat(path)
-              assert stat.S_ISREG(st.st_mode) and 0<st.st_size<=750000 and s.normalize(path)==path
-              with s.open(path,'rb') as f:data=f.read(750001)
-              assert len(data)==st.st_size
-              return data,stat.S_IMODE(st.st_mode)
-          def add_defer(line):
-              return re.sub(rb'<script(?=\s+src=)',b'<script defer',line,count=1)
-          def tag_has_defer(body,needle):
-              return bool(re.search(r'<script\b(?=[^>]*\bdefer\b)(?=[^>]*'+re.escape(needle)+r')[^>]*>',body,re.I))
-          before=page()
-          assert 'translate.google.com/translate_a/element.js' in before
-          assert 'three@0.160.0/build/three.min.js' in before
-          assert 'voxel-character.js' in before
           host,user,password,pin=configuration(os.environ)
           with socket.create_connection((host,PORT),timeout=15) as sock:
               with paramiko.Transport(sock) as tr:
@@ -65,75 +36,12 @@ jobs:
                   tr.start_client(timeout=20);assert hmac.compare_digest(fingerprint(tr.get_remote_server_key()),pin)
                   tr.auth_password(user,password,fallback=False)
                   with paramiko.SFTPClient.from_transport(tr) as s:
-                      s.get_channel().settimeout(25)
-                      assert s.normalize(ROOT)==ROOT and s.normalize(private)==private
-                      dirs=['',theme,theme+'/ui_module/ui_translate',theme+'/skin/outlogin/side']
-                      files=[]
-                      for rel in dirs:
-                          d=ROOT+('/'+rel if rel else '')
+                      s.get_channel().settimeout(20)
+                      print(json.dumps({'login_home':s.normalize('.'),'expected_root':ROOT}))
+                      allowed={'html','www','public_html','theme','busan-assistant','busan-assistant-private'}
+                      for p in ('.',ROOT):
                           try:
-                              entries=s.listdir_attr(d)
-                          except FileNotFoundError:
-                              print(json.dumps({'missing_directory':rel}));continue
-                          print(json.dumps({'directory':rel,'directories':[e.filename for e in entries if stat.S_ISDIR(e.st_mode) and not e.filename.startswith('.')],'php_files':[e.filename for e in entries if stat.S_ISREG(e.st_mode) and e.filename.endswith('.php') and not re.search(r'config|secret|password|token|install',e.filename,re.I)]}))
-                          for e in entries:
-                              if stat.S_ISREG(e.st_mode) and e.filename.endswith('.php') and 0<e.st_size<=750000 and not re.search(r'config|secret|password|token|install',e.filename,re.I):
-                                  if rel=='' and e.filename not in ('head.php','head.sub.php','index.php','tail.php','tail.sub.php'):continue
-                                  files.append((rel+'/' if rel else '')+e.filename)
-                      candidates={}
-                      for rel in files:
-                          raw,mode=checked_read(s,ROOT+'/'+rel)
-                          lines=raw.splitlines(keepends=True)
-                          google=[i for i,l in enumerate(lines) if b'<script src=' in l and b'translate.google.com/translate_a/element.js' in l and b'</script>' in l]
-                          three=[i for i,l in enumerate(lines) if b'<script src=' in l and b'three@0.160.0/build/three.min.js' in l and b'</script>' in l]
-                          voxel=[i for i,l in enumerate(lines) if b'<script src=' in l and b'voxel-character.js' in l and b'</script>' in l]
-                          indices=[]
-                          if len(google)==1:indices+=google
-                          if len(three)==len(voxel)==1 and three[0]<voxel[0]:indices+=three+voxel
-                          if indices:
-                              for i in indices:lines[i]=add_defer(lines[i])
-                              new=b''.join(lines)
-                              assert new!=raw and new.count(b'<script defer')-raw.count(b'<script defer')==len(indices)
-                              candidates[rel]=(raw,new,mode,len(google),len(three) if len(three)==len(voxel)==1 else 0)
-                      print(json.dumps({'candidates':[{'path':p,'before':digest(v[0]),'after':digest(v[1]),'translate':v[3],'3d_pair':v[4]} for p,v in candidates.items()]}))
-                      assert candidates and sum(v[3] for v in candidates.values())==1 and sum(v[4] for v in candidates.values())==1,'exact source anchors missing or ambiguous; no deployment'
-                      # All PHP lint before any server write; exact replacement is reversible.
-                      with tempfile.TemporaryDirectory() as tmp:
-                          for i,(rel,(old,new,mode,*_)) in enumerate(candidates.items()):
-                              p=Path(tmp)/str(i);p.write_bytes(new)
-                              subprocess.run(['php','-l',str(p)],check=True)
-                      backups={};changed=[]
-                      try:
-                          for i,(rel,(old,new,mode,*_)) in enumerate(candidates.items()):
-                              target=ROOT+'/'+rel
-                              assert checked_read(s,target)[0]==old,'source changed during preflight'
-                              stamp=os.environ['GITHUB_RUN_ID']
-                              backup=private+'/perf-'+stamp+'-'+str(i)+'.bak'
-                              with s.open(backup,'wx') as f:f.write(old)
-                              s.chmod(backup,0o600)
-                              assert checked_read(s,backup)[0]==old
-                              backups[rel]=backup
-                              temp=private+'/perf-'+stamp+'-'+str(i)+'.new'
-                              with s.open(temp,'wx') as f:f.write(new)
-                              s.chmod(temp,mode)
-                              assert checked_read(s,temp)[0]==new
-                              s.posix_rename(temp,target);changed.append(rel)
-                              assert checked_read(s,target)[0]==new
-                          after=page()
-                          for needle in ['translate.google.com/translate_a/element.js','three@0.160.0/build/three.min.js','voxel-character.js']:
-                              assert tag_has_defer(after,needle),'live tag not verified: '+needle
-                          for marker in ['voxel-character-container','googleTranslateElementInit','busan-assistant/widget.js','mainSwiper']:
-                              assert marker in after,'live feature missing: '+marker
-                          page('/bbs/board.php?bo_table=note')
-                          print(json.dumps({'status':'DEPLOYED_VERIFIED','changed':changed,'backups':len(backups),'verified_deferred_scripts':3}))
-                      except Exception:
-                          for rel in reversed(changed):
-                              old,new,mode,*_=candidates[rel]
-                              target=ROOT+'/'+rel
-                              if checked_read(s,target)[0]!=new:raise RuntimeError('concurrent server edit; manual rollback required')
-                              temp=backups[rel]+'.restore'
-                              with s.open(temp,'wx') as f:f.write(old)
-                              s.chmod(temp,mode);s.posix_rename(temp,target)
-                              assert checked_read(s,target)[0]==old
-                          print('ROLLBACK_VERIFIED');raise
+                              entries=s.listdir_attr(p)
+                              print(json.dumps({'path':p,'entry_count':len(entries),'known_site_dirs':[e.filename for e in entries if stat.S_ISDIR(e.st_mode) and e.filename in allowed]}))
+                          except OSError as exc:print(json.dumps({'path':p,'error':type(exc).__name__,'errno':exc.errno}))
           PY
