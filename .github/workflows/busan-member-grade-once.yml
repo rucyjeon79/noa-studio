@@ -32,8 +32,21 @@ jobs:
             t.start_client(timeout=20)
             assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
             t.auth_password(user,password,fallback=False)
+            try:
+              with t.open_session(timeout=12) as ch:
+                ch.settimeout(15)
+                ch.exec_command("test -f /hosting/rucyjeon79/html/common.php && printf BUSAN_SHELL_ROOT_OK")
+                out=ch.makefile('rb').read(100)
+                print('SHELL_ROOT_VERIFIED',out==b'BUSAN_SHELL_ROOT_OK',flush=True)
+            except Exception as exc:print('SHELL_UNAVAILABLE',type(exc).__name__,flush=True)
             with paramiko.SFTPClient.from_transport(t) as s:
               s.get_channel().settimeout(20)
+              roots=[ROOT,s.normalize('.'),'/html','/']
+              for root in dict.fromkeys(roots):
+                try:
+                  markers=[stat.S_ISREG(s.lstat(root.rstrip('/')+'/'+p).st_mode) for p in ('common.php','adm/member_form.php','lib/common.lib.php')]
+                  print('ROOT_MARKERS',root,markers,flush=True)
+                except OSError as e:print('ROOT_MARKERS',root,'errno',e.errno,flush=True)
               assert s.normalize(ROOT)==ROOT and stat.S_ISDIR(s.lstat(ROOT).st_mode)
               def read(p):
                 p=ROOT+'/'+p
