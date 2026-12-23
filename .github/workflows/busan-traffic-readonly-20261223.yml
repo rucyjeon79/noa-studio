@@ -1,0 +1,86 @@
+name: Busan traffic cause read-only diagnostic
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-traffic-readonly-20261223.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python -m pip install -q paramiko==3.5.1
+      - name: Inspect log availability and aggregate bounded access log samples
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,socket,hmac,stat,re,json,collections,datetime,hashlib,posixpath
+          import paramiko
+          from scripts.busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          from zoneinfo import ZoneInfo
+          host,user,password,pin=configuration(os.environ)
+          report={'read_only':True,'log_candidates':[],'samples':[],'asset_metadata':[]}
+          today=datetime.datetime.now(ZoneInfo('Asia/Seoul')).strftime('%d/%b/%Y')
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+              t.get_security_options().key_types=('ssh-ed25519',);t.start_client(timeout=20)
+              assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+              t.auth_password(user,password,fallback=False)
+              with paramiko.SFTPClient.from_transport(t) as s:
+                  s.get_channel().settimeout(15)
+                  home=posixpath.dirname(ROOT)
+                  assert s.normalize(ROOT)==ROOT
+                  log_files=[]
+                  dirs=[home,home+'/log',home+'/logs',home+'/access_log',home+'/access_logs',ROOT+'/log',ROOT+'/logs',ROOT+'/data/log',ROOT+'/data/logs']
+                  for d in dirs:
+                      try:
+                          entries=s.listdir_attr(d)
+                          report['log_candidates'].append({'directory':d.replace(home,'HOME',1),'available':True,'matching_files':sum(1 for a in entries if re.search(r'access|httpd|apache|nginx|traffic',a.filename,re.I))})
+                          for a in entries:
+                              if stat.S_ISREG(a.st_mode) and re.search(r'access|httpd|apache|nginx|traffic',a.filename,re.I) and not a.filename.endswith(('.gz','.zip','.php','.sql')):
+                                  log_files.append((a.st_mtime,a.st_size,posixpath.join(d,a.filename)))
+                      except OSError as e:
+                          report['log_candidates'].append({'directory':d.replace(home,'HOME',1),'available':False,'errno':e.errno})
+                  for mtime,size,p in sorted(set(log_files),reverse=True)[:3]:
+                      limit=min(size,2097152)
+                      with s.open(p,'rb') as f:
+                          f.seek(size-limit)
+                          raw=f.read(limit).decode('utf-8','replace')
+                      rows=raw.splitlines()[1 if size>limit else 0:]
+                      bypath=collections.Counter(); byip=collections.Counter(); byhour=collections.Counter(); codes=collections.Counter(); agents=collections.Counter(); matched=0
+                      for line in rows:
+                          m=re.search(r'^([^ ]+) .*?\[([^\]]+)\] "([A-Z]+) ([^ ]+) HTTP/[^"]+" (\d{3}) (\d+|-)',line)
+                          if not m or not m[2].startswith(today): continue
+                          matched+=1; n=int(m[6]) if m[6]!='-' else 0
+                          pth=m[4].split('?',1)[0].split('#',1)[0]
+                          pth=re.sub(r'[^a-zA-Z0-9/_\-.]','_',pth)[:160]
+                          if pth.startswith('/data/'): pth='/data/'+(pth.split('/')[2] if len(pth.split('/'))>2 else '')+'/*.'+pth.rsplit('.',1)[-1]
+                          bypath[pth]+=n; byip[hashlib.sha256(m[1].encode()).hexdigest()[:10]]+=n; byhour[m[2][12:14]]+=n; codes[m[5]]+=1
+                          agents['bot' if re.search('bot|crawler|spider|scrapy',line,re.I) else 'other']+=n
+                      report['samples'].append({'file':posixpath.basename(p),'file_bytes':size,'sample_bytes':limit,'date':today,'requests':matched,'transferred_bytes':sum(bypath.values()),'top_paths_bytes':bypath.most_common(12),'top_client_hash_bytes':byip.most_common(5),'hour_bytes':byhour.most_common(),'status_counts':dict(codes),'bot_heuristic_bytes':dict(agents)})
+                  # Directory metadata only: never download media, backups or user files.
+                  queue=[(ROOT+'/theme',0),(ROOT+'/data',0),(ROOT+'/busan-assistant',0),(ROOT+'/js',0),(ROOT+'/css',0)]
+                  seen=0; big=[]; ext=collections.Counter(); count=0
+                  while queue and seen<100:
+                      d,depth=queue.pop(0);seen+=1
+                      try: entries=s.listdir_attr(d)
+                      except OSError: continue
+                      for a in entries:
+                          if a.filename.startswith('.'):continue
+                          p=posixpath.join(d,a.filename)
+                          if stat.S_ISDIR(a.st_mode) and depth<2:queue.append((p,depth+1))
+                          elif stat.S_ISREG(a.st_mode):
+                              count+=1
+                              suffix=os.path.splitext(a.filename)[1].lower()[:12]
+                              ext[suffix]+=a.st_size
+                              if a.st_size>5*1024*1024:big.append((a.st_size,p.replace(ROOT,'',1).split('/')[:3],suffix))
+                  report['asset_metadata']={'folders':seen,'files':count,'largest_by_type':ext.most_common(12),'large_files':sorted(big,reverse=True)[:15]}
+          print('BUSAN_TRAFFIC_READONLY',json.dumps(report,ensure_ascii=False))
+          PY
