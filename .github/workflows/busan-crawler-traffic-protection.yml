@@ -1,0 +1,106 @@
+name: Busan evidence-based crawler and public image traffic protection
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-crawler-traffic-protection.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  protect:
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python -m pip install -q paramiko==3.5.1 requests
+      - name: Apply targeted crawler policy with verified backup and real HTTP regression
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,socket,hmac,stat,hashlib,json,secrets,re
+          import paramiko,requests
+          from scripts.busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          host,user,password,pin=configuration(os.environ)
+          origin='https://skhnslu-busan.com'
+          paths=['/','/bbs/board.php?bo_table=note','/bbs/login.php','/Custom/img/og_image.png','/Custom/img/icon-192.png','/busan-assistant/widget.js?v=20261223-traffic1','/robots.txt']
+          bots=['PerplexityBot','Amazonbot','ElevenlabsCrawler','Baiduspider-render']
+          ordinary='Mozilla/5.0 (Linux; Android 17) AppleWebKit/537.36 Chrome/145.0 Mobile Safari/537.36'
+          def head(path,ua=ordinary):
+              r=requests.head(origin+path,headers={'User-Agent':ua},allow_redirects=False,timeout=(8,15))
+              return {'status':r.status_code,'cache':r.headers.get('Cache-Control',''),'length':r.headers.get('Content-Length'),'type':r.headers.get('Content-Type',''),'location':r.headers.get('Location','')}
+          baseline={p:head(p) for p in paths}
+          assert baseline['/']['status']==200 and 'html' in baseline['/']['type'] and baseline['/Custom/img/og_image.png']['status']==200 and 'image/' in baseline['/Custom/img/og_image.png']['type'], 'site not available; no production changes'
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+              t.get_security_options().key_types=('ssh-ed25519',);t.start_client(timeout=20)
+              assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+              t.auth_password(user,password,fallback=False)
+              with paramiko.SFTPClient.from_transport(t) as s:
+                  s.get_channel().settimeout(25)
+                  assert s.normalize(ROOT)==ROOT
+                  private=os.path.dirname(ROOT)+'/busan-assistant-private'
+                  assert s.normalize(private)==private and stat.S_ISDIR(s.lstat(private).st_mode)
+                  def read(p):
+                      a=s.lstat(p);assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<500000
+                      with s.open(p,'rb') as f:return f.read()
+                  def write(p,b,mode):
+                      with s.open(p,'wx') as f:f.write(b)
+                      s.chmod(p,mode);assert read(p)==b
+                  def atomic(p,b,mode):
+                      tmp=p+'.traffic-'+secrets.token_hex(8)+'.tmp'
+                      try:
+                          write(tmp,b,mode);s.posix_rename(tmp,p);assert read(p)==b
+                      finally:
+                          try:s.remove(tmp)
+                          except FileNotFoundError:pass
+                  def get(p):
+                      try:return read(ROOT+'/'+p),stat.S_IMODE(s.lstat(ROOT+'/'+p).st_mode)
+                      except FileNotFoundError:return None,0o644
+                  root,rm=get('.htaccess');assert root is not None
+                  assert sha(root)=='8f524e069d6ce8a20488f021df3edd9ce2cf5b0e4888019b02ba7d281d9bbd16','root config changed since audit'
+                  robots,robm=get('robots.txt');assert robots is not None and b'User-agent: *' in robots
+                  assert s.normalize(ROOT+'/Custom/img')==ROOT+'/Custom/img'
+                  images,im=get('Custom/img/.htaccess')
+                  block=('# BUSAN verified high-volume crawler policy\n<IfModule mod_rewrite.c>\nRewriteEngine On\nRewriteCond %{HTTP_USER_AGENT} ('+'|'.join(bots)+') [NC]\nRewriteRule ^ - [F,L]\n</IfModule>\n\n').encode()
+                  advisory=(''.join('User-agent: '+b+'\nDisallow: /\n\n' for b in bots)).encode()
+                  cache=b'\n# BUSAN cache public share icon only; no member pages, API or uploads\n<IfModule mod_headers.c>\n<FilesMatch "^(og_image|icon-192)\\\\.png$">\nHeader setifempty Cache-Control "public, max-age=86400"\n</FilesMatch>\n</IfModule>\n'
+                  # Apache quoted regex must contain one literal escape after parsing.
+                  cache=cache.replace(b'\\\\.',b'\\.')
+                  specs={'.htaccess':(root,block+root,rm),'robots.txt':(robots,advisory+robots,robm),'Custom/img/.htaccess':(images,(images or b'')+cache,im)}
+                  backup=private+'/traffic-crawlers-'+secrets.token_hex(8)
+                  s.mkdir(backup,0o700)
+                  for p,(b,n,m) in specs.items():
+                      if b is not None:write(backup+'/'+p.replace('/','__'),b,0o600)
+                  changed=[]
+                  def rollback(p):
+                      b,n,m=specs[p];d=ROOT+'/'+p
+                      if read(d)!=n:raise RuntimeError('concurrent_change '+p)
+                      if b is None:s.remove(d)
+                      else:atomic(d,b,m)
+                  try:
+                      for p,(b,n,m) in specs.items():
+                          d=ROOT+'/'+p
+                          assert get(p)[0]==b
+                          changed.append(p);atomic(d,n,m)
+                      normal={p:head(p) for p in paths}
+                      assert all(normal[p]['status']==baseline[p]['status'] for p in paths),'normal status changed'
+                      assert normal['/Custom/img/og_image.png']['cache'] and 'max-age=86400' in normal['/Custom/img/og_image.png']['cache'],'cache header unavailable'
+                      bot_results={}
+                      for bot in bots:
+                          res={p:head(p,'Mozilla/5.0 (compatible; '+bot+'/1.0)')['status'] for p in [paths[1],paths[3]]}
+                          assert all(v==403 for v in res.values()),'crawler not blocked '+bot
+                          bot_results[bot]=res
+                      # Existing authenticated publishing endpoints are not targeted by UA matching.
+                      for p in ['/theme/UXC_Flarumix/busan-rights-daily.php','/bbs/board.php?bo_table=note']:
+                          r=head(p,'BusanUnionNewsroom/1.0');assert r['status']!=500
+                      for p,(b,n,m) in specs.items():assert read(ROOT+'/'+p)==n
+                      print('BUSAN_CRAWLER_PROTECTION',json.dumps({'normal_status':{p:v['status'] for p,v in normal.items()},'crawler_http':bot_results,'image_cache':normal['/Custom/img/og_image.png']['cache'],'backup_verified':True,'source_readback':True,'db_changes':0,'schedule_changes':0}),flush=True)
+                  except Exception:
+                      for p in reversed(changed):rollback(p)
+                      print('BUSAN_CRAWLER_ROLLBACK',flush=True);raise
+          PY
