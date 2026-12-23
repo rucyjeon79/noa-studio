@@ -62,3 +62,5 @@ jobs:
                 except FileNotFoundError:print('MISSING',p)
               print('READ_ONLY_OK')
           PY
+
+# Revalidate after owner-confirmed FTP/SSH enablement.
