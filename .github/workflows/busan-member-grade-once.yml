@@ -1,0 +1,64 @@
+name: Busan member grade source preflight
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-member-grade-once.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python3 -m pip install -q paramiko==3.5.1
+      - name: Read approved member rendering source only
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          cd scripts
+          python3 - <<'PY'
+          import os,socket,hmac,stat,hashlib,re,json
+          import paramiko
+          from busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          host,user,password,pin=configuration(os.environ)
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+            t.get_security_options().key_types=('ssh-ed25519',)
+            t.start_client(timeout=20)
+            assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+            t.auth_password(user,password,fallback=False)
+            with paramiko.SFTPClient.from_transport(t) as s:
+              s.get_channel().settimeout(20)
+              assert s.normalize(ROOT)==ROOT and stat.S_ISDIR(s.lstat(ROOT).st_mode)
+              def read(p):
+                p=ROOT+'/'+p
+                a=s.lstat(p)
+                assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<1500000
+                with s.open(p,'rb') as f:return f.read()
+              print('ROOT_VERIFIED',flush=True)
+              for p in ['lib/common.lib.php','adm/admin.lib.php','adm/member_form.php','adm/member_list.php','adm/admin.menu200.php','adm/board_form.php','bbs/view.php','bbs/list.php','bbs/view_comment.php']:
+                try:b=read(p)
+                except FileNotFoundError:
+                  print('MISSING',p);continue
+                x=b.decode('utf-8')
+                print('FILE',p,hashlib.sha256(b).hexdigest())
+                if p.endswith('.lib.php'):
+                  for name in ['get_member_level_select','get_sideview','get_member_profile_img']:
+                    m=re.search(r'^function\s+'+name+r'\s*\(',x,re.M)
+                    if m:
+                      tail=x[m.start():];end=re.search(r'^function\s+',tail[1:],re.M)
+                      print(tail[:end.start()+1 if end else 5000][:10000])
+                else:
+                  for i,line in enumerate(x.splitlines()):
+                    if re.search(r'get_member_level_select|get_sideview|mb_level|admin.menu|is_admin|anonymous',line,re.I) and not re.search(r'password|token|secret|email',line,re.I):
+                      print(i+1,line[:400])
+              for p in ['extend','theme/UXC_Flarumix','theme/UXC_Flarumix/skin/board','skin/board']:
+                try:print('DIR',p,json.dumps([a.filename for a in s.listdir_attr(ROOT+'/'+p) if not a.filename.startswith('.') and (a.filename.endswith('.php') or stat.S_ISDIR(a.st_mode))],ensure_ascii=False))
+                except FileNotFoundError:print('MISSING',p)
+              print('READ_ONLY_OK')
+          PY
