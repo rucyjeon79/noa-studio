@@ -1,0 +1,53 @@
+name: Busan traffic recurrence source audit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-traffic-source-audit.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python -m pip install -q paramiko==3.5.1
+      - name: Inspect exact live caching and polling code, no remote mutations
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,socket,hmac,stat,re,json,hashlib
+          import paramiko
+          from scripts.busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          host,user,password,pin=configuration(os.environ)
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+              t.get_security_options().key_types=('ssh-ed25519',);t.start_client(timeout=20)
+              assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+              t.auth_password(user,password,fallback=False)
+              with paramiko.SFTPClient.from_transport(t) as s:
+                  s.get_channel().settimeout(20)
+                  assert s.normalize(ROOT)==ROOT
+                  for path in ['.htaccess','robots.txt','sw.js','busan-assistant/widget.js','busan-assistant/notification-client.js','theme/UXC_Flarumix/.htaccess','css/.htaccess','js/.htaccess','busan-assistant/.htaccess']:
+                      p=ROOT+'/'+path
+                      try:
+                          a=s.lstat(p);assert stat.S_ISREG(a.st_mode) and a.st_size<500000
+                          with s.open(p,'rb') as f:b=f.read()
+                      except FileNotFoundError:
+                          print('AUDIT_MISSING',path);continue
+                      src=b.decode('utf-8','replace');lines=src.splitlines()
+                      report={'path':path,'size':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+                      if path.endswith('.htaccess'):
+                          report['cache_directives']=[(i+1,l[:300]) for i,l in enumerate(lines) if re.search(r'Cache-Control|Expires|mod_headers|mod_expires|Deflate|mod_deflate|FilesMatch|Header ',l,re.I)]
+                          report['other_lines']=len(lines)
+                      elif path=='robots.txt':
+                          report['directives']=[l[:160] for l in lines if re.match(r'(?i)User-agent:|Disallow:|Allow:|Crawl-delay:',l)]
+                      else:
+                          report['polling_lines']=[(i+1,l[:350]) for i,l in enumerate(lines) if re.search(r'setInterval|setTimeout|cache:|cache\s*:|fetch\(|caches\.|addEventListener\(.?(fetch|install|activate|visibilitychange|pageshow|focus)|\.update\(',l,re.I)][:100]
+                      print('BUSAN_TRAFFIC_SOURCE',json.dumps(report,ensure_ascii=False),flush=True)
+          PY
