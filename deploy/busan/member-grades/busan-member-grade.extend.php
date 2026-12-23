@@ -81,4 +81,4 @@ function busan_grade_comment_name($row,$table) {
     $parts=busan_grade_parts($row['mb_id']??'', $row['wr_name']??'', $table);
     return $parts===null ? null : implode(' ',array_filter($parts,'strlen'));
 }
-if (function_exists('add_replace')) add_replace('member_sideview_items','busan_grade_sideview',99,2);
+// Native sideview calls the helper after its existing replace hooks.
