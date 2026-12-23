@@ -54,26 +54,28 @@ jobs:
                 assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<1500000
                 with s.open(p,'rb') as f:return f.read()
               print('ROOT_VERIFIED',flush=True)
-              for p in ['lib/common.lib.php','adm/admin.lib.php','adm/member_form.php','adm/member_list.php','adm/admin.menu200.php','adm/board_form.php','bbs/view.php','bbs/list.php','bbs/view_comment.php']:
+              paths=['adm/admin.menu200.php','adm/admin.head.php','extend/uxc_function.extend.php','extend/uxc_comment.extend.php','bbs/view_comment.php','lib/common.lib.php','theme/UXC_Flarumix/head.php']
+              for base in ['theme/UXC_Flarumix/skin/board','theme/UXC_Flarumix/mobile/skin/board','skin/board']:
+                try:
+                  for a in s.listdir_attr(ROOT+'/'+base):
+                    if not stat.S_ISDIR(a.st_mode):continue
+                    for n in ('list.skin.php','view.skin.php','view_comment.skin.php'):
+                      paths.append(base+'/'+a.filename+'/'+n)
+                except FileNotFoundError:pass
+              for p in paths:
                 try:b=read(p)
-                except FileNotFoundError:
-                  print('MISSING',p);continue
+                except FileNotFoundError:continue
                 x=b.decode('utf-8')
+                lines=x.splitlines()
                 print('FILE',p,hashlib.sha256(b).hexdigest())
-                if p.endswith('.lib.php'):
-                  for name in ['get_member_level_select','get_sideview','get_member_profile_img']:
-                    m=re.search(r'^function\s+'+name+r'\s*\(',x,re.M)
-                    if m:
-                      tail=x[m.start():];end=re.search(r'^function\s+',tail[1:],re.M)
-                      print(tail[:end.start()+1 if end else 5000][:10000])
-                else:
-                  for i,line in enumerate(x.splitlines()):
-                    if re.search(r'get_member_level_select|get_sideview|mb_level|admin.menu|is_admin|anonymous',line,re.I) and not re.search(r'password|token|secret|email',line,re.I):
-                      print(i+1,line[:400])
-              for p in ['extend','theme/UXC_Flarumix','theme/UXC_Flarumix/skin/board','skin/board']:
-                try:print('DIR',p,json.dumps([a.filename for a in s.listdir_attr(ROOT+'/'+p) if not a.filename.startswith('.') and (a.filename.endswith('.php') or stat.S_ISDIR(a.st_mode))],ensure_ascii=False))
-                except FileNotFoundError:print('MISSING',p)
+                if p=='adm/admin.menu200.php':print(x);continue
+                pat=r'member_sideview_items|add_replace|anonymous|anon_|익명|profile_img|profile_image|get_member_profile_img|member_icon|badge|level_icon|get_sideview|\[["\x27]name["\x27]\]|\[["\x27]wr_name["\x27]\]|\[["\x27]mb_level["\x27]\]|admin_menu'
+                hits=set()
+                for i,line in enumerate(lines):
+                  if re.search(pat,line,re.I) and not re.search(r'password|token|secret|email',line,re.I):
+                    hits.update(range(max(0,i-1),min(len(lines),i+2)))
+                for i in sorted(hits)[:110]:
+                  line=lines[i]
+                  if not re.search(r'password|token|secret|email',line,re.I):print(i+1,line[:350])
               print('READ_ONLY_OK')
           PY
-
-# Revalidate after owner-confirmed FTP/SSH enablement.
