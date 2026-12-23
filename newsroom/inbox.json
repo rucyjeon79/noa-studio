@@ -2,6 +2,22 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-23",
+      "title": "AI & Service TV에 '놀면 뭐하니?'라고 물으면? B tv 에이닷이 말을 알아듣는 법",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5014",
+      "published_at": "2026-12-23T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-23",
+      "title": "AI & Service NEW NEW TV에 '놀면 뭐하니?'라고 물으면? B tv 에이닷이 말을 알아듣는 법",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5014",
+      "published_at": "2026-12-23T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-22",
       "title": "SK호라이즌 2월 출범…SK브로드밴드, AI 인프라 사업 떼어낸다",
       "publisher": "대한경제",
@@ -55,94 +71,76 @@
       "publisher_host": "www.newsworks.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-22",
-      "title": "SK브로드밴드 분할 인가…SK호라이즌 2월 출범",
-      "publisher": "비즈워치",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hak5BeW1xVFBQaGwzTzNoWW5DVVc1bnp3aFQ2cW1lWU16NnZpNDdKdTVhUHVFWTY0TDI2d0Y4bnhtWVVCY3pGeVV5ZnNTZlBqOE9YWENNclM0WF9NZE9zS0NFSEVJdUlsbmc?oc=5",
-      "published_at": "2026-12-22T16:50:03+09:00",
-      "publisher_host": "news.bizwatch.co.kr"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-22",
-      "title": "SK브로드밴드 해저케이블·DC 분할, 조건부 인가",
-      "publisher": "파이낸셜포스트",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jcHNkY3RkT19CVVF5QnRYbk1pZ3RsZFJGaGtfS0VZc1g0T2ZSUnI1TVE2Z1VEWEpCekZqbWwwZU42RUVad216X0ZmU01yeWJZTE9xaUVhaUhxMDF6azQ2ZW5tMVV3Z2JyMWgwMEtGYzZGODNl?oc=5",
-      "published_at": "2026-12-22T16:47:46+09:00",
-      "publisher_host": "www.financialpost.co.kr"
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "SK텔레콤·싱텔, 6G 공동 백서 발간…협력 MOU 3년 연장",
+      "publisher": "뉴스퀘스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90bnY0OFZManlrZXBTcFNtUzY2UktTYlVlRTRxUlQyekxiaWpJdVJpZmRuem9hb0FoZ3ZhYm9xdWNPX0NmTTRwM1l2UTVXVVAyUktaWHlHblFmMVhTSENGcDlPenJiOVdYN1Rzd2NtZw?oc=5",
+      "published_at": "2026-12-23T09:50:51+09:00",
+      "publisher_host": "www.newsquest.co.kr"
     },
     {
       "topic": 3,
-      "date": "2026-12-22",
-      "title": "SKB 분할에 1.5조 더 투자한다는데…SK텔레콤 주주 부담은 얼마 [김주완의 AX 인사이드]",
-      "publisher": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZDJOeTl6cXk1cnpsTkhweUdWTll0enJ2MVRKbFd5TEtoRzBtRGd4VGQyOW1JRkd6SEJpSmhCOG1oc2xDaFUyMDRLX1VFT2lpRERnMHVrWEc2Zw?oc=5",
-      "published_at": "2026-12-22T16:47:39+09:00",
-      "publisher_host": "www.hankyung.com"
+      "date": "2026-12-23",
+      "title": "SK텔레콤, 싱텔과 6G 공동 백서 발간…2029년까지 협력",
+      "publisher": "라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxQVZFOTBkLWpVRTdzX0txcHduSEpKb3prSy1OWkZzY2I5UWhTLUVXLTkwQUx5N25rWlVXOVRNZWlraU85dGs1TmNGRC0xV0oySWRYZVRPWEt2X2E5dUZiZXc2VnNQTXJ3Q25j?oc=5",
+      "published_at": "2026-12-23T09:42:50+09:00",
+      "publisher_host": "www.lcnews.co.kr"
     },
     {
       "topic": 3,
-      "date": "2026-12-21",
-      "title": "SK텔레콤 이어 LG유플러스도…車 AI 쟁탈전",
-      "publisher": "SBS Biz",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZzNNZVZYNEk2Ujk4S2k0Y1JpQ1hYY3NLYXpGMjluMkg3WHM4WlF6dnNoZ21NZWQ5VFdldlpOTkF6ZW9ybHJWWkxZMVAwUU5sWl8xSVJQMmrSAVhBVV95cUxQSmczTWVWWDRJNlI5OEtpNGNSaUNYWGNzS2F6RjI5bjJIN1hzOFpRenZzaGdtTWVkOVRXZXZaTk5BemVvcmxyVlpMWTFQMFFObFpfMUlSUDJq?oc=5",
-      "published_at": "2026-12-21T15:16:00+09:00",
-      "publisher_host": "biz.sbs.co.kr"
+      "date": "2026-12-23",
+      "title": "SK텔레콤·싱텔, 'AI 자율 운영 6G' 청사진 공개… 2029년까지 초격차 동맹 연장",
+      "publisher": "리드경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoSzBvWTcxZUEwakN5U2p4UFBSbjh4T1hqVE1ub2I4VExKTE5HZURuSGxEXzFETXdDcEJzVHY0OVJIUGF4ZWNqYW83bVNSZnNOVEx6cndtWWlQRFBVLW14S1BNZm9Vc3J3cDFxQ0s1TTM?oc=5",
+      "published_at": "2026-12-23T09:00:51+09:00",
+      "publisher_host": "www.leadeconomy.co.kr"
     },
     {
       "topic": 3,
-      "date": "2026-12-21",
-      "title": "SK텔레콤, 크리스마스·연말연시 고객 할인·체험 이벤트",
-      "publisher": "글로벌뉴스통신GNA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45eWlNY0hpajg5YkozQy15MDJlMGdQQTVrNEVjYzlmaW9WRWlzMGdsTGlMbHVOOWJjcDY1cTN3UTJfTzZhMGpER2k3U0Z1SFg4OV9WcmNfcW9RNUg5ekFrQkQzdGlIdVJWb2lDemtrT0hnczha?oc=5",
-      "published_at": "2026-12-21T12:01:57+09:00",
-      "publisher_host": "www.globalnewsagency.kr"
+      "date": "2026-12-23",
+      "title": "정재헌의 SK텔레콤, 싱텔과 6G 동맹 강화…2029년까지 기술 협력",
+      "publisher": "팍스경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52TFRLX1FTWDJxank3N3NFX0ZjTVpDbEtqN2hZdGl0eVl5OWVFR0E3STVrRndQQnhxRjBjZllRNTIwX0xTN0dmQlFORGNRRkZ6Q003OEtnRkJBbFhWMnpDSWFoSzRkZDlo?oc=5",
+      "published_at": "2026-12-23T08:57:38+09:00",
+      "publisher_host": "www.paxetv.com"
     },
     {
       "topic": 3,
-      "date": "2026-12-21",
-      "title": "SK텔레콤, 연말 T 멤버십·로밍·갤럭시·성수 전시 혜택 총망라",
-      "publisher": "한국NGO신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tLXI1WFo5Tk56SVlYV1RsQXVKWVl3clJaMm9wdVpjeWdiR0l3WGxZUV95ZzltLW8wMkFBUXZXZlM3Y1FzZVFtbWVOWklNU3B3SkJPWEc0c3B6UXpMWUhOUHRDdG9fcFla?oc=5",
-      "published_at": "2026-12-21T10:58:21+09:00",
-      "publisher_host": "www.ngonews.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-21",
-      "title": "“T멤버십으로 카페·여행·전시 즐기세요”…SK텔레콤, 연말연시 혜택 ‘풍성’",
-      "publisher": "메트로신문",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfWFgzcWlueDhUZ3J6Q1dlQWFNNWpZOVZEV280S1pHZ3dqN0tVX3N6V3lrMGQ0RV9EWHEzbDV0RXRaTEZiUnpic3QtUmt0dG1nMG1RNjJQWTA1YTIxVVhydQ?oc=5",
-      "published_at": "2026-12-21T10:38:05+09:00",
-      "publisher_host": "www.metroseoul.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-21",
-      "title": "[통신家 단신] SK텔레콤·KT·LG유플러스",
-      "publisher": "이지경제",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQTNEOWxsaXR6TXdTRnRzQS15RldzVmFWRDNVQVFpaW44bmJjYVU2Ykc2YjVBS1VCVldFY2FpdDd3UHg3X2QydkR1eUxBSk4yeTAwajJvZjlTTkkzX2RoN2ZVdlBhVlI1TWFJTFR3?oc=5",
-      "published_at": "2026-12-21T10:37:45+09:00",
-      "publisher_host": "www.ezyeconomy.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-21",
-      "title": "[위클리오늘] 이동통신 소식_SK텔레콤, LG유플러스(12.21)",
-      "publisher": "위클리오늘",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fem9uWGZUeTlyeWx0WlZrVmI2NldoUmh2M2ctMHRqZHJrdXZpd0IwMjNubTQ0RFBORjQteEpfc0tqN2g3YTIyX19meVB0bVZlWFhuSGQyUlFMdk9uVDhFNGV1S2pDY003d3Jld25Yaw?oc=5",
-      "published_at": "2026-12-21T10:28:17+09:00",
-      "publisher_host": "www.weeklytoday.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-21",
-      "title": "[장중수급포착] SK텔레콤, 외국인/기관 동시 순매수… 주가 +4.69%",
+      "date": "2026-12-23",
+      "title": "[리포트 브리핑]SK텔레콤, 'AIDC를 위한 실탄은 충분' 목표가 110,000원 - 대신증권",
       "publisher": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zT3hEelVvVE9qLWxQc3FqQmNTUWEwR0w5eUZEZ01raHJHZ0JQWDY5WjFZVjRJRjlib29DN1dyeUxXNlJVV29xMm53VFVTNkl6di1tOWtpWnlXaGZu?oc=5",
-      "published_at": "2026-12-21T10:17:00+09:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XVkN3em1ZV0NtX2FXVFpiOXpmQXpFaHotTV8wTy15eU4yYVhNN1MtclNFWjd5QmNsZ19kaEZsTlZEN2N3ejBoN1ZBZUxSNHhjMTg5bEhJWFFuNGNr?oc=5",
+      "published_at": "2026-12-23T08:56:00+09:00",
       "publisher_host": "www.newspim.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "SKT-싱텔, 6G 공동 백서 발간 미래 통신 기술 협력 강화",
+      "publisher": "SK텔레콤 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LY29RTkIyXzI4ZGJFQ1JZN0ZEZDF6cVg5ZmNQZThCcHAycFZfSExBdk00XzV5cG5sX0tkb2JldXc5ckxfSWlXdg?oc=5",
+      "published_at": "2026-12-23T08:37:53+09:00",
+      "publisher_host": "news.sktelecom.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "[모닝 리포트] \"SK텔레콤, 4분기 적자 전망에도 '매수' 유지\"",
+      "publisher": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11TTZLdVhIdWF5V1pPSXhBX2U5NUxTWTFXOU55X3RfcTFpczhYVWRxRk1NS1dDLTZfbmtJd1BWTFNJd29MQ2dqcGhRcFU4cXFfMW5VcG5pZUNXWnZ0?oc=5",
+      "published_at": "2026-12-23T08:31:00+09:00",
+      "publisher_host": "www.newspim.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "SK텔레콤, AIDC 투자재원 8조원대 기대-대신證",
+      "publisher": "PRESS9",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSHk2RmVmOVdaajhfSklmT0NINFM4czBXdTQ3QVBmNDZHb2VsUm4tTWhKU3FrWlJXb1lhSjc2VmUxcFk1WmF6dW9ydS1DekNoWjhyc21iU3NoaWtaUHRXQjl3WkxkUQ?oc=5",
+      "published_at": "2026-12-23T08:20:47+09:00",
+      "publisher_host": "www.press9.kr"
     },
     {
       "topic": 4,
@@ -218,6 +216,24 @@
     },
     {
       "topic": 5,
+      "date": "2026-12-23",
+      "title": "김제시, 전국공무직노동조합과 2026년도 임금협약 체결",
+      "publisher": "한국미디어뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LeU5sSmNVamVyRFFnZUw4S0IxOVdPaEwwcXVBaFdjWFdDdTMzbmdFYkRTcU9DQ2diX1NsT29aRmdqX0dHbXhUY2J3TVVobkdsOVR5OGZxVVlUV1BZRTZUbnRlcUZlZw?oc=5",
+      "published_at": "2026-12-23T10:30:44+09:00",
+      "publisher_host": "www.kitvnews.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-22",
+      "title": "\"노동조합 탄압 즉각 중단하라\" 전교조 전북지부, 완주 A사립학교·도교육청에 시정 촉구",
+      "publisher": "전북미래교육신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yYWxsTjF0MWtLNGZzYS1xM2l6WDFfZVVKc0dhZFdRNThoVE0yNjVxU1VLZlNqM1k2Rjd1QVVFaEtmaGdsM2VkcThycGpXaXA1V3BlamJ2alc4OEdMREpwZg?oc=5",
+      "published_at": "2026-12-22T23:38:30+09:00",
+      "publisher_host": "edujb.com"
+    },
+    {
+      "topic": 5,
       "date": "2026-12-22",
       "title": "이 대통령 \"중소기업 단체교섭 허용해 힘의 균형 맞춰야\"",
       "publisher": "뉴스토마토",
@@ -269,24 +285,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nLTlyRjBwRkFQa3dnQzZJVi1qMkhjY3Y5ZmNOdlVWa1RWcUllcjJaQXAyeVV3VF8zUmhMR1RIRWl2emRDdjgydlVYYmJELVJwcURBeWhSWGgxQlBXeXFKQy1lLUMxdmZ1bEtkMG5IQWNmd9IBckFVX3lxTE9nLTlyRjBwRkFQa3dnQzZJVi1qMkhjY3Y5ZmNOdlVWa1RWcUllcjJaQXAyeVV3VF8zUmhMR1RIRWl2emRDdjgydlVYYmJELVJwcURBeWhSWGgxQlBXeXFKQy1lLUMxdmZ1bEtkMG5IQWNmdw?oc=5",
       "published_at": "2026-12-22T15:35:21+09:00",
       "publisher_host": "worknworld.kctu.org"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-22",
-      "title": "전국학습지산업노동조합, 재능교육과 단체협약 체결 조인식 가져",
-      "publisher": "로이슈",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGT3plY3VjclQzRG40ck5rOVlVSXQyZ2g1VGFzZTQxWlN5aVJjMG9YQVFCYkFtNzRoWDU2NWFHVkFtN0k4eVVyVmNMUHNOZlRGNnhSWUxQNUs3c3lDREpET2s1WU9ncFVIZl9PN0NOUlloSm1OSEFSdThn?oc=5",
-      "published_at": "2026-12-22T15:06:35+09:00",
-      "publisher_host": "www.lawissue.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-22",
-      "title": "전교조 전북지부, “완주 A사립학교 노동조합 탄압 중단” 촉구",
-      "publisher": "쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJbW9RcTBBNm0yZkpOSUJIZDIxck9pMmdibDluT2tGZ0N5WFhBcXZuUndBT1ZONE9QOE15QWhEWER5WGcyN085bGk3SndLTWl1VDdBMk1jWUtaN3pXX2V3SVljRQ?oc=5",
-      "published_at": "2026-12-22T13:36:51+09:00",
-      "publisher_host": "www.kukinews.com"
     },
     {
       "topic": 6,
