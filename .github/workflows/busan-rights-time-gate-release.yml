@@ -1,0 +1,78 @@
+name: Busan rights time gate removal
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/busan-rights-time-gate-release.yml']
+permissions: {contents: read}
+concurrency: {group: busan-readonly-sftp, cancel-in-progress: false}
+jobs:
+  release:
+    if: github.repository == 'rucyjeon79/noa-studio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: busan-readonly
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - run: python3 -m pip install -q paramiko==3.5.1
+      - name: Backup, remove only the obsolete clock gate, verify
+        env:
+          BUSAN_SSH_HOST: ${{ secrets.BUSAN_SSH_HOST }}
+          BUSAN_SSH_USER: ${{ secrets.BUSAN_SSH_USER }}
+          BUSAN_SSH_PASSWORD: ${{ secrets.BUSAN_SSH_PASSWORD }}
+          BUSAN_SSH_HOST_FINGERPRINT: ${{ secrets.BUSAN_SSH_HOST_FINGERPRINT }}
+        run: |
+          python3 - <<'PY'
+          import os,sys,socket,hmac,stat,hashlib,json,secrets,subprocess,tempfile,time,urllib.request,urllib.error
+          import paramiko
+          sys.path.insert(0,'scripts')
+          from busan_readonly_check import configuration,fingerprint,PORT,ROOT
+          def gitsha(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          old="if(($a['publish_date']??'')!==$day||$now->format('H:i')<'08:00')throw new RuntimeException('daily rights outside release window');".encode()
+          new="if(($a['publish_date']??'')!==$day)throw new RuntimeException('daily rights date mismatch');".encode()
+          host,user,password,pin=configuration(os.environ)
+          with socket.create_connection((host,PORT),timeout=15) as sock,paramiko.Transport(sock) as t:
+              t.get_security_options().key_types=('ssh-ed25519',);t.start_client(timeout=20)
+              assert hmac.compare_digest(fingerprint(t.get_remote_server_key()),pin)
+              t.auth_password(user,password,fallback=False)
+              with paramiko.SFTPClient.from_transport(t) as s:
+                  s.get_channel().settimeout(25)
+                  assert s.normalize(ROOT)==ROOT
+                  dst=ROOT+'/theme/UXC_Flarumix/busan-rights-daily.php'
+                  def read(p):
+                      a=s.lstat(p);assert s.normalize(p)==p and stat.S_ISREG(a.st_mode) and a.st_size<2000000
+                      with s.open(p,'rb') as f:return f.read()
+                  b=read(dst);mode=stat.S_IMODE(s.lstat(dst).st_mode)
+                  if new in b and old not in b:
+                      print('RIGHTS_GATE_ALREADY_REMOVED');sys.exit(0)
+                  assert gitsha(b)=='9dc40167d3354fb7fd2136db07cd5efae6dd5208', 'unexpected live preimage '+gitsha(b)
+                  assert b.count(old)==1
+                  candidate=b.replace(old,new,1)
+                  with tempfile.NamedTemporaryFile(suffix='.php') as f:
+                      f.write(candidate);f.flush();subprocess.run(['php','-l',f.name],check=True)
+                  private=os.path.dirname(ROOT)+'/busan-assistant-private'
+                  assert s.normalize(private)==private and stat.S_ISDIR(s.lstat(private).st_mode)
+                  backup=private+'/rights-gate-backup-'+secrets.token_hex(10)+'.php'
+                  def write(path,data,perm):
+                      with s.open(path,'wx') as f:f.write(data)
+                      s.chmod(path,perm);assert read(path)==data
+                  write(backup,b,0o600)
+                  def atomic(data):
+                      tmp=dst+'.gate-'+secrets.token_hex(8)+'.tmp'
+                      try:
+                          write(tmp,data,mode);s.posix_rename(tmp,dst);assert read(dst)==data
+                      finally:
+                          try:s.remove(tmp)
+                          except FileNotFoundError:pass
+                  assert read(dst)==b
+                  try:
+                      atomic(candidate)
+                      try:
+                          urllib.request.urlopen(urllib.request.Request('https://skhnslu-busan.com/theme/UXC_Flarumix/busan-rights-daily.php',headers={'User-Agent':'BusanUnionNewsroom/1.0 (+https://skhnslu-busan.com)'}),timeout=30)
+                          raise RuntimeError('unauthenticated access unexpectedly allowed')
+                      except urllib.error.HTTPError as e:assert e.code==405, e.code
+                  except Exception:
+                      if read(dst)==candidate:atomic(b)
+                      raise
+                  print('RIGHTS_GATE_DEPLOYED',json.dumps({'source_verified':True,'private_backup':True,'http_405':True,'new_sha256':hashlib.sha256(candidate).hexdigest()}))
+          PY
