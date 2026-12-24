@@ -2,6 +2,15 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-24",
+      "title": "SK브로드밴드, 사업 재편 속 IPTV 경쟁력 높인다",
+      "publisher": "위키리크스한국",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52NXcwRUpNQ0U4aC1LM2d4NVd0X2V4UFdDZkdndEZNVzJId1N4eXl3dE1WdjdTcVFIQk0xd25vSFhWSmJITnYtVHVXUXFiVDRaNFRZd2F1Y21MNWxOUEhzQjNaYV9jZVVSMDBKcGV3UWo?oc=5",
+      "published_at": "2026-12-24T09:53:00+09:00",
+      "publisher_host": "www.wikileaks-kr.org"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-23",
       "title": "과기정통부, SK브로드밴드-SK호라이즌 분할 조건부 인가",
       "publisher": "뉴스포스트",
@@ -62,15 +71,6 @@
       "publisher_host": "www.dnews.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-22",
-      "title": "SK브로드밴드 분할 인가…통신망 4조1700억원 투자·국내 재투자 조건",
-      "publisher": "Daum",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wTXlRVGt1SDNoSUdLSmZtdTNQNkk0VWNHdDZrU19RSkZrdHlWUVlvWHVkN284U0liOEFrUEZEOUlCYkJ0N1E?oc=5",
-      "published_at": "2026-12-22T19:45:12+09:00",
-      "publisher_host": "v.daum.net"
-    },
-    {
       "topic": 3,
       "date": "2026-12-24",
       "title": "SK텔레콤 AI 연구 성과, 국제학회서 인정 잇따라",
@@ -96,6 +96,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjclUtZE1kZzE5R0NJM0JfemkzdTZiWHctTDMtdU52T0pheS1oc0Mwdm5aYi1xVmFpZXRxTXVkdVBqel9PVFJXSWNVb1hKNk1XWDlTbU1lV0VOOU5uNXpPdnpfTnJBUGUxc2h3SVEzWlNxVDjSAXdBVV95cUxNTlZPU3I1VERvdVRnbUZlUUhoNnMzYjVwSVFRNEs5QXdyR0haYzBTaVE5X0p5LWdyY3ViRzExYXNCSlJKeF8zZUtFUHNUbWtOVURRRFl3dWxQWndjRFFNMjI3Q1JDODlmLTlUN2JBck1tRVBmb0F3QQ?oc=5",
       "published_at": "2026-12-23T16:52:35+09:00",
       "publisher_host": "www.straightnews.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "SK텔레콤 '피클' 제휴 없이 자체 개발 '에이닷올' 올인, 정재헌 '비타협'에 우려 나오는 이유",
+      "publisher": "비즈니스포스트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5la0p2MmM5V19lQzFKSEpwMmJLb00zYUI4QjdlMk4zQTRtaTctWGVlT1RTQ0NiYjRhbm1mMkx3dE9QSU83VFNuMzRJeDlZY011dWdsQW0ta282Vng4aXhvSE9wSWxvci1nUzAyd2VVX0tZZDA?oc=5",
+      "published_at": "2026-12-23T16:14:12+09:00",
+      "publisher_host": "www.businesspost.co.kr"
     },
     {
       "topic": 3,
@@ -134,15 +143,6 @@
       "publisher_host": "www.globalnewsagency.kr"
     },
     {
-      "topic": 3,
-      "date": "2026-12-23",
-      "title": "SK텔레콤·싱텔, 6G 공동 백서 발간…기술 협력 3년 연장",
-      "publisher": "NSP통신",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xNmh4ZXVZUU55X01UbXdqVGc5UVVVQzlheGt5Q29FeDVEdUJ3dTNrZ0Q0Z0tvNy1rWGloazY1SVpTSThPQzdsb28xTUJGTDB4Y3Y2X0d4VlpXRjlPVHQ2Yg?oc=5",
-      "published_at": "2026-12-23T11:41:34+09:00",
-      "publisher_host": "www.nspna.com"
-    },
-    {
       "topic": 4,
       "date": "2026-12-23",
       "title": "SK그룹, 미소금융 재원 800억원 출연…금융취약계층 자립 지원 확대",
@@ -150,6 +150,33 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfalpGd3VhUEplWURvY1JrS2xwMUJaeGtxLUw2cWlBd1h6NFg2dkJUX0t6dEJIdGJkclZacUVVUmowZHRhWlUwbWZrTGFtTjF4UDVJR0VYUlhJMndqeGJqRllKTXptWktFNk1V?oc=5",
       "published_at": "2026-12-23T23:21:30+09:00",
       "publisher_host": "www.lcnews.co.kr"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-23",
+      "title": "SK그룹, 금융취약계층 자립 돕고 사회적기업까지 지원 확대 방침",
+      "publisher": "데일리포스트",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtaDZ6aFBXbjN1Ymh4X2RrbzlFRVBQOHJHSS0wYTcxZGpWNDVWVnlhcURYQTdXbnRicXowbjA2Wi1nRGFvX3NJWEpDdmJLalZmRWtJRTFNMTJ1Vk9XVWl3NW9WbDVHUmNGdmFGbk1GSQ?oc=5",
+      "published_at": "2026-12-23T23:06:37+09:00",
+      "publisher_host": "www.thedailypost.kr"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-23",
+      "title": "SK그룹, 금융취약계층 자립에 800억원 출연…SK하이닉스가 90% 부담",
+      "publisher": "더글로벌기빙뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45aXdlRDNYbFpsb2pYRTNjSW5kNnhvdFU1bS1iNG00UzRJUnp0VXM4cnNMZ3FaT1dmZ185cmNaOG1hUDMwM3NCS2U1c1hOZmxMQlEwSw?oc=5",
+      "published_at": "2026-12-23T22:41:00+09:00",
+      "publisher_host": "theggnews.com"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-23",
+      "title": "[단독]SK그룹, ‘노조위원장 특혜 의혹’ SK인텔릭스 자체 감사 착수",
+      "publisher": "www.edaily.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORi00NDJGbFhsaVp6QlNIODF5dWRlRkFoNG5vaWdURGZ2djlBTmVodW1nczdBV0tuOUhVNTZMODllb0NoWlI5RjNldHNpcWtPZEVFNzBwV1lleFZJeVNya2FtcVp6aU8tS1V5YS1PSjdEcGdZdmtIcVQwOTZ1bGE0UA?oc=5",
+      "published_at": "2026-12-23T21:06:04+09:00",
+      "publisher_host": "www.edaily.co.kr"
     },
     {
       "topic": 4,
@@ -181,38 +208,20 @@
     {
       "topic": 4,
       "date": "2026-12-23",
-      "title": "SK그룹 '미소금융 재원 기부 협약식'",
-      "publisher": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVZF81NTJoVzNWSXc3VzZQT2h5WnNFRmM3MUdxLTlFdU5WRlJNVGlpUldVT2tKQlBabVVkVERoazlvY1VXRTlCTGRSQ3hodFhCSlcyZ2ZqN096NGfSAWBBVV95cUxPenUyZGVjMzJhclloNmlzTWo2R1hxT1ZZbU5yMWhCSUJWMEFlSWxaM1lJZmE2MmRQUllaY2JWaUNCQWVNSnVKdTdlUzFRMXNVdEt6N1NrUjdCZV90U1k5RmM?oc=5",
-      "published_at": "2026-12-23T17:56:28+09:00",
-      "publisher_host": "www.yna.co.kr"
+      "title": "SK그룹, 미소금융 재원 8백억 출연…재계·금융권, 포용경영 확대",
+      "publisher": "초이스경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93ZTFwQlQzX0tONGRySXhwVG5IaW16T1d3MU1vWHB5QXhwLXJuNVUzd2tKcnBUUDVoMjk2R3dZRkZTcHBZRmZsOWlKcmxyQkRzeUYtTk40N2h6ZENLaDB6blQ2OHR2RGk5SzFFcXMxSEPSAXNBVV95cUxNVW1rN3daUExKaFQwc0F4dllYdlRMTTM4dEg3OHpwNmozcThvdjBOY2hyaWp4ZzBZSW9zVDdHUWx2VmQ3MWZpRnlkLUxGdzJCU2d0QTA4NkpYVFhxQjV3dlVIWUdDc2tQUGtoakdGTTlZb0JZ?oc=5",
+      "published_at": "2026-12-23T18:12:00+09:00",
+      "publisher_host": "www.choicenews.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-23",
-      "title": "SK그룹, 미소금융 재원 800억 원 출연… 서민금융 지원 확대",
-      "publisher": "매일산업뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LMzlvOTgzazl6ZENTUGZYbmVsNTljeV9Wc3NUdnllTHNGY01uWkU0ME1zbDFxVWFnNHlKd1d0Vy1oRXdwcGlLNi10Y0tWTG9qcDVrNlFib2MxV0lqVF9HaXRjaw?oc=5",
-      "published_at": "2026-12-23T17:53:37+09:00",
-      "publisher_host": "www.imsn.kr"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-23",
-      "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
-      "publisher": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMXlWUjdsTk9OUmE0S1l4NGJwMXN5VG9EbkptcjVvSF9RMjluLW5sZ3JVb0M3ajhPcHRJMlRQUC1nMTRCNkxBS3ZZYlFzNDhhMUpUZWYxbUZwQkhzNlpNb21kWl91NVFXeGxqaUtvOXp5Q0V2SHfSAWZBVV95cUxNUEdtSGJDeFJGUDRvT2V0dmthMUY2VUtyTVhtWkJ2Vlo4TjhHQU5TWVJhUllVWXdYQV81WjZvTHU3U09EY2RvSnRkbFRCM29kZGtzZlJNRHFscXpkZ0ItZlVmaUdtdnc?oc=5",
-      "published_at": "2026-12-23T17:42:19+09:00",
-      "publisher_host": "www.donga.com"
-    },
-    {
-      "topic": 4,
-      "date": "2026-12-23",
-      "title": "SK그룹, 미소금융에 800억 출연…17년째 서민금융 지원",
-      "publisher": "뉴스톱",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GLTFSUXQyTmE4SHp5d0cwRDUzX1YtY18wVzFLLWVQYldoVnJwaVFFYXcwWmhEQ2tVenAtSVh0eU5ONlRlVVJ4UWN2UHU4dGRNcHpFMXhfQXVjX0pmVkE?oc=5",
-      "published_at": "2026-12-23T17:27:37+09:00",
-      "publisher_host": "www.newstopkorea.com"
+      "topic": 5,
+      "date": "2026-12-24",
+      "title": "항운노동조합의 채용비리 근절될까",
+      "publisher": "수산인신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eHNzVWFXWi12TnloVzE4TFBEUGNFMnMzNzNVU0tUR2JrOHlqcWszMDdqdHZWLWZiMHd3Rm5KdUpfTVlQS0lyZmQ1NlQ5WnlGdmpyOUZEaDJ1aVdtRFBvNmd1aS1KdjRSNnc?oc=5",
+      "published_at": "2026-12-24T09:27:59+09:00",
+      "publisher_host": "www.isusanin.com"
     },
     {
       "topic": 5,
@@ -278,15 +287,6 @@
       "publisher_host": "www.imaeil.com"
     },
     {
-      "topic": 5,
-      "date": "2026-12-23",
-      "title": "김제시, 전국공무직노동조합과 2026년도 임금협약 체결",
-      "publisher": "한국미디어뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LeU5sSmNVamVyRFFnZUw4S0IxOVdPaEwwcXVBaFdjWFdDdTMzbmdFYkRTcU9DQ2diX1NsT29aRmdqX0dHbXhUY2J3TVVobkdsOVR5OGZxVVlUV1BZRTZUbnRlcUZlZw?oc=5",
-      "published_at": "2026-12-23T10:30:44+09:00",
-      "publisher_host": "www.kitvnews.co.kr"
-    },
-    {
       "topic": 6,
       "date": "2026-12-23",
       "title": "초광역특구법·협소한 근기법에 “죽음에 내몰린 이들” 장례 행렬",
@@ -343,6 +343,15 @@
     {
       "topic": 6,
       "date": "2026-12-22",
+      "title": "[최승식 유니티테크놀로지스코리아지부장] “교섭 중 해고 통보라니 한국 노동법 모른다고 하면 끝인가”",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTWZRajl0cEQwS2xUVmxBUW1wX1I5Q2pGc2pCTHBhLXNnUHc3QkFOVUlyRkt5aEVjNUJMV1ZNYTdVQncxZGFBN1VuODMxRE5LdW9Nakp4ZDVtY0p6S3dxdGFtMzlHZEU1alotUjFqTmI?oc=5",
+      "published_at": "2026-12-22T17:00:00+09:00",
+      "publisher_host": "www.labortoday.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-22",
       "title": "HCG, 개정 근로기준법 맞춰 '제이드'에 휴게시간 선택권 기능 탑재",
       "publisher": "빅데이터뉴스",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HUVZEQ3A5RU9XUDV4ZGVoT0xDZWZyTkVsRzFtQmxBaGtCSUxQWGtYTmlpYnFzSkJSNGppWUhseG9VQ0ZVSFhJY0ZYRDBSeDBHaF9qSEI5WWxIWmhCVXNXaGtjTUcyUVFhN3NMUFFSX0pnUVdRRjNXeXRZQjM?oc=5",
@@ -350,13 +359,13 @@
       "publisher_host": "www.thebigdata.co.kr"
     },
     {
-      "topic": 6,
-      "date": "2026-12-22",
-      "title": "노동법이론실무학회 · 고려대 법학연구원 노동·사회보장법센터, 제72회 정기학술대회 및 총회",
-      "publisher": "법률신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13UXNDOEx4Qkd6M24xVGZJRzR5bnhKS1gtNFJDSUxQbUZXMzQweUxjd1RZQmM1U1pRcXF4a3BHRVdmUGFMRzEydjlnSmY3ZEhBNHRrWVVDTTB2RkJ5Um9kTVQ4LWh0MVNERW1YOUJn0gFyQVVfeXFMTUY4emFobFhKZERMVHV5dmZSWHBhQjl1TUk5U2taLXlCSkZsbl92OGxMRnc5bWJuOGpCdFFZVDNZQkFJbTY0OVNoaEs3bHBieVdnTTlTRDllTmNRQTR5ZEJobGc0MWpnVGs2Z2UxMnNqeXl3?oc=5",
-      "published_at": "2026-12-22T11:41:54+09:00",
-      "publisher_host": "www.lawtimes.co.kr"
+      "topic": 7,
+      "date": "2026-12-24",
+      "title": "Egypt, ILO discuss jobs, worker protection",
+      "publisher": "Egyptian Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEYtWVdXZUtPNjh6RDNMSnJyX1NlZ1pMb2NtcVZrb1dfZENYYURmT2RRdWx4MXBITUhENW43ZndrMkhILXRpMkdtQktqdnEtT2RLVnNJWHRrU2k0enhsc0VOZDVTTEwwOWZsdTlhOE00V3dNTTdHdHFmSy03SlB0MWhIUEJRQ0JnMXpjcWpzVEZScHl3Njg3amRWbDN1d1lYalE?oc=5",
+      "published_at": "2026-12-24T03:33:02+09:00",
+      "publisher_host": "egyptian-gazette.com"
     },
     {
       "topic": 7,
@@ -420,15 +429,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SOHJuSVZLRXdPOW16dUZLd0NnTl9UXzlCY2FLc3pkaXV2QTlpM0JmcWw1bUw1NGUtQldoZVlTZzM4bUtILXc3SnIteEl5Y3ND0gFTQVVfeXFMT1RrUUNwRjBhYjAwc29paWFPSlBxSnVrSWFsd3hRcFV6MjJQb25BZTVFYU1uVFNVcGF2aThvOWFSYXYtaHlieUVkMnpPSW5NWHp2Y2c?oc=5",
       "published_at": "2026-12-19T06:34:15+09:00",
       "publisher_host": "www.voakorea.com"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-18",
-      "title": "노사발전재단, 국제노동기구(ILO)와 함께 몽골의 사업장 일터혁신과 청년고용 활성화 지원",
-      "publisher": "서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CTFVjMGVQd1NOU05JdnRXT2ZEd1dGOC1WU1JnRE1SX0NfMndWcWhNNmhsY1Bvem16NTZ6ZFdFRUd6ZXF5bjBTWVRfLUJwVGV4Q2dEU0MtcEJoYmhSVmEtVGxyR05aNk1jSEV1V1ZSSWpyU1FXQnAwNVJacw?oc=5",
-      "published_at": "2026-12-18T20:37:24+09:00",
-      "publisher_host": "go.seoul.co.kr"
     }
   ]
 }
