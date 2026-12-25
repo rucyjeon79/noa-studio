@@ -39,6 +39,15 @@
     {
       "topic": 2,
       "date": "2026-12-23",
+      "title": "SK브로드밴드, B tv 에이닷 대화 10건 중 7건은 채널·볼거리 찾기",
+      "publisher": "The PR 더피알",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03MFVaRnpSQUFiXzduY3VlWURQYkNtNWVPbjhmYkQwRmVwSXFTaENfanBUMlZDY1ptVnNvdkdIc3F2VGN6dnpNczVaVUhuRmV6bjZONUpPWFhXdDRHdXpTdHZyQUlFelRrNkHSAW5BVV95cUxNYmtrVERqSE9LQ3p1MUExX2E0WWQ0bmFXaU5lRWduNjN0MVotNGdyWmJKNWdPMDBhR1ZMZlpvT0ltb1NKbGhoNEhfbGMwVENhUzl6cUNWNjYtVGMwbHAwdmx0RnJDSTJ3bUpVeU5ZUQ?oc=5",
+      "published_at": "2026-12-23T14:47:48+09:00",
+      "publisher_host": "www.the-pr.co.kr"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-23",
       "title": "SK브로드밴드 B tv 에이닷 대화 뜯어보니 리모컨 버튼 대신 말 한마디",
       "publisher": "ER 이코노믹리뷰",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbzFLdmpNQmFxNTRSOVhwUVI1djZ3a1Z1blpGU0RtQjFtSUJpQWpqek03anFaLTJyN0tGOGV6MHdfeV9kc0J1OE80WC1YVk02TWIyQnNNLVIya0Jsdkc0QWI3SE9LZVNlVHUzdg?oc=5",
@@ -64,15 +73,6 @@
       "publisher_host": "www.ceojhn.com"
     },
     {
-      "topic": 2,
-      "date": "2026-12-23",
-      "title": "SK브로드밴드, AI로 고객 불편 선제 대응…'B world' 개편",
-      "publisher": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16MFhHRDFLSG9kaDZUOFB0WHdHQXdGUnY5RTNrS0I4WG5CVE9sXzZXUGYwc0hyd0ZIM0c0Szl1ZDVKbWhWRmhOdHhKaVRKQkdwMER4RHpZYWR0bjl2N1NpNQ?oc=5",
-      "published_at": "2026-12-23T10:20:24+09:00",
-      "publisher_host": "www.news1.kr"
-    },
-    {
       "topic": 3,
       "date": "2026-12-24",
       "title": "모두의AI SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사' 써보니",
@@ -87,7 +87,7 @@
       "title": "SK텔레콤 AI 연구 성과, 국제학회서 인정 잇따라",
       "publisher": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSktqbW1QMW1HMkJvaXN1dTYxQ1RfbU5lV1FkdndrLWxwQnJxMGk3LV9EUHM3UUE3U0hCamp4Q2tTcjNvazZiRm9lRDRDS3c2cTE2VEIzXy04MUh2Tl9nUXh2MnlUcktyUllfVGVlbk5SeU5hNXlWMDUzRmZieV92SGQ0bw?oc=5",
-      "published_at": "2026-12-24T00:36:00+09:00",
+      "published_at": "2026-12-24T00:44:57+09:00",
       "publisher_host": "www.chosun.com"
     },
     {
@@ -107,6 +107,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjclUtZE1kZzE5R0NJM0JfemkzdTZiWHctTDMtdU52T0pheS1oc0Mwdm5aYi1xVmFpZXRxTXVkdVBqel9PVFJXSWNVb1hKNk1XWDlTbU1lV0VOOU5uNXpPdnpfTnJBUGUxc2h3SVEzWlNxVDjSAXdBVV95cUxNTlZPU3I1VERvdVRnbUZlUUhoNnMzYjVwSVFRNEs5QXdyR0haYzBTaVE5X0p5LWdyY3ViRzExYXNCSlJKeF8zZUtFUHNUbWtOVURRRFl3dWxQWndjRFFNMjI3Q1JDODlmLTlUN2JBck1tRVBmb0F3QQ?oc=5",
       "published_at": "2026-12-23T16:52:35+09:00",
       "publisher_host": "www.straightnews.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-23",
+      "title": "SKT 사이버 침해사고 1년 반…고객 신뢰, 하락 폭 64% 회복",
+      "publisher": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40OFpQRjhHdU9fSkhtVXBuZlh5RHcxcXdmSVRMaHJxNTRsQU1renZWdkEtZk04TWxnUWJWSElWanNPYzJxZUNwbVlyMzhRRC1VZ3VFbDhreXpSM0staTFrSzk2SFJNSDZWWnhuVHpfUjl1clE?oc=5",
+      "published_at": "2026-12-23T16:18:30+09:00",
+      "publisher_host": "m.dnews.co.kr"
     },
     {
       "topic": 3,
@@ -136,13 +145,13 @@
       "publisher_host": "www.newsquest.co.kr"
     },
     {
-      "topic": 3,
-      "date": "2026-12-23",
-      "title": "SK텔레콤, 싱가포르 싱텔과 6G 공동 백서 발간",
-      "publisher": "글로벌뉴스통신GNA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zVW5ZVkVGeGFWQU9rS1l5UE9kZzd0ZHlQeEw0V3FvU1pRa1pwNERCQUFKMlhLZ1FiQVVDQ2szaENpZERvU0tUZ0ZHTzNWcWpZV2xVcXVhY1dGa0xIYWY4emQ5T21ldkpvdVhvbmNxOFhRM1V1?oc=5",
-      "published_at": "2026-12-23T12:48:27+09:00",
-      "publisher_host": "www.globalnewsagency.kr"
+      "topic": 4,
+      "date": "2026-12-25",
+      "title": "SK그룹, 임직원과 연말 나눔에 458억원 기부",
+      "publisher": "스페셜경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Z3AtUUV6VVhERmxqUDBkY0M3dzNURElWQ25QeUJ0QTJSTkpIeTU0dWhFMHBtUHdRY2F4c2wtQWRvdTNYSHZKUUZuRmdMRGhMcVJsQWNGbzhYRTNseG5qemtxcndNWmZXdDdONg?oc=5",
+      "published_at": "2026-12-25T09:41:28+09:00",
+      "publisher_host": "www.speconomy.com"
     },
     {
       "topic": 4,
@@ -208,13 +217,13 @@
       "publisher_host": "m.ytn.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-24",
-      "title": "SK그룹, 이웃사랑 성금 400억 기탁",
-      "publisher": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0QVhDZ2FWNlA0MnpDS0l1aFdjcEVoMXp6NXU5R1FjNzhfdThsLUdLRERYV3FSdWRiQlZUNndRN1V6TkM0NGFFMS1ZNGFpWnlqRkRWaGZ4UGJMdw?oc=5",
-      "published_at": "2026-12-24T17:50:37+09:00",
-      "publisher_host": "www.hankyung.com"
+      "topic": 5,
+      "date": "2026-12-25",
+      "title": "구미시공무원노동조합, 성금 100만 원 기탁·급식 봉사활동 펼쳐",
+      "publisher": "미디어디펜스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5X1pZMnhaS2pHVWREdEcxa1Y5eFdSTGJQbl9QZHQxc1J1UEYzWkhReEVsVkRPUVBHbG14aFcxZUJTSkpSMWxBQUlFRjZuSjRuY0IwZ1BTaWlfSW9lRWYwUjdPc1QyMS1tM05r?oc=5",
+      "published_at": "2026-12-25T04:38:36+09:00",
+      "publisher_host": "www.mediadf.co.kr"
     },
     {
       "topic": 5,
@@ -280,15 +289,6 @@
       "publisher_host": "www.isusanin.com"
     },
     {
-      "topic": 5,
-      "date": "2026-12-23",
-      "title": "청와대로 향하는 한국은행 노동조합",
-      "publisher": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14dkt2OUtrN0pnMXZPQ0RhSVVlVFFrem05SmV3R3g5MlI0QzhWcWZ1T1plZlNxbTNOTms0bDdBNEFmcFM3YmRJcjhSV3Q0NkozYXJyTlFyTmh4Ymdr?oc=5",
-      "published_at": "2026-12-23T20:42:00+09:00",
-      "publisher_host": "www.newspim.com"
-    },
-    {
       "topic": 6,
       "date": "2026-12-24",
       "title": "공개변론 - 동영상 상세보기",
@@ -335,6 +335,15 @@
     },
     {
       "topic": 6,
+      "date": "2026-12-23",
+      "title": "김기홍의 세상돋보기 - 5인 미만 사업장에도 ‘근로기준법’ 적용을",
+      "publisher": "평택시사신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tQkRkSnliR29BNUc3Rzd6cjU5R2hNWDc0WjdJQ00yWWVRelBmZVhqZlBxLU5sNEQtNzFCVElWa2JmcjR2dGFOQmpzRnRUUWxvR3JKRjFkOVF6WWZia09kRy1nTkY5U2_SAWtBVV95cUxPd2ZQaEFpTE56UmlPei16djhsTllPYzU4M3VLU1J4UUpzLTk3MzlWeERuYXhyb3E5aG9lS3BERXpYclBTbFJNOFQxSy14b1lHSkZBOXo5OU9sc0pIMzc5YndpZ0NjelVYWk52Yw?oc=5",
+      "published_at": "2026-12-23T11:52:15+09:00",
+      "publisher_host": "www.ptsisa.com"
+    },
+    {
+      "topic": 6,
       "date": "2026-12-22",
       "title": "전국사무금융노조 대경본부, 노동법 위반 지역 농협 2곳 고발",
       "publisher": "연합뉴스",
@@ -350,15 +359,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Z3RlQW5YdG1Ia0xDU2lqMUNEdTRGV1FPS09wYTRIalc4Y0cyWTRjbV9EeDR2eTc0WS1tclR6NmVzR3VFanB1dWJDVXNaQ3cyWlp3V1NB?oc=5",
       "published_at": "2026-12-22T17:18:20+09:00",
       "publisher_host": "www.mk.co.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-22",
-      "title": "[최승식 유니티테크놀로지스코리아지부장] “교섭 중 해고 통보라니 한국 노동법 모른다고 하면 끝인가”",
-      "publisher": "매일노동뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTWZRajl0cEQwS2xUVmxBUW1wX1I5Q2pGc2pCTHBhLXNnUHc3QkFOVUlyRkt5aEVjNUJMV1ZNYTdVQncxZGFBN1VuODMxRE5LdW9Nakp4ZDVtY0p6S3dxdGFtMzlHZEU1alotUjFqTmI?oc=5",
-      "published_at": "2026-12-22T17:00:00+09:00",
-      "publisher_host": "www.labortoday.co.kr"
     },
     {
       "topic": 7,
