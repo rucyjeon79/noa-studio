@@ -2,6 +2,31 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-28",
+      "title": "SK브로드밴드, ‘2026 B tv 연말 결산’ 공개...인기작 1위는 '닥터X'",
+      "publisher": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MVXUyOEFSX2pCQnJka1NleWtHZTFqZGJGX2d4WG5ZbUxvZ3VqSlFWSHpRQktPa2pCNmU0ZXNYUVlpbm5vUVVmNHNlcHJBMk9IeFlkWDVLbXBwclYwdmlmU0R2R2N1N2xWSmp3RzlscExSS2fSAXdBVV95cUxPU0NvSThPUmQ4OGQwdndTSHgwUk5NX2RHNUh5amlOejBfVjdnM0V1a3dwNXhENDhPM1pyVjk4WUxuRW5LN2N5YXlSMVlyVzlxUm5ObGpTWjhMOFA5ckN5ajI4OU55SUZUWDgzc0t1TkpUaU1wa3JrTQ?oc=5",
+      "published_at": "2026-12-28T08:35:06+09:00",
+      "publisher_host": "www.pinpointnews.co.kr"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-28",
+      "title": "AI & Service NEW NEW 2026년 B tv VOD 시청 1.76억 시간, 2만 년 동안 쉬지 않고 본 셈… 올해 1위는 영화 〈왕과 사는 남자〉·드라마 〈닥터X〉",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5015",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-28",
+      "title": "AI & Service 2026년 B tv VOD 시청 1.76억 시간, 2만 년 동안 쉬지 않고 본 셈… 올해 1위는 영화 〈왕과 사는 남자〉·드라마 〈닥터X〉",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5015",
+      "published_at": "2026-12-28T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-24",
       "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화",
       "publisher": "블로그",
@@ -46,31 +71,13 @@
       "publisher_host": "www.newspost.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-23",
-      "title": "SK브로드밴드, B tv 에이닷 대화 10건 중 7건은 채널·볼거리 찾기",
-      "publisher": "The PR 더피알",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03MFVaRnpSQUFiXzduY3VlWURQYkNtNWVPbjhmYkQwRmVwSXFTaENfanBUMlZDY1ptVnNvdkdIc3F2VGN6dnpNczVaVUhuRmV6bjZONUpPWFhXdDRHdXpTdHZyQUlFelRrNkHSAW5BVV95cUxNYmtrVERqSE9LQ3p1MUExX2E0WWQ0bmFXaU5lRWduNjN0MVotNGdyWmJKNWdPMDBhR1ZMZlpvT0ltb1NKbGhoNEhfbGMwVENhUzl6cUNWNjYtVGMwbHAwdmx0RnJDSTJ3bUpVeU5ZUQ?oc=5",
-      "published_at": "2026-12-23T14:47:48+09:00",
-      "publisher_host": "www.the-pr.co.kr"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-23",
-      "title": "SK브로드밴드 B tv 에이닷 대화 뜯어보니 리모컨 버튼 대신 말 한마디",
-      "publisher": "ER 이코노믹리뷰",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbzFLdmpNQmFxNTRSOVhwUVI1djZ3a1Z1blpGU0RtQjFtSUJpQWpqek03anFaLTJyN0tGOGV6MHdfeV9kc0J1OE80WC1YVk02TWIyQnNNLVIya0Jsdkc0QWI3SE9LZVNlVHUzdg?oc=5",
-      "published_at": "2026-12-23T13:43:02+09:00",
-      "publisher_host": "www.econovill.com"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-23",
-      "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 4.17조 투자 조건",
-      "publisher": "https://www.sisaworld.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wU0x3dWxudHo5QXdoTHJzOU5zWTdwSUwxRnJhNUZSR1hYZ05YU3NaRkpuNEhIMVkyWkFqZ0QxSTlrcF9fNDk1cXhZTGhXNWVFckE0UTdrUzVNcWpSUXlxc0NOX2pLMG1ldVE?oc=5",
-      "published_at": "2026-12-23T13:16:20+09:00",
-      "publisher_host": "www.sisaworld.kr"
+      "topic": 3,
+      "date": "2026-12-28",
+      "title": "AI 데이터센터 키우는 SK텔레콤…반도체·전력기기 업계도 수혜 기대",
+      "publisher": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TNFMyaWNJOFVWWGxZMDI1bE9USWdBVHRmOUdzNTZWcHhXeXNjZjEtdWxQVU1HOS1CY001RGJSU1g4T2lfdTJsQ0xqVmZBeTEydDd3eDd2YjFCUlVqTExWalRSOWk4UzhNYmJIbHVmVXRON2_SAXdBVV95cUxNWko5Z0hCVThwTmZobEtRdFo0NVBNaFVuZHRQelN2WDUwMXo1WHZBWGFrQVhZZHRrOFduaTYxa3RIXzJuQkVoOGVXWnRXYWRzWjhKVDlPWEh0Ri04dkxBZHkyTGE4d204ZVlQY2k5R0lWUnJQNTNiaw?oc=5",
+      "published_at": "2026-12-28T00:05:00+09:00",
+      "publisher_host": "www.pinpointnews.co.kr"
     },
     {
       "topic": 3,
@@ -134,15 +141,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40OFpQRjhHdU9fSkhtVXBuZlh5RHcxcXdmSVRMaHJxNTRsQU1renZWdkEtZk04TWxnUWJWSElWanNPYzJxZUNwbVlyMzhRRC1VZ3VFbDhreXpSM0staTFrSzk2SFJNSDZWWnhuVHpfUjl1clE?oc=5",
       "published_at": "2026-12-23T16:18:30+09:00",
       "publisher_host": "m.dnews.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-23",
-      "title": "SK텔레콤 '피클' 제휴 없이 자체 개발 '에이닷올' 올인, 정재헌 '비타협'에 우려 나오는 이유",
-      "publisher": "비즈니스포스트",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5la0p2MmM5V19lQzFKSEpwMmJLb00zYUI4QjdlMk4zQTRtaTctWGVlT1RTQ0NiYjRhbm1mMkx3dE9QSU83VFNuMzRJeDlZY011dWdsQW0ta282Vng4aXhvSE9wSWxvci1nUzAyd2VVX0tZZDA?oc=5",
-      "published_at": "2026-12-23T16:14:12+09:00",
-      "publisher_host": "www.businesspost.co.kr"
     },
     {
       "topic": 4,
@@ -218,6 +216,24 @@
     },
     {
       "topic": 5,
+      "date": "2026-12-28",
+      "title": "코이카 노조, 부산 이전 규탄…\"수용 가능한 대책 없으면 투쟁\"",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sazRIMG0wZ19SU1I3Nk1FQzh6cU5iMDJSNGJXTlNKdVVzVy1EMHZ5cm5JSUNQOTFfbmJjanNrN1dIY1FablA2a05yMjZuUnlkV3hQa3FRSldPc1XSAWBBVV95cUxOUmdHajFSVXl0WGctQnJyVlBBVGdFa3FVazBadmtpUGpDVGZ3eTZabUZNOE44aEJkU0tud2luUnpWaTJYY0V4THVmaXNzLTVoRXRjdWU4dXB4UXhvX0VSby0?oc=5",
+      "published_at": "2026-12-28T10:26:18+09:00",
+      "publisher_host": "www.yna.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-28",
+      "title": "[기고] 노동조합의 설립과 운영 및 기업의 대응",
+      "publisher": "경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SSlhrcDVGMWlyNlVaNDhpYXVmV0NWT1NwR0pLd3IxTm0zWTV6QUZPN1hNY1RwbVVLWkphSTlaN2tYUHdWY2xuUUhHWlRfWWhuc1VDMHVjbWRZQzNUNE5FeUdUay1wY2lK?oc=5",
+      "published_at": "2026-12-28T09:22:59+09:00",
+      "publisher_host": "www.kmaeil.com"
+    },
+    {
+      "topic": 5,
       "date": "2026-12-27",
       "title": "구미시공무원노동조합, 크리스마스이브 맞아 이웃사랑 실천",
       "publisher": "매일신문",
@@ -271,22 +287,40 @@
       "publisher_host": "www.m-i.kr"
     },
     {
-      "topic": 5,
-      "date": "2026-12-25",
-      "title": "고양특례시 공무원노동조합 보궐선거에서 이종문 위원장 당선",
-      "publisher": "사회적경제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBtR2xWUmphZlYxbDl0OV9wUEp6d1RaUm1HTktpTmlsNW1VYVdjeC1ydVRnUHVDQlRpNXJrRG5kdw?oc=5",
-      "published_at": "2026-12-25T15:16:00+09:00",
-      "publisher_host": "www.senews.kr"
+      "topic": 6,
+      "date": "2026-12-28",
+      "title": "반세기 '노동법' 집필…김형배 고려대 명예교수 별세",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVHlNWENYZjVvUVBHcmlCcG12NkZRaXRPWU5mazdJUFd3NVJFZ2dUQnVEaXJoRmF1N1F2Ri1xd0o1VVMyNmlYcDJnd2hFRjNqT2FZN3I0U0J6LVHSAWBBVV95cUxQbUtyZVhqc2F6ZmpFb00xb1dlVGJjREM5dnpXTXN0WEJnbVN4RS1rWEc5am9PcVRpcVJIbHJqdmRVZjNzb1ZzMnRFckFFZ3p3SzR4UEVIcG5VeWs4ZGZxakw?oc=5",
+      "published_at": "2026-12-28T10:06:06+09:00",
+      "publisher_host": "www.yna.co.kr"
     },
     {
-      "topic": 5,
-      "date": "2026-12-25",
-      "title": "충북개발공사, 노동조합이 사장 평가…‘노사관계 우수기업’ 인증",
-      "publisher": "공뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lMWJaZnNhSHNHQXRNZE9OTnJYRTdfWldKOEFfSUtDbzllRDFGdldXZEJZUjVqRWJLT2pLOG8wZ01yYlhGY3dlb2ZBVVE0WTV4enFBNk9jdWM4TkZOUzA3X0hLMG84UVZOTUxrZA?oc=5",
-      "published_at": "2026-12-25T12:11:04+09:00",
-      "publisher_host": "www.bzeronews.com"
+      "topic": 6,
+      "date": "2026-12-28",
+      "title": "[2026 노동법 퀴즈 결산] 연차는 척척, 경업금지약정은 절반이 ‘땡’",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53NGt0Q3BseWo3cll6b2FsTUU5MGZVcC1hcTFFNnFEUUJqQ3VuTWVlT1pvbjBiMUl2YklCUTZVVHgtaXJkOFJCeFJidl9HMktWaFNEQ3NqdUw2dW9qU0U0NnZIVXJnOHk3MlIzMzhZLUU?oc=5",
+      "published_at": "2026-12-28T06:30:04+09:00",
+      "publisher_host": "www.labortoday.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-28",
+      "title": "[2026 노동법 OX퀴즈 왕중왕전] 당신의 노동법 실력은?",
+      "publisher": "매일노동뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tN2tyNjdickU5elV1STBhTUVGTGptVHRhaUFGMS1OR3hhbFZ1eXpIUjFpZlhHajJKZi1ydnQwY0xlVjNiZXpxNmU3QlBZZThsdGp5MHUtM25RandoTVcwVHctZkZ1NWxJUDV0UUpzTEk?oc=5",
+      "published_at": "2026-12-28T06:30:04+09:00",
+      "publisher_host": "www.labortoday.co.kr"
+    },
+    {
+      "topic": 6,
+      "date": "2026-12-28",
+      "title": "(37) 2027년 노동법 변화의 핵심",
+      "publisher": "기계설비신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tV1VVUnctTlB3cnA4bHlUd3lXQ05JQ3A4QVBlSHJYb21SZVZ2YVV3TGpCdUhScFhsQnlnci1qQmpJdFZpNDJ6VzlId1JaZ3lTdlN0WEJPSEZ0S2M0NlJSaC1qYWxTRkpGSHA0QQ?oc=5",
+      "published_at": "2026-12-28T05:30:00+09:00",
+      "publisher_host": "www.kmecnews.co.kr"
     },
     {
       "topic": 6,
@@ -325,40 +359,13 @@
       "publisher_host": "www.radioseoul1650.com"
     },
     {
-      "topic": 6,
-      "date": "2026-12-24",
-      "title": "공개변론 - 동영상 상세보기",
-      "publisher": "대한민국 법원",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWdHM2ZGTmp1Y21tNUI2VTdTSjRYT2lhNXV3QTRwcGJYYnNQdDFwNFRzMnRLNVU2S2FqQi1iVUp4WnFZQWhKRUlvdW1vbDJvbmxtUFhqUXFHMFM2Vk5qaVEzS0RfN214SnN0WkdCTUpDQnVGSXhOMkN5akdUbXVGcUo4OVlOb2ZCcVdmVzAtOUo4VlBlbDJCRlkzelFuOXgwTWNzaUZ4Z1J4Zl81bFBsb3F4aWVqOTF5MUc2eldRa2k?oc=5",
-      "published_at": "2026-12-24T17:03:45+09:00",
-      "publisher_host": "www.scourt.go.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-24",
-      "title": "새해 달라지는 가주 노동법... 더 깐깐해진다",
-      "publisher": "미주한국일보",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQmxjOG5MbkxQQ1pHbXhzUmliOTNrYXIwdU1GUkJRMVpCSWdheHA5bTJOckZCaUp6U2ZCcjJNQ1R5UExsZlppX0tpeE4yNEhFcHJkdktR?oc=5",
-      "published_at": "2026-12-24T13:39:54+09:00",
-      "publisher_host": "www.koreatimes.com"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-24",
-      "title": "[최승식 유니티테크놀로지스코리아지부장] “교섭 중 해고 통보라니 한국 노동법 모른다고 하면 끝인가”",
-      "publisher": "매일노동뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTWZRajl0cEQwS2xUVmxBUW1wX1I5Q2pGc2pCTHBhLXNnUHc3QkFOVUlyRkt5aEVjNUJMV1ZNYTdVQncxZGFBN1VuODMxRE5LdW9Nakp4ZDVtY0p6S3dxdGFtMzlHZEU1alotUjFqTmI?oc=5",
-      "published_at": "2026-12-24T06:30:04+09:00",
-      "publisher_host": "www.labortoday.co.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-23",
-      "title": "초광역특구법·협소한 근기법에 “죽음에 내몰린 이들” 장례 행렬",
-      "publisher": "참여와혁신",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vanQzaW81akJrTUN2bExER3cwQ2V5MXN1X1Iya0h1OGVLRGw4dTAxZC14V1F1QzdDV2ZoN0c1NXQ4SDVaRmlucEFPaUZmbWc0QW5RWmdLd3FyRklZR1dvaDlZNjI2SkNOb1VhbjRB?oc=5",
-      "published_at": "2026-12-23T18:36:56+09:00",
-      "publisher_host": "www.laborplus.co.kr"
+      "topic": 7,
+      "date": "2026-12-28",
+      "title": "ITUC 2026: A year of major achievements for workers’ rights",
+      "publisher": "International Trade Union Confederation",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSRER1SFB3TW5mbmdPTEE5ZDZOdlprTktiSmZVRnhmbHhvTzNfZGMxbDMzdC14UlZXRkdxUHY3X2RVRDkydmVNX05n?oc=5",
+      "published_at": "2026-12-28T09:00:00+09:00",
+      "publisher_host": "www.ituc-csi.org"
     },
     {
       "topic": 7,
@@ -422,15 +429,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GMmZBT2tBc0hOc01wZHN3Mlh5TVFqLVNvb29pMFJsdnVqdU5SRVFLTXNIUEdRRGY1eldxcGxERjR2Z2tjUmk2blRFc1BWTDNPZ3pLZ2pESEQ3YkhmQmZvS1NuRzg3Y2VkdDZBejhZQ2HSAXRBVV95cUxOaVgwMHB3VEZPaWhjcjNyX0cySXZLZnlqX3EzY3YtTzYyZ3NkQk1teVBVdHNBM1Jmdy1WeHJXNVdkY0NGSm13RFZOTFdWWUpFRGJvQUZoeHJpN05yY20zVVdUN0ppZ0JBVFBuZTRTNy1WY3FVZw?oc=5",
       "published_at": "2026-12-21T11:16:11+09:00",
       "publisher_host": "www.newsworker.co.kr"
-    },
-    {
-      "topic": 7,
-      "date": "2026-12-20",
-      "title": "AI 시대, 청년 일자리가 사라진다…세계 노동시장 양극화",
-      "publisher": "아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wR3JfTGd0VzhNaVE5c0s5SHBCdEpnakFHY1MzNGRMc1ladGVZcmlWX1prWGVGX0NiT0tDWDdXdmVSQkkwQVZTbGhQbDREbDdnLTc5VU12Ymp0R1hQRDFpV2JiM3E2a1k0RG9laVJB?oc=5",
-      "published_at": "2026-12-20T08:12:41+09:00",
-      "publisher_host": "www.asiatoday.co.kr"
     }
   ]
 }
