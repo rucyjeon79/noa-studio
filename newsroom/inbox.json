@@ -2,6 +2,31 @@
   "items": [
     {
       "topic": 2,
+      "date": "2026-12-30",
+      "title": "Culture [인터뷰] 2026년을 채운 1년 차들의 회사생활 소회, 서툴렀던 첫 출근에서 든든한 동료로!",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5016",
+      "published_at": "2026-12-30T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-30",
+      "title": "Culture NEW NEW [인터뷰] 2026년을 채운 1년 차들의 회사생활 소회, 서툴렀던 첫 출근에서 든든한 동료로!",
+      "publisher": "SK브로드밴드 뉴스룸",
+      "url": "https://www.skbroadband.com/newsroom/5016",
+      "published_at": "2026-12-30T00:00:00+09:00"
+    },
+    {
+      "topic": 2,
+      "date": "2026-12-29",
+      "title": "SK브로드밴드, 케이블TV 종합 만족도 1위…VOD 광고는 IPTV·케이블 모두 '최소'",
+      "publisher": "뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43MFMwMFVPbmNKOExRQ1VhcDlsSEcyM0FjWVl1cGwxazFnVGt4cTV1bmIyNm14WHg1SFhCYnpHbFZ3Q05oUnBnR0V4TEFlRnlETmJNbW5tM0RZRERmSjItT2toY1NpaldpY0wxNzNfMNIBc0FVX3lxTE9vMDhSR3hNWGdxc0V5Rjl0N09OYzkyYThxODhwejlqUzBQZjFOeWp3Q1dKYXZsX3ZjUlVaN2Q1YXNON082TDM1Y0JhNjRYZEIwdl85WkpwejR5MnJQZ2hGQVBYZ3ZWMzRidHVLRG1vN3plU3c?oc=5",
+      "published_at": "2026-12-29T10:55:01+09:00",
+      "publisher_host": "www.newsworks.co.kr"
+    },
+    {
+      "topic": 2,
       "date": "2026-12-28",
       "title": "SK브로드밴드, B tv 2026 결산…\"4K UHD 구매 비중 2.4배 증가\"",
       "publisher": "뉴스포스트",
@@ -46,31 +71,6 @@
       "publisher_host": "www.pinpointnews.co.kr"
     },
     {
-      "topic": 2,
-      "date": "2026-12-28",
-      "title": "AI & Service NEW NEW 2026년 B tv VOD 시청 1.76억 시간, 2만 년 동안 쉬지 않고 본 셈… 올해 1위는 영화 〈왕과 사는 남자〉·드라마 〈닥터X〉",
-      "publisher": "SK브로드밴드 뉴스룸",
-      "url": "https://www.skbroadband.com/newsroom/5015",
-      "published_at": "2026-12-28T00:00:00+09:00"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-28",
-      "title": "AI & Service 2026년 B tv VOD 시청 1.76억 시간, 2만 년 동안 쉬지 않고 본 셈… 올해 1위는 영화 〈왕과 사는 남자〉·드라마 〈닥터X〉",
-      "publisher": "SK브로드밴드 뉴스룸",
-      "url": "https://www.skbroadband.com/newsroom/5015",
-      "published_at": "2026-12-28T00:00:00+09:00"
-    },
-    {
-      "topic": 2,
-      "date": "2026-12-24",
-      "title": "SK브로드밴드 분할 조건부 인가…5년간 통신망 투자 4조1700억 의무화",
-      "publisher": "블로그",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acU9XVG5pS3pvNUFTMkhRQ1BIM29sYUJweTRuSVhFTF9Sc2lTQURhQWV4cUoxTXMyM3NIeFQzM0MyU3ZibjJHU2tBTkd4UG9ZcHQ5NEhkWTBOajFmQU82VTFzRXJmdlJTeXJNZHlXLVIzZTJUOFR6Yjc0UHM0WGc?oc=5",
-      "published_at": "2026-12-24T13:28:50+09:00",
-      "publisher_host": "m.blog.naver.com"
-    },
-    {
       "topic": 3,
       "date": "2026-12-29",
       "title": "SK텔레콤, 연말연시 통신 특별대책",
@@ -87,6 +87,33 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zWVpRS2FWRXFjSTZGQWFZWXpFTUc1QVJpWVpMQ1ItX3laUkxTbEx5Um5FRWV2bFdwdDBpQWZoYTB2SG5WN1hYMUpUbGJSZw?oc=5",
       "published_at": "2026-12-29T16:18:57+09:00",
       "publisher_host": "www.etnews.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-29",
+      "title": "SK텔레콤, 연말연시 통신망 집중관리 인력 2900여명 투입",
+      "publisher": "로이슈",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XckowVDBTTjJyalVKS3pVTWp6YTVBNlpHZkt5Y3pSQkZRQlRBZUdYdXBRRkdHbzFzTnhKcXh4akZYNnFuRVBEWGI2cVhKemk1d2dMTS0zZHRDTUhNSjA3WVV6QkpVMHB5VjJRRzgtWFBTWGpkRmF2QzNn?oc=5",
+      "published_at": "2026-12-29T16:05:02+09:00",
+      "publisher_host": "www.lawissue.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-29",
+      "title": "SK텔레콤, 해킹 이후 보안인력 직접고용 확대",
+      "publisher": "데일리바이트(DAILY BYTE)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFZLWWREdnpmYzFXTFN5WWozQ2FrOWVmUm5TQkZnWFNzX1FGRGlIcFhsd3YwMXNybUE3NHc2blpTYXJta1FIbXMyaE93Q3phWHhRM3BULUpnbTdUbUo2cUY4S0NzZEVWZEZIdEdfWHE0TXR1RGdCZThEMElXZVRtTS16SEd4RFRXUFlXRjJXVDU5bFJsaVE?oc=5",
+      "published_at": "2026-12-29T15:30:18+09:00",
+      "publisher_host": "www.mydailybyte.com"
+    },
+    {
+      "topic": 3,
+      "date": "2026-12-29",
+      "title": "SK텔레콤, 31일부터 연말연시 2900여 명 투입…AI 관제로 통신 관리",
+      "publisher": "한국미디어창업뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MazAwZ19saHR1NjNWMkEyUDFydHRCUzZuVkNOMFQtZnR0Mk93VERFcTkyUm9TLWdfa0FUamhDLWtFWFJjR1JZZE94cWZIMDNsaUF5NjlSRVptM2dycW9iaXJydzQ0Mk9yRmF2UNIBcEFVX3lxTFA1a2FMOF9Gd1JYMGNVS2pLalY3TWFma0l0YVRHNzVKSEppWEJQd0ttNFYtUFpaUENRX3d1a1JWWDFfY2dPQWZWQWU0M05jVlBnV1QzZnhubTIwaE94NjVYQ0FET1lPWXlycTZBX3VXdms?oc=5",
+      "published_at": "2026-12-29T15:24:40+09:00",
+      "publisher_host": "www.kmedia-news.com"
     },
     {
       "topic": 3,
@@ -114,33 +141,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fQlhhVFp0cGhxNjBLSG9rZ3Q0R2JaNlMwLThrTHJfWlk3VEQyY2tFeWVZR05kUHBHMkJwQ2UyYkx1U0ZIc2ZoS0pSTi1uYkVxanBRNzJJVjBhdzIxYjYxcFoyR0hrRFR6ZkVYLUVQZkpYSXJEUG1Hbzl0dkY?oc=5",
       "published_at": "2026-12-29T11:43:36+09:00",
       "publisher_host": "www.fntimes.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-29",
-      "title": "[포토뉴스] SK텔레콤, AI기술로 연말연시 통신 품질 지킨다",
-      "publisher": "CNB뉴스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUnN0bEExd1VyZEllMmREUTZSanA1SUtWUWV2THo3OFA5Rl94R0JDV2Z5ZFFqU01OMFdEUjBfNXZYd1BScFg4V0l3MzdjTkJWZWh3a1ZVVWZsRWpFWW5Sd09XRXI4cUxzMHBV?oc=5",
-      "published_at": "2026-12-29T11:38:46+09:00",
-      "publisher_host": "www.cnbnews.com"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-29",
-      "title": "SK텔레콤, 연말연시 통신량 급증 대비…AI 기반 특별 소통 대책 가동",
-      "publisher": "일요주간",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyckJXZ3VfdUNQaHNHVGktNDY1UzZYQmNCR2ZSUVRiUmVIeU0xb3Y4eTQ3R0NKS0FjT281WHRwVktBenpvTE11aHU4N0E5VTJ2dHNaNG9ILTVuUFlPTE4zOGJ0MFNZRWRFUHJfa0hOVDdKRkxSZmloN9IBckFVX3lxTE9CUDZYWjQ3Y1UzTVJHbWkwYnhqMmlJQ1llWjg5WWs0TFdxT0RaVlFDaTV3aV9hNzQ4TV9VMFZ2VUd0UmNMZTg4aWl6OU50cTl1V3I2U2JwNE1MUzhNZUVFT3JtbWZOUnpieEN0M0hsVlZnUQ?oc=5",
-      "published_at": "2026-12-29T11:15:51+09:00",
-      "publisher_host": "www.ilyoweekly.co.kr"
-    },
-    {
-      "topic": 3,
-      "date": "2026-12-29",
-      "title": "[AI 딥다이브] SKT, 올해 신뢰 회복 주력… AI 사업 구체화",
-      "publisher": "대한경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52X3JMdVpzQ0g5Y28yZEFQeU9tQlpZWkhqanM0T1dsODk0XzlXYVRCSmIyNTF3VnYzMW5JZXFqUnZmX3BaUjhYV1FHZGR3bzduOU5GTXJTa1ItbjZpQVphMTlZSUg5dGs4bWJvQWlYd1lCVE0?oc=5",
-      "published_at": "2026-12-29T11:01:03+09:00",
-      "publisher_host": "m.dnews.co.kr"
     },
     {
       "topic": 4,
@@ -216,75 +216,93 @@
     },
     {
       "topic": 5,
-      "date": "2026-12-29",
+      "date": "2026-12-30",
+      "title": "강동성심병원 노동조합, 의료취약계층 치료비 200만원 기부",
+      "publisher": "메디포뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85b0RqN1F5UEpCUFVob0xfRXRPRmp2NXBKYUNCUmRRUVpUWHJyZWhWMHJGbF9tWTNYQm9jRV9DajQ5RVEzZUNPY0dwR2czcVpaVTZBUHI3MFdWZ0ZpYlJPQnFiUC0?oc=5",
+      "published_at": "2026-12-30T11:07:06+09:00",
+      "publisher_host": "www.medifonews.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "[마지막 퇴근, 그날⑤] 민동식 전국산재노동조합 위원장 \"착각하지 말자\"",
+      "publisher": "프라임경제",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zb3ZTOFhVYnVkcmhqeUNfTkY1c09ZSEpCTVlNQVNRbVZaaldzMUp1U2t4UHpwSnlSTlB6MjVKcVpZaklMc1Z0a2gyLXZ2NDNDRmppMWRGeE9ONy1fbjlUNw?oc=5",
+      "published_at": "2026-12-30T10:58:27+09:00",
+      "publisher_host": "www.newsprime.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "빙그레·해태아이스크림 노동조합 통합···내년부터 단일 노조 체제",
+      "publisher": "CNB뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SRDd4LUU0dW55dDZVV3ZaOTdqTTI1TXNrRkNXRDEyUDFLbkhNdk5iOGNDMldOU3Fma3B5aVhJSFBjM0dYOE1JX2hoRGdWN1Z4dnctSXdJaDBWTG9leTlDcVl3bk5BY1haSlFJ?oc=5",
+      "published_at": "2026-12-30T10:45:13+09:00",
+      "publisher_host": "www.cnbnews.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "통영소방서 노동조합, 지역사회와 함께하는 이웃사랑 실천",
+      "publisher": "한산신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vWl96TURFak0wdWF5Rm9OU0h5M2NMNXZ3Mk5NOWowQUUtNHJkLWdvNzhQNjk1NTFDM2d5MXIycTExeXB5cEN2cTEyZVhKNkNYdGcwT291ODlKUDVXajJFVk1UOVpDeDZYSENncWpB?oc=5",
+      "published_at": "2026-12-30T10:43:49+09:00",
+      "publisher_host": "www.hansannews.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "강동성심병원 노동조합, ‘사랑나눔 바자회’ 수익금 기부",
+      "publisher": "메드월드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13T1BNdzk5Q1ByZFhodWV3bFZIeEFNMHF5YnRkNnJGR0hXbzN4eGlLSV82dERlZVFqazFIN3RDeGdyeXNzR0JEWGVMOXQwcl9tTzhkNkFNN2lFVEc0SnZaTVVQMUhFeTNEdWVBdA?oc=5",
+      "published_at": "2026-12-30T10:43:04+09:00",
+      "publisher_host": "www.medworld.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "빙그레ㆍ해태아이스크림 노동조합 통합...‘조인식 및 기념행사’를 개최",
+      "publisher": "푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Bb29JWkVfTktHejktV2VMVTUwOFdPSGVFSjlBM1J5UlpCWmFaUG5kOHJkUzRQeFI1dGNtb2dIbjhoR0RpenFsbXNob2tvYkdjWHpLd2hjWExDUWhoUlR3WFZPT2NxZw?oc=5",
+      "published_at": "2026-12-30T10:04:38+09:00",
+      "publisher_host": "www.foodtoday.or.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
+      "title": "빙그레·해태아이스크림 노조 통합…내년부터 단일 체제",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sckMtSVl3d1hENTFVdVZ6RkZKSUQ4NktuOUJScmZzcjktNkpBUWlFb3MybE9UTlBGWE5yeDMtekRtd19ZUFEySFZFc1lrTHBQU3IyV3ZXaWM4cmvSAWBBVV95cUxPUWlwaE5KdkU1VnUtUllwdC16emYySlhNVk1WNTRvNGFOYzZ5Z2t6bG53aTN6dFFGRk40OXhyWDEwZVN0d1JxTHlrMFRGY29LaHBpSGQzV0loWTdBblctQmM?oc=5",
+      "published_at": "2026-12-30T10:03:30+09:00",
+      "publisher_host": "www.yna.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-30",
       "title": "울릉군환경미화원노동조합, 지역인재 양성 위해 장학금 100만원 기탁",
-      "publisher": "영남신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YZTNCUFV1ZFcxbXRRQkllSGFSMnJzZDlEOW40djR2RjFFOFBXMWtxRXpJbEd0OFI4aFBhaEg2Sk5rOHh6ZVJMNG5qSFJtSXlrOE5lOFVGTkZXSDQzNXNaNFk5NzJQNGxHTDZDOFVR?oc=5",
-      "published_at": "2026-12-29T21:00:52+09:00",
-      "publisher_host": "www.ynamnews.co.kr"
+      "publisher": "경상투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pUHVOZHd0SnFwQzlDblljNTFyMk54c2FJdXAyZndXNi1FZUFpTG1rbE5LSTMxS2I5TGRvRjdFcWtVME01T0ppRmxNVnJnUTN1VXpmYUxYaGI5Q2VNYy1HUUZYNzdlTVk?oc=5",
+      "published_at": "2026-12-30T09:58:57+09:00",
+      "publisher_host": "www.gyeongsangtoday.com"
     },
     {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "청주시 환경공무직 노동조합, 이웃돕기 성금 200만원 기탁",
-      "publisher": "충청매일",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Vc0dNc24zXzNWNUI4cUcwLWhqeVJfQlJIV2xGZVBNWFpHZnNLVFc4a2dRX3lJRzI5NG5rQ1VYS3l0ZG5YdEpPbUtMckx2a3R5OURtUFZHaFN1S1F6UlBBczBfaUdlZTF5U1E?oc=5",
-      "published_at": "2026-12-29T19:05:03+09:00",
-      "publisher_host": "www.ccdn.co.kr"
+      "topic": 6,
+      "date": "2026-12-30",
+      "title": "새해 일리노이 노동법 강화…한인 자영업 ‘기록·팁 관리’ 비상",
+      "publisher": "Korea Times Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQUl9xS2hRazdUU05aeG9IT2tTcjVBMno4V2lHVG9Fd0tyNkFrbHFhMDBOU3JKYzljM1E2QjgwVEpTYURLRW1Ma3R4TlBPYTZPNG9ueV9tYWNFRktlSjd5dUt0MmZTZFB4NzFvME0zZU9aWGFaVGdEV3Jpb0hfZmpwWHZoR1VKWVc3U0pqXzhiM2lxNzd5SFdZUXNpTWVxdU9kcVViY0J6ajVYYlpjbzhtNGphd1NCeVRKTTJoNUJZR0RLQjJKdFBqV0VPWjhzbUpSd05rYm14RHM1MUVfUEdqdlpSblZjVDVBUF9OdGFUekYzU1pQVThtbXVyeWg0ZW03ZVhjOG1tRmV2anhFd2tfUGM4ZFdUVFI5eFpWOFJfcXVwQndxa1hCT05aZjRuc0E0eXZleElnbXhzemRVdWN2MmJKQ2dNUE82WjBNbXYydFlLM1ZGd21CV05LcUcxdjBYZU83dVhOZ0p2LWhfdEZONU1VTTNyQ2QwS2Jxa3BMMA?oc=5",
+      "published_at": "2026-12-30T03:15:14+09:00",
+      "publisher_host": "chicagokoreatimes.com"
     },
     {
-      "topic": 5,
+      "topic": 6,
       "date": "2026-12-29",
-      "title": "청주시 환경공무직 노동조합, 이웃돕기 성금 2백만 원 기탁",
-      "publisher": "서울뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwMUFIWjZtZ3pPMHVGaU1zeGswdkVKQ2dIQmdVRldrd3dCZC00ZTZCSlNuZGNPYTVtNGtoV3FLMHl6RjhkbUQzYkgtOTlibUUyRF9mR3FLT3RscW9HQUpObGVTd1NBdFlIb3Zv?oc=5",
-      "published_at": "2026-12-29T17:17:22+09:00",
-      "publisher_host": "www.snakorea.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "국민에게 신뢰받는 공직사회, 공무원노동조합과 함께 만든다",
-      "publisher": "한국방송뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vd3dsck1NMlhYblR3cVl5ellVaWV1c0NhSzRxRVU5MmcwbVBDWjJtdGlfUHpaekVMblhzWjUzTldranVoRWZnQUo2MGU4b2ZlS2JTa3c0YU5yRXF1ZXc?oc=5",
-      "published_at": "2026-12-29T16:53:49+09:00",
-      "publisher_host": "www.ikbn.news"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "울릉도, 연말 따뜻한 나눔 이어져…노동조합·기업·사회단체 한마음",
-      "publisher": "www.hidomin.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iZTRHNmlfbXNTQVU0bDc4UnJ1WUg0eTJ1QUFQdlEyd2ZBSkJVRThPUklYN2M5cnRNd1QxMlVkWGdYOTVPUEc1aU9CbS1rU09PVlk3MndRSjYtWDFiS1g4aUJxX0s2SjFhR3c?oc=5",
-      "published_at": "2026-12-29T16:46:00+09:00",
-      "publisher_host": "www.hidomin.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "가맹점주 단체교섭 길 열린다···본부와 교섭 제도화",
-      "publisher": "서울파이낸스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QTHVLazk4ZFFyNHNkSXowdUtZeDhIZWlyb1c4ZWNGNjZkT1YtUzBjSUFXUkJsdi1JeGFHRExUZnpwZnp3SVE3TlNibS1ZSFpNa0N5RFV1dmNXZXEyTmx5Z0YwTkJvc3RRMGc?oc=5",
-      "published_at": "2026-12-29T16:37:59+09:00",
-      "publisher_host": "www.seoulfn.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "파주시통합공무원노동조합 최병갑 부시장에 공로패 전달",
-      "publisher": "일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12QTE4T3R4eDh1Zk1NYmhtZl96V2lTblowd0RaMWhsUjVwaGdsRVpwSG93LWlJbnViVVVnc1NEbVgyd2dIVUQ1QlpNOEt0LW0yUVhXd1M4UGt0MExqZ0JvYlJuQnFpUXZQVWdB?oc=5",
-      "published_at": "2026-12-29T11:50:26+09:00",
-      "publisher_host": "www.dtoday.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-29",
-      "title": "납품대금 신속 지급부터 단체교섭·행동까지… 법제화 공감대",
-      "publisher": "중소기업뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FdlM0SGtqYzRad1RpZzA3RWFJZnNWbnVzOWdQWm9uOFVOblRES1lXZ2NYMFZoeTJ0Q0NZRzViVktyQ2RHZmZmRS1ZeTdaNEQ1RFJXcEdjaGNka05HVllHU21fYnpQUGNFTFJaOXFn?oc=5",
-      "published_at": "2026-12-29T11:32:34+09:00",
-      "publisher_host": "www.kbiznews.co.kr"
+      "title": "관계부처 합동, 개정 노동조합법 시행 대비 현장 준비상황 점검",
+      "publisher": "서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3V1I2TEtTaF9qX2lBZ1c1SEFlNUlIV2hSRUc4T3FIaWt2ZTc2a2Y5b2RYRnlyXzdRYUdqVmNLNDR0WTRmMldGOGgtR2ZMdzZCZ1Y1WktsaHFwbHhXNHRpeXpqQkdlNXhDRFpZdU9uWFp0N3ZJUExsUkJR?oc=5",
+      "published_at": "2026-12-29T22:14:57+09:00",
+      "publisher_host": "go.seoul.co.kr"
     },
     {
       "topic": 6,
@@ -339,24 +357,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MaFhfbnhxSzVuaEo4UDdkLWI3OEVnZ2EzdkdrX1U1YU56b2FqV3RlS0ZXTl9pNy0xbzZ2dURkWGZmbzU0X3ZOUGZzdE9UeXAxSVUza2xkbnZyRGRWWkxrVQ?oc=5",
       "published_at": "2026-12-29T10:18:56+09:00",
       "publisher_host": "www.asiae.co.kr"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-29",
-      "title": "제주지역 사업장 근로기준법 위반 사례 만연",
-      "publisher": "한라일보",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kRjhvLVhQRmlETnJyb2V4VjJDVVpGTzRSMnNDVVk3MHRKYWp3STZoMml5MUFDU3VETUlRNTNFZVQ3ckRPVGk1VHFRRGdJamFta210TVVsUjRYQjFOQ0ZvTldpamFoems?oc=5",
-      "published_at": "2026-12-29T10:14:18+09:00",
-      "publisher_host": "m.ihalla.com"
-    },
-    {
-      "topic": 6,
-      "date": "2026-12-29",
-      "title": "DL이앤씨 노조, '심야 소집' 이해욱 회장 경찰 고발…강요·근로기준법 위반 혐의",
-      "publisher": "아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zeGxUOTFYanFVSTN5ZGZicFRBSnQ0Q0tXS2hnUDcta21ET1VSNTltSTJYWHFlUVZIczlhMFlBLW44Ri15Qkp4MHRPNTZRaXEyZXNoVUQ4RmxJQQ?oc=5",
-      "published_at": "2026-12-29T08:43:54+09:00",
-      "publisher_host": "www.ajunews.com"
     },
     {
       "topic": 7,
