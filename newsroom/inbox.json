@@ -72,6 +72,15 @@
     },
     {
       "topic": 3,
+      "date": "2026-12-31",
+      "title": "개인정보위, 73개 기업·기관 시정조치 이행률 98.1%…SK텔레콤 유심 인증키 암호화 완료",
+      "publisher": "데일리시큐",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PX243N292QlRxMnBfYXZJTlpsWmM3NXhzZHRsbEIxd0hkU2ktNDlZWGhCVHBnZ0V5NFBDT05zTFZIalIzd0c0Qm9VVGVqcEFZdzdkZThoUFF5QkhpQThrMjluenN4X3MzZmZyNw?oc=5",
+      "published_at": "2026-12-31T05:37:44+09:00",
+      "publisher_host": "www.dailysecu.com"
+    },
+    {
+      "topic": 3,
       "date": "2026-12-29",
       "title": "SKT, 내년 AI 인프라 승부수…6G 주도권 노린다",
       "publisher": "서울경제TV",
@@ -134,13 +143,22 @@
       "publisher_host": "www.kmedia-news.com"
     },
     {
-      "topic": 3,
-      "date": "2026-12-29",
-      "title": "SK텔레콤, 새해 통신 혼잡 대비 전국 1280여곳 점검",
-      "publisher": "데일리팝",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veGdOblJPUkhWMUZCNjRvb2xrU0ZCdThFQ19Ob3JvNUNwdmFsVXlSb2NlaktpVWxKR0hrRlk4YWlkNXRoaUg0Rl9yS0plQUt1cHZXMExweVFYcG5QUGhOZ3l6ZnNYcjY1?oc=5",
-      "published_at": "2026-12-29T15:19:00+09:00",
-      "publisher_host": "www.dailypop.kr"
+      "topic": 4,
+      "date": "2026-12-31",
+      "title": "SK그룹 '심장부' 서린빌딩 주인 바뀐다…그룹 내 위상 한층 높아진 SK하이닉스 입주",
+      "publisher": "Queen 이코노미퀸",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UkNoY0RmQVYzVkZfZTFrclZnOVl2RnNfSGhWV2t3cVo0Y2V0b2gyQ0hCTTRKMFBFem9JclFKVTR2UXA0bEJtLVIzbmNNNzZUNWIxTHVyRnhiZmhtWDU4UVQteVVRU2w4VFE?oc=5",
+      "published_at": "2026-12-31T09:52:38+09:00",
+      "publisher_host": "www.queen.co.kr"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-31",
+      "title": "31년간 김장김치 141만포기 나눔… ‘AI 케어’로 독거 노인 돌봄",
+      "publisher": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGEyNHBVMWNMT0NtSHc1Zkh6SVdod2JqcTJvQ1MtSjdOX3dJZnZ5R1d3aFB0MHZOUVU5UFlYd0FjLURjcmN1cUVsdk4zU2c4UzBKclNIeTZkRE9rMmR0NURSU194TklZanB3c1hSUlVyMkJfVlFVRFJpblZ4TnVmNzYtcGJHd0p3c0R6Z3NYZw?oc=5",
+      "published_at": "2026-12-31T00:37:44+09:00",
+      "publisher_host": "www.chosun.com"
     },
     {
       "topic": 4,
@@ -150,6 +168,24 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejdRX3B2dGpOd0hMLS1hcTdNUFp3QTdjLXB1UEtVNTV4aXJ6ZWpSanBWR3ZqSFlUSXF1bUdFMkN6bktBRlJzZEtyVm1udG80UlpEUnJMbmdRdGpMaUVyaXRPaW10NWJJRUJoOWx0ckxnTnFoRElSZWRTMXlPS0JaeXdsdVprWkRsVzNlWk9Raw?oc=5",
       "published_at": "2026-12-31T00:33:00+09:00",
       "publisher_host": "www.chosun.com"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-30",
+      "title": "9440억원으로 끝난 ‘세기의 이혼’… 끝나지 않은 ‘선경 300억’",
+      "publisher": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3Q0SVJ6VTBWWW14NzFXcjdsLXRXY29oYUlfWUVYUGdVbkhlbHdvbXN6SWJYaE1QcmpKMF9HN1JsQmhQY2Z2b2czQTFNSnE0Uk1nRU95bWVqb3Y4R3FHbG01WG1XcnBjd0x1RnN2WmZVTjFKMGh2OC1USUwyNXo2aFVxVWFaX3M?oc=5",
+      "published_at": "2026-12-30T03:00:00+09:00",
+      "publisher_host": "www.chosun.com"
+    },
+    {
+      "topic": 4,
+      "date": "2026-12-29",
+      "title": "[AI 선도국가 어워드] 하성씨앤아이, SK그룹 AI 사업 9건 참여…'AI 라이징 스타' 수상",
+      "publisher": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0YnZSa04zbVg0RzVJclRQa19PelNtUXg0T3Fkc0pqRTlkRldfTl92dFpJOU41d3NCeTl3LWpLUnAtYWxxem5qUk1UV0N2dmpMYWpZR3V0ejNFUQ?oc=5",
+      "published_at": "2026-12-29T16:31:28+09:00",
+      "publisher_host": "www.ajunews.com"
     },
     {
       "topic": 4,
@@ -179,40 +215,58 @@
       "publisher_host": "www.hansbiz.co.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-28",
-      "title": "제3회 '한미동맹대상' 수상자에 최태원 SK그룹 회장",
-      "publisher": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1eVk3YjNWRFozY29VWGdGaEU5bkg5cUpoM19vSW93d0NfOUstb25WUVlQaWlYeWI4WjVUWkgxNlJ5MFhCM0E2N1ZjeGR2d1ZTaXc?oc=5",
-      "published_at": "2026-12-28T11:37:11+09:00",
-      "publisher_host": "stock.mk.co.kr"
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "강동성심병원 노동조합, ‘사랑나눔 바자회’ 수익금 기부",
+      "publisher": "사이언스엠디뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRkJGTXhZZ3F5YXZfLVVWM2hlZVE3bU1ZNUNSZG1PYzlxRGk0eGVXX2dxc2VvSl9wTVlGaTQ1TmJkWWZzc1BlZ1ZGMU96UjBJQXB3NVV2VWZEUFU?oc=5",
+      "published_at": "2026-12-31T10:32:33+09:00",
+      "publisher_host": "www.sciencemd.com"
     },
     {
-      "topic": 4,
-      "date": "2026-12-28",
-      "title": "SK그룹, 14개월 새 4명 사망…하닉은 산업보건법 위반 119건 적발",
-      "publisher": "땅집고",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83QW9NamcxN2JLUFVUQmVuS2xyUVA0OWh0RHlmRkdJcW9UWGJxX282ZXJyOU92VXFnUFBTcU9rQU5tN2h6dGEwYzhiVnVsWnhJSDBBWUJabXZJYndaMVFqRkxLbmt3MEtDR2dYdXN6MWN1ejVpbEI2QkhwdU5maEXSAXNBVV95cUxOQUE2OGpvR2Y0Rml3ck5BLTlrcjNESHY0c0R1ak9EcEk2QnFmMGVMbUF5MHVqTGdhSXY2SENQcjR3Zng4X01zVDVXQkp2UVg5V3JLV2NlSHhjaGNtaFd1WFdIbVJ1cDE5MUZfV3pENGRjem1n?oc=5",
-      "published_at": "2026-12-28T06:00:00+09:00",
-      "publisher_host": "realty.chosun.com"
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "무주군 공무직 노동조합, 장학금 2백만원·이웃돕기 성금 1백만원 기탁",
+      "publisher": "전북제일신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yTU4xdjFFZDVJcjktM05pdnp3UGQ1b09XOU5YWF9wY2lfQjN6bWY0QkJxeWgyaEZyOGZlREJvRDNKalVIUHNkaGdsZDlrN2hLZHFBcENDTWZfWlBQX3RJRlZjMU42SUdEdGc?oc=5",
+      "published_at": "2026-12-31T09:47:24+09:00",
+      "publisher_host": "www.jbjnews.com"
     },
     {
-      "topic": 4,
-      "date": "2026-12-27",
-      "title": "SK그룹, 미소금융 재원 800억원 출연… 금융취약계층 자립 지원",
-      "publisher": "로리더",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QZkFaOG5MazZCNFBBTGZEeko2QlJrb2V6TmZ2WDRXeldJZ0Z4RGpoWjNoMk9MOWRHWENxaDhSQ0F2VU5sM3RESDVleHNUaUsyNDBFaEIxMDZpRHpEWHpWcm1zN1J0YUR5cmFNOXNR0gFyQVVfeXFMUGdaVE13OTd4NWVyTXNiY25YeGlsSjJ0eUIzS0IxS1JyT3Itb0F5MVdFV2E2RGZLTURnUnl5ZGpWVzdmWjNGU09BOGt6dFROU0JxTWxleXlxN3ZHUG9IM1lUNXhDZXAyLTJCbkVCa1YyN0F3?oc=5",
-      "published_at": "2026-12-27T13:56:16+09:00",
-      "publisher_host": "www.lawleader.co.kr"
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "구미도시공사 노동조합, 영덕군 산불 피해 이재민에 성금 200만 원 기탁",
+      "publisher": "영남경제",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sVGdmZU0wZHl0NzZOdm9Ed2hKdlVTNE42RnhqMTdubGZSOUZjOFctQmNpUFBiUnUwSE5FSk5OSnZaM2dESEJuam1xRV9SeFo4eWItaTZCQTZVOGk2ZzNHazZKUUlQc28?oc=5",
+      "published_at": "2026-12-31T09:12:26+09:00",
+      "publisher_host": "www.ynenews.kr"
     },
     {
-      "topic": 4,
-      "date": "2026-12-27",
-      "title": "SK그룹, 연말 이웃사랑 성금 400억원 기탁…‘희망나눔 캠페인’",
-      "publisher": "로리더",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WSXRkc0Mzenk0U0w3dGhpMkU4ZXJodlJtTUJvdkhLaVFZaFVuQjV1U2tnQWFuZ1lQeTJNYllGQjNSQ3UtaXFfbGJDcFJ3QmYyOGNWbXB3a09oM1FhREQydzlKTVdwMlo3X0d3ektB0gFyQVVfeXFMTmF3VzNqaG0yczg4c2RPMHBSZnkxcFBTS1VPQkl6UUZSdWxTLU1CQ2hXbU5pOXhFNW1WUU9SSUFwa1ZxMGFmUkdESTBWRlJRMkgxZU9aMVI0RnVDTUVJSG1CWWxtUTBxUDBvZ0t0S2FUR3JB?oc=5",
-      "published_at": "2026-12-27T13:28:40+09:00",
-      "publisher_host": "www.lawleader.co.kr"
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "영덕군, 공무원노동조합과 2026년 단체협약 체결",
+      "publisher": "국제i저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0a2hseHNfckRYZzdacHZjS3g1ZEpYV2E4all5UHZ1enNUUTlwUFE2UTVGbWtKVXY1b0E0M0U0OTlvQTRfVWVIZTFSTjRFaFItYi1iZW9vSFhIQlRFUU1FTzNrc0lEYVE?oc=5",
+      "published_at": "2026-12-31T09:09:01+09:00",
+      "publisher_host": "www.iij.co.kr"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "구미도시공사 노동조합, 영덕군 산불 피해 이재민에 성금 전달",
+      "publisher": "데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5aUtBbDJraTduSzdnemlPaDNXZUtYeEZDZDVSdC1ka0s0dnpqU2xVd3NlWHhJV2ZaQU9VRWFsWnR2Y0lHX0szUVQ5SWNMeDA4M2dwaWtpUkJDQ3pWRy12ckxxdHFfUQ?oc=5",
+      "published_at": "2026-12-31T09:06:55+09:00",
+      "publisher_host": "www.dailydgnews.com"
+    },
+    {
+      "topic": 5,
+      "date": "2026-12-31",
+      "title": "여수 교통약자이동지원센터 노사, 단체교섭 원칙 합의",
+      "publisher": "뉴스탑전남",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDazVid0FJN1NlMHJadXowdDNiRi1Qamlzd2hnbDZEOGhCNEdQUVpWU3hDWUtiQkVrMEVQc1cyR2VpMmsyd0Q3bS1oeUNkam85MHA3a3RYdmJ4cmswWFY2S1R5SzdfZw?oc=5",
+      "published_at": "2026-12-31T07:28:01+09:00",
+      "publisher_host": "www.dbltv.com"
     },
     {
       "topic": 5,
@@ -231,60 +285,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KeUdvbVdtY2xYQWlidHh1V2Y0YmREcEFBajkwTGpiMDRkMjVtTUlVVHI0ZzVzbWp3UDlpcE5BTWZUZE5oSVI2LXFNZTBrSVJFUFZlVDZiV2hqRXRIRjhrUUZlTjFNbkVa?oc=5",
       "published_at": "2026-12-30T17:20:02+09:00",
       "publisher_host": "www.sisacast.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "울릉군환경미화원노동조합, 지역인재 양성 위해 장학금 100만원 기탁",
-      "publisher": "데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3RExrSGhqYmVzdHc5TVc1Z2NHUG1xMmU3bHR0cmZBbkR3OTJsejBUN1BWSkdDQkFONzRGa1JsTW9DYTB0X1oxWGZMV2c1V3lJVlpYczNFU2F3Z2FkRDdYN3BSMU0xZw?oc=5",
-      "published_at": "2026-12-30T17:15:46+09:00",
-      "publisher_host": "www.dailydgnews.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "빙그레·해태아이스크림 노동조합 통합…내년부터 단일 체제",
-      "publisher": "KPI뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xNlVleEFXNnNUR2RieGFrQTVIdnphMHBxb2dJTGl0RlgydWhSdVM5Wlk5UUpzMm5kam9rMHdaQmhmSndtN2tjSWtUR08wT3UyaU5HVm1JQdIBU0FVX3lxTE01a2tqRXl4d1dIMGJRTERBWXZpdnhqQ3NjMmUwQ3FpRGo3S3JDbTlBZGxuVWRwZU9vSEhPQ1Riam9zMmNLMTl2UzM5RVF3OWMzaHFv?oc=5",
-      "published_at": "2026-12-30T16:02:04+09:00",
-      "publisher_host": "kpinews.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "임실군청공무원노동조합, 연말 이웃돕기 성금 기탁",
-      "publisher": "전북금강일보",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1QR0o5OUpvNmEwdmtCZmJUYjVyd2dTQW1UYkR1ZFRsNG9pamZTYmpjSHVWSFBsX05uS2dweHNPdHNmQQ?oc=5",
-      "published_at": "2026-12-30T15:47:00+09:00",
-      "publisher_host": "www.gkg.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "빙그레, 해태아이스크림노동조합과 통합…2027년 단일 노조 체제 출범",
-      "publisher": "퍼블릭뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82a2Q1OUFyZkt0bG5OZTlhMENMcHd5M3ZFUzVBQ0xrWlNGeVdIZVlBeVRVcWY1ZlBZeFZ0NWpJd3dnU295TkdIZEpQbDJHb2V1VGtnTnYwZnB3QkU5V0o2V0Y5dWVteDU1V2c?oc=5",
-      "published_at": "2026-12-30T15:06:04+09:00",
-      "publisher_host": "www.ttlnews.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "임실군청공무원노동조합, 연말 이웃돕기 성금 기탁",
-      "publisher": "전북도민일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LMzN6eFRFdHIwRlctQlBrZFdTeGNCX1ktOWloY1RhQVU5QUpQVktTdjlETXNyX1VoREtiVmJWVlZLM0J3MDU0U0lxWGhLLTFGVUZ4UGFCc04tSDZrbzQtRjNCT1VNQnhDSHBF?oc=5",
-      "published_at": "2026-12-30T14:49:00+09:00",
-      "publisher_host": "www.domin.co.kr"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-30",
-      "title": "고양시, 제3대 공무원노동조합 신임 임원진과 차담회 개최",
-      "publisher": "타임뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lTmFiLWhfaDZFeHNHQjU2MU9sNmdjalNUY1RiZUVhdkZ6azJ2bDRCSFNhU2tIUlg4NEE2ZDFLWU1FYXMzbEw4THZHRWpSMkpuODZqTg?oc=5",
-      "published_at": "2026-12-30T14:32:00+09:00",
-      "publisher_host": "www.timenews.co.kr"
     },
     {
       "topic": 6,
