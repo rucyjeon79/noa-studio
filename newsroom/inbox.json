@@ -102,6 +102,15 @@
     {
       "topic": 3,
       "date": "2027-01-01",
+      "title": "정재헌 SK텔레콤 대표 “통신 전반 AI 전환 가속화…AI 사업화 결실 맺자”",
+      "publisher": "소비자가 만드는 신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxd3VsMm1VbUFtNmJ1T2VrLTl4MC1FVDZQZlRWNzZFako2aXphNERwWkVRTkQzaUY2ZnVEZlFPb0lpWUtVcjFmYy1FdkNjOWZ5MkJ2WW1MRWM4dmozZWNhV2MxbjBNQXJMcGNKMjZZclBwYW8?oc=5",
+      "published_at": "2027-01-01T14:55:38+09:00",
+      "publisher_host": "www.consumernews.co.kr"
+    },
+    {
+      "topic": 3,
+      "date": "2027-01-01",
       "title": "정재헌 SK텔레콤 대표 “통신 AX 혁신... AI 사업화 결실 맺자”",
       "publisher": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMjhpaVVLRnNVRGVLRndyUHRkU2Ixb0N1d3N4clRUSS1LTkg0VnRJNExyRTloY0V2V19ldlN1bHZaOXV6anRhRTR0ZUtBQQ?oc=5",
@@ -136,13 +145,22 @@
       "publisher_host": "www.nanumy.co.kr"
     },
     {
-      "topic": 3,
-      "date": "2027-01-01",
-      "title": "SK텔레콤 정재헌 CEO, 신년사서 통신 혁신·AI 사업화 강조",
-      "publisher": "글로벌뉴스통신GNA",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80bjhKcTgwUndQdVNMQjRUTnlOenJOUFR4M04xUlBLNDdZQ0dhTF9lRWtzNXF6QUtGQWtGMkJuNDY1RFc4cElUQUhtX1FuQWJ0cDhSQmpEU3VfVFh0ZnZtM3NiVDRDMXB2RW5jclVVakZkQ2N0?oc=5",
-      "published_at": "2027-01-01T10:27:00+09:00",
-      "publisher_host": "www.globalnewsagency.kr"
+      "topic": 4,
+      "date": "2027-01-02",
+      "title": "SK하이닉스, 서린빌딩 입성…SK그룹 반도체 중심 재편",
+      "publisher": "산경투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMzZfU2ZNTXNhbHZIVVptV3k2QUxpNTRHTHdKN1VGR3ZBTHNpanZwMHNtc0JYdVNwemtUNjhBMm5NVnBkLVNZY0F0Q0wwb21Rc1Y5NEF2dkxRd1dzNmlnelpYLTVfSV9xeWlXX1BuNmvSAXRBVV95cUxPbzVpV0xSRjJZOEJzUWRDYjZoZnpGeDZpR2V0STVyVkRqVVphQ0huek43REg1WHhid0puN1BfZmFNbFhhQktBN0RiQWFLZVlINnpJMkFVbkdialBESXlha2RrbERUdVFsUGs5MGkwd2RoOVp5MQ?oc=5",
+      "published_at": "2027-01-02T10:35:02+09:00",
+      "publisher_host": "www.sankyungtoday.com"
+    },
+    {
+      "topic": 4,
+      "date": "2027-01-02",
+      "title": "[신년사] 최태원 SK그룹 회장 \"AI는 더하는 것이 아니라, 기업을 새로 설계하는 것\"",
+      "publisher": "오피니언뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIYWZLUzBMVGx5ZTNOOVhFaG1QNjB6dzBtVWNBcFh3MXVELWdkZlhqdUR0MU1KbW9hS1FsT1gxM2R0WGpXQnBzbHlPbUZURzVRamFIaWwzSmdwVWJWZzllaVpiM1d4N2ViOTVleVlXOHQwdw?oc=5",
+      "published_at": "2027-01-02T09:06:02+09:00",
+      "publisher_host": "www.opinionnews.co.kr"
     },
     {
       "topic": 4,
@@ -152,6 +170,15 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yelhBWW9NdWNEeFlSRXJpMnMwQ1RtdzZ1VXU2QnprTXNUZEdabU9SZ2p4VWlZYmlWV1RLV1dMWkx4Ul9Jd0liT3hlNDJZMDJVR3g3V0RiUXd2bjdLaHhiZzFn?oc=5",
       "published_at": "2027-01-01T22:51:28+09:00",
       "publisher_host": "www.sisamagazine.co.kr"
+    },
+    {
+      "topic": 4,
+      "date": "2027-01-01",
+      "title": "[뉴스워커_SK그룹] AI 인프라·전기화 확대…모델·서비스로 활동 무대 넓힌다",
+      "publisher": "뉴스워커",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02U1c3dVY2QjlpM3B5Q180SlI2SG1JUVhoOUhxUUNrY1AycUVUVUhCZ3prZEhfcm1pVGhIcDdRY2xHR3V1Y3ZNYUN5T3gwSkJTNnE5SURiYTFBVWExTjBHd3owQmlULTRYQUF5dDU0Z1_SAXRBVV95cUxNZF9fbTdqb2U1dzBUSEp1YS00bDh2V1dSb1NtdUZTTG54b2dINFhXLUN2ZXhncjdjOUEweTY1UjBjcU1OdmI2VXhER0kyOG5YRWQ1ZU1taFc3Y3JPa2FLTm96cDFWNGlPQnAzaXZyaXV6QlNyWA?oc=5",
+      "published_at": "2027-01-01T18:45:51+09:00",
+      "publisher_host": "www.newsworker.co.kr"
     },
     {
       "topic": 4,
@@ -190,31 +217,13 @@
       "publisher_host": "www.m-i.kr"
     },
     {
-      "topic": 4,
+      "topic": 5,
       "date": "2027-01-01",
-      "title": "최태원 SK그룹 회장, 신년사서 AI 인프라 확대·전기화 제시",
-      "publisher": "더파워",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qN1k0Q29qTkZ2S1NTcGJFWEZzU2ZPWnZVVGsyM09uNzVoT2plRy0taTJiNVR5YU9KZ3NITWlvQmJvUHppeUpRUGF6QUJ5TWNKcmR6RHhacHhOSmRPRnBfNUVRZjJwV3FHalFiWHRsSEJEWW9jalFnQUJrOWNjUQ?oc=5",
-      "published_at": "2027-01-01T11:36:33+09:00",
-      "publisher_host": "www.thepowernews.co.kr"
-    },
-    {
-      "topic": 4,
-      "date": "2027-01-01",
-      "title": "새해마다 사자성어 꺼낸 최태원…'상득익창' 무슨 뜻? [신정은의 기업인이야기]",
-      "publisher": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwOHAtRzBVTUtSV1piNnNjdXZXc0hxNXYwcUZ1aC0zWk5KYjNCYzBEck1wS0JQTk8zRW1NNl8zdUdTQUY2LWRDUkpVXzNER1R5Mm5mMTlQTXY1QQ?oc=5",
-      "published_at": "2027-01-01T11:32:46+09:00",
-      "publisher_host": "www.hankyung.com"
-    },
-    {
-      "topic": 4,
-      "date": "2027-01-01",
-      "title": "[신년사]최태원 SK그룹 회장 “AI 플라이휠로 더 큰 성장 이끌자”",
-      "publisher": "BBS불교방송",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nRHlUYWtRWkhMcFY0Q28xUHk0Z292VnlSRkhnZEtiSHM1ZXJGVGtzQnZIU3dJeUt0RzNoempCLVN1dXVia0NWbzAzTUkxMElKUmtXNlZjZ0l6dkZsLW82VmdzOGVOZ0wyQXp3?oc=5",
-      "published_at": "2027-01-01T11:31:39+09:00",
-      "publisher_host": "news.bbsi.co.kr"
+      "title": "기아 5년연속 무분규 단체교섭 잠정합의",
+      "publisher": "다나와 자동차",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MWXc5ZUJzOG5rSHF1ajNDZjBRVTZNNUU1UXpmeEpFRmNTY0pCRExOS0twUEpkaXJfUXhjeXQ0U0hBRjJuVE1zXzhGMGI3VFdxMk1Wc0IyRnQwTTlJ?oc=5",
+      "published_at": "2027-01-01T14:06:59+09:00",
+      "publisher_host": "auto.danawa.com"
     },
     {
       "topic": 5,
@@ -278,15 +287,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TSWc2VXlwY2I0N2k5LUdNeFdQelkxN2tTaV9KMkRnY1FKNkE3WTA2U0xBOGpvcGhzV3dYTEdFODhtUUttZEpLX1pjeEhMY2l2SmhqNXREenFtUkd1UHhMb3Z4T25GM2tZRUE?oc=5",
       "published_at": "2026-12-31T14:39:36+09:00",
       "publisher_host": "www.todayan.com"
-    },
-    {
-      "topic": 5,
-      "date": "2026-12-31",
-      "title": "[포토] 6개 노동조합 강제 이전 규탄 공동 결의대회",
-      "publisher": "시사프라임",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KX2xZd1lQSnBqYkwwZ1ZteFNlZ0Y4UjRzRVF3UzhjVE5TQlp0SzNZSUQta3dLVzRybkFUeG1JcmR1dWVnd3BfX3k1U2VkLS1WTXlWR204TC0tTnMyem5TZUZWQW5zallHVE9BWkpn0gFyQVVfeXFMUFVTSklEbkFmWnFlMFN3NmV2N205cDZxdXlSYk1rYjV6eGdoSlZNVzdDUlU0VnpfaFBvVy1pMVRtX2w0RThWb1FVTjhVWHBEaXphV29icFl3ZVFIbFA3Tm55UFhJUXBlVDh3TUYtY1Y0TWpB?oc=5",
-      "published_at": "2026-12-31T13:19:39+09:00",
-      "publisher_host": "www.sisaprime.co.kr"
     },
     {
       "topic": 6,
